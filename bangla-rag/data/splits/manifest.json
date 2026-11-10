@@ -1,0 +1,55 @@
+{
+  "seed": 20261111,
+  "source": "data/custom_final.csv",
+  "sha256": "750ed1d7b6b77f59ddc4ad75f686ad1b6be86778c1fd0b8433397cd9cfb5a80f",
+  "sizes": {
+    "pilot": 20,
+    "dev": 121,
+    "test": 350
+  },
+  "total": 491,
+  "pilot_target": {
+    "total": 20,
+    "answerable": 12,
+    "unanswerable": 8
+  },
+  "dev_fraction": 0.25,
+  "pilot_allocation": {
+    "answerable:how_many": 1,
+    "answerable:what": 5,
+    "answerable:when": 2,
+    "answerable:where": 2,
+    "answerable:who": 1,
+    "answerable:why_how": 1,
+    "naturally_unanswerable:how_many": 0,
+    "naturally_unanswerable:what": 0,
+    "naturally_unanswerable:when": 1,
+    "naturally_unanswerable:where": 0,
+    "naturally_unanswerable:who": 1,
+    "naturally_unanswerable:why_how": 0,
+    "removed_evidence:how_many": 1,
+    "removed_evidence:what": 3,
+    "removed_evidence:when": 1,
+    "removed_evidence:where": 0,
+    "removed_evidence:who": 1
+  },
+  "dev_allocation": {
+    "answerable:how_many": 9,
+    "answerable:what": 34,
+    "answerable:when": 11,
+    "answerable:where": 10,
+    "answerable:who": 9,
+    "answerable:why_how": 4,
+    "naturally_unanswerable:how_many": 2,
+    "naturally_unanswerable:what": 1,
+    "naturally_unanswerable:when": 3,
+    "naturally_unanswerable:where": 1,
+    "naturally_unanswerable:who": 3,
+    "naturally_unanswerable:why_how": 1,
+    "removed_evidence:how_many": 4,
+    "removed_evidence:what": 16,
+    "removed_evidence:when": 6,
+    "removed_evidence:where": 2,
+    "removed_evidence:who": 5
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "sha256": "750ed1d7b6b77f59ddc4ad75f686ad1b6be86778c1fd0b8433397cd9cfb5a80f",
+  "size_bytes": 2385996,
+  "rows": 491,
+  "columns": [
+    "source_record_id",
+    "source_file",
+    "batch",
+    "category",
+    "question_type",
+    "question",
+    "answer",
+    "passage_id",
+    "passage_role",
+    "passage_text",
+    "alternate_evidence_ids",
+    "language_pair",
+    "removed_evidence_ids",
+    "evidence_passage_text",
+    "alternate_evidence_texts",
+    "removed_evidence_texts"
+  ],
+  "source": "results/independent_final_review/combined_final_accepted_with_context.csv",
+  "frozen_at_utc": "2026-11-10T23:16:12.630282+00:00",
+  "read_only": true,
+  "seed": 20261111,
+  "splits": {
+    "pilot": 20,
+    "dev": 121,
+    "test": 350
+  }
+}
