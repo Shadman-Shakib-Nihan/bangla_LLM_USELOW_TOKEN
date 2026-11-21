@@ -1,0 +1,26 @@
+{
+  "seed": 20261112,
+  "final_removal_config": "C2_top5",
+  "hidden_threshold": 0.88,
+  "removal_items_audited": 130,
+  "removal_review_rows": 94,
+  "removal_review_status_counts": {
+    "ambiguous": 52,
+    "clean": 66,
+    "leaked": 12
+  },
+  "removal_review_clean_sample_rows": 30,
+  "removal_clean_remainder_rows": 36,
+  "answerable_source_rows": 317,
+  "answerable_review_rows": 150,
+  "handwritten_unanswerable_rows": 39,
+  "second_reader_rows": 50,
+  "second_reader_source_counts": {
+    "answerable_review.csv": 23,
+    "handwritten_unanswerable_review.csv": 6,
+    "removal_review.csv": 14,
+    "removal_review_clean_remainder.csv": 7
+  },
+  "my_decision_set": false,
+  "my_notes_set": false
+}

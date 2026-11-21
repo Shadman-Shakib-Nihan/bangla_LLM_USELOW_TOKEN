@@ -33,3 +33,10 @@ results/_scratch/
 # Generated Batch 2 datasets, audit dumps, and resume state contain local
 # corpus-derived data. Keep them out of Git; publish curated review outputs.
 data/custom_batch2/
+
+# Phase 5 evaluation outputs, audit dumps, and checkpoint/resume state are
+# reproducible and may contain corpus-derived contexts or answers.
+results/phase5*
+results/leakage_audit/
+results/Human_review1/
+results/human_review.zip
