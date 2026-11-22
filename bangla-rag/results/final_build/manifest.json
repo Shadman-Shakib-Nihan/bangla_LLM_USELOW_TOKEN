@@ -1,0 +1,264 @@
+{
+  "dataset_filename": "data/custom_final_v3.csv",
+  "dataset_path": "/Users/shadmanshakib/All work/bangla_LLM/bangla-rag/data/custom_final_v3.csv",
+  "sha256": "1849ac09a775d155e68d57dfa24820ef89a270c8dfe566205a49d2045a07c083",
+  "built_at_utc": "2026-11-21T22:33:06.916052+00:00",
+  "random_seed": 20261112,
+  "read_only": true,
+  "source_files": {
+    "removal": {
+      "path": "results/human_review/removal_review.csv",
+      "sha256": "5b5a345a0e11aaf4495fcf72e6a6d359cc588bdada66526582db2a4583c5cbcf"
+    },
+    "answerable": {
+      "path": "results/human_review/answerable_review.csv",
+      "sha256": "518e076f150fcd65bfb6aec3ec41eeb2f00d17da989668d9f6e809c75f757f78"
+    },
+    "unanswerable": {
+      "path": "results/human_review/handwritten_unanswerable_review.csv",
+      "sha256": "83e338ef9f30a01977f82cc7a8663f1026d42b718e4b7f0a1b0b888c405c2034"
+    }
+  },
+  "dataset_source": {
+    "path": "data/custom_final.csv",
+    "sha256": "750ed1d7b6b77f59ddc4ad75f686ad1b6be86778c1fd0b8433397cd9cfb5a80f"
+  },
+  "clean_remainder": {
+    "path": "results/human_review/removal_review_clean_remainder.csv",
+    "rows": 36,
+    "has_decisions": false,
+    "included_keeps": 0,
+    "included": false
+  },
+  "normalization_mappings": {
+    "removal": {
+      "Accept": "keep",
+      "Reject": "exclude",
+      "case_insensitive": true,
+      "trim_whitespace": true
+    },
+    "answerable": {
+      "keep": "keep",
+      "Keep": "keep",
+      "fix": "fix",
+      "Fix": "fix",
+      "reject": "reject",
+      "Reject": "reject",
+      "case_insensitive": true,
+      "trim_whitespace": true,
+      "row_24_keep_trailing_space": "keep"
+    },
+    "unanswerable": {
+      "Keep": "keep",
+      "Reject": "reject",
+      "case_insensitive": true,
+      "trim_whitespace": true
+    }
+  },
+  "included_row_counts": {
+    "answerable_human_keep": 144,
+    "answerable_unreviewed": 167,
+    "handwritten_human_keep": 35,
+    "removed_human_keep": 72
+  },
+  "included_total": 418,
+  "excluded_row_counts": {
+    "answerable_human_fix": 3,
+    "answerable_human_reject": 3,
+    "handwritten_human_reject": 4,
+    "removed_human_exclude": 63
+  },
+  "excluded_total": 73,
+  "source_rows": 491,
+  "review_status_counts": {
+    "human_reviewed": 251,
+    "unreviewed_population": 167
+  },
+  "category_counts": {
+    "answerable": 311,
+    "naturally_unanswerable": 35,
+    "removed_evidence": 72
+  },
+  "unanswerable_type_counts": {
+    "answerable": 311,
+    "hand_written_naturally_unanswerable": 35,
+    "removed_evidence": 72
+  },
+  "question_type_counts": {
+    "how_many": 49,
+    "what": 178,
+    "when": 66,
+    "where": 48,
+    "who": 61,
+    "why_how": 16
+  },
+  "answer_type_counts": {
+    "not_applicable": 342,
+    "valid_full_date": 6,
+    "valid_number": 37,
+    "valid_year": 31,
+    "year_mismatch": 2
+  },
+  "year_question_share": {
+    "definition": "question_type == 'when' / rows",
+    "n": 66,
+    "total": 418,
+    "share": 0.157895
+  },
+  "estimated_answerable_error_rate": {
+    "k": 3,
+    "n": 150,
+    "rate": 0.02,
+    "wilson_95_low": 0.006825,
+    "wilson_95_high": 0.057147,
+    "label": "answerable_sample_rejection_rate"
+  },
+  "validation": {
+    "removal": {
+      "sheet": "removal",
+      "path": "/Users/shadmanshakib/All work/bangla_LLM/bangla-rag/results/human_review/removal_review.csv",
+      "row_count": 94,
+      "blank_rows": [],
+      "invalid_rows": [],
+      "duplicate_ids": {},
+      "normalized_counts": {
+        "exclude": 22,
+        "keep": 72
+      },
+      "ok": true
+    },
+    "answerable": {
+      "sheet": "answerable",
+      "path": "/Users/shadmanshakib/All work/bangla_LLM/bangla-rag/results/human_review/answerable_review.csv",
+      "row_count": 150,
+      "blank_rows": [],
+      "invalid_rows": [],
+      "duplicate_ids": {},
+      "normalized_counts": {
+        "fix": 3,
+        "keep": 144,
+        "reject": 3
+      },
+      "ok": true
+    },
+    "unanswerable": {
+      "sheet": "unanswerable",
+      "path": "/Users/shadmanshakib/All work/bangla_LLM/bangla-rag/results/human_review/handwritten_unanswerable_review.csv",
+      "row_count": 39,
+      "blank_rows": [],
+      "invalid_rows": [],
+      "duplicate_ids": {},
+      "normalized_counts": {
+        "keep": 35,
+        "reject": 4
+      },
+      "ok": true
+    }
+  },
+  "audit_vs_human": {
+    "truth": "my_decision after normalization (keep vs exclude)",
+    "audit_positive_groups": [
+      "leaked",
+      "ambiguous"
+    ],
+    "audit_negative_group": "clean_sample",
+    "total_human_exclude": 22,
+    "total_human_keep": 72,
+    "groups": {
+      "leaked": {
+        "audit_group": "leaked",
+        "n": 12,
+        "human_exclude": 5,
+        "human_keep": 7,
+        "true_positive": 5,
+        "false_positive": 7,
+        "false_negative": 17,
+        "true_negative": 65,
+        "metric": "precision",
+        "definition": "human excludes within audit-flagged group / all items flagged by group",
+        "metric_k": 5,
+        "metric_n": 12,
+        "metric_rate": 0.416667,
+        "metric_wilson_95_low": 0.19326,
+        "metric_wilson_95_high": 0.680489,
+        "recall": {
+          "k": 5,
+          "n": 22,
+          "rate": 0.227273,
+          "wilson_95_low": 0.10123,
+          "wilson_95_high": 0.4344
+        }
+      },
+      "ambiguous": {
+        "audit_group": "ambiguous",
+        "n": 52,
+        "human_exclude": 10,
+        "human_keep": 42,
+        "true_positive": 10,
+        "false_positive": 42,
+        "false_negative": 12,
+        "true_negative": 30,
+        "metric": "precision",
+        "definition": "human excludes within audit-flagged group / all items flagged by group",
+        "metric_k": 10,
+        "metric_n": 52,
+        "metric_rate": 0.192308,
+        "metric_wilson_95_low": 0.10796,
+        "metric_wilson_95_high": 0.318989,
+        "recall": {
+          "k": 10,
+          "n": 22,
+          "rate": 0.454545,
+          "wilson_95_low": 0.269203,
+          "wilson_95_high": 0.653402
+        }
+      },
+      "clean_sample": {
+        "audit_group": "clean_sample",
+        "n": 30,
+        "human_exclude": 7,
+        "human_keep": 23,
+        "true_positive": 7,
+        "false_positive": 23,
+        "false_negative": 15,
+        "true_negative": 49,
+        "metric": "false_clean_rate",
+        "definition": "human excludes labeled clean / all clean_sample items",
+        "metric_k": 7,
+        "metric_n": 30,
+        "metric_rate": 0.233333,
+        "metric_wilson_95_low": 0.117924,
+        "metric_wilson_95_high": 0.409283,
+        "specificity": {
+          "k": 23,
+          "n": 30,
+          "rate": 0.766667,
+          "wilson_95_low": 0.590717,
+          "wilson_95_high": 0.882076
+        },
+        "excluded_labeled_clean_share": {
+          "k": 7,
+          "n": 22,
+          "rate": 0.318182,
+          "wilson_95_low": 0.163606,
+          "wilson_95_high": 0.526814
+        }
+      }
+    }
+  },
+  "checkpoint": {
+    "clean_sample_exclusion_rate": 0.233333,
+    "clean_sample_threshold": 0.1,
+    "clean_sample_exceeded": true,
+    "answerable_rejection_rate": 0.02,
+    "answerable_threshold": 0.25,
+    "answerable_exceeded": false,
+    "user_acknowledged": true,
+    "build_proceeded_with_untrusted_clean_label": true
+  },
+  "pending_fix": {
+    "path": "results/final_build/pending_fix.csv",
+    "rows": 3,
+    "fixes_applied": false
+  }
+}

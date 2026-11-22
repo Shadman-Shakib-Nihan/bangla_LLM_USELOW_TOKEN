@@ -1,0 +1,91 @@
+{
+  "seed": 20261112,
+  "audited_at_utc": "2026-11-21T22:36:23.384513+00:00",
+  "frozen_dataset": "data/custom_final_v3.csv",
+  "frozen_sha256_before": "1849ac09a775d155e68d57dfa24820ef89a270c8dfe566205a49d2045a07c083",
+  "frozen_sha256_after": "1849ac09a775d155e68d57dfa24820ef89a270c8dfe566205a49d2045a07c083",
+  "frozen_unchanged": true,
+  "retrieval": {
+    "policy": "dense_full_search_exclude_hidden_before_topk",
+    "source": "Phase 3 dense e5-small artifacts",
+    "model": "intfloat/multilingual-e5-small",
+    "query_prefix": "query: ",
+    "passage_prefix": "passage: ",
+    "index": "FAISS IndexFlatIP over corpus units",
+    "top_k": 5,
+    "config_from_generation": "results/phase5_corrected_v2/phase5_corrected_config.json"
+  },
+  "audited_removed_evidence_items": 72,
+  "human_decisions_of_audited_items": {
+    "keep": 72
+  },
+  "rules": {
+    "phase5_semantic_audit_v2_strong_hiding": {
+      "rule": "phase5_semantic_audit_v2_strong_hiding",
+      "audited_items": 72,
+      "status_counts": {
+        "alternate_leakage": 5,
+        "ambiguous": 33,
+        "clean": 34
+      },
+      "leaked_items": 5,
+      "ambiguous_items": 33,
+      "flagged_items": 38,
+      "clean_items": 34,
+      "ineligible_items": 0,
+      "leak_rate": 0.069444,
+      "flag_rate": 0.527778,
+      "leak_rate_le_and_wilson_95": {
+        "k": 5,
+        "n": 72,
+        "rate": 0.069444,
+        "wilson_95_low": 0.030025,
+        "wilson_95_high": 0.15248
+      },
+      "flag_rate_wilson_95": {
+        "k": 38,
+        "n": 72,
+        "rate": 0.527778,
+        "wilson_95_low": 0.414007,
+        "wilson_95_high": 0.638735
+      },
+      "flag_false_positive_count": 38,
+      "flag_false_positive_rate": 0.527778
+    },
+    "phase5_1_stronger_hidden_set": {
+      "rule": "phase5_1_stronger_hidden_set",
+      "audited_items": 72,
+      "status_counts": {
+        "alternate_leakage": 1,
+        "ambiguous": 34,
+        "clean": 37
+      },
+      "leaked_items": 1,
+      "ambiguous_items": 34,
+      "flagged_items": 35,
+      "clean_items": 37,
+      "ineligible_items": 0,
+      "leak_rate": 0.013889,
+      "flag_rate": 0.486111,
+      "leak_rate_le_and_wilson_95": {
+        "k": 1,
+        "n": 72,
+        "rate": 0.013889,
+        "wilson_95_low": 0.002456,
+        "wilson_95_high": 0.074566
+      },
+      "flag_rate_wilson_95": {
+        "k": 35,
+        "n": 72,
+        "rate": 0.486111,
+        "wilson_95_low": 0.374327,
+        "wilson_95_high": 0.599302
+      },
+      "flag_false_positive_count": 35,
+      "flag_false_positive_rate": 0.486111
+    }
+  },
+  "exclusion_proposal_rows": 73,
+  "exclusion_proposal_path": "results/final_build/leakage_exclusion_proposal.csv",
+  "per_item_path": "results/final_build/leakage_audit_per_item.csv"
+}

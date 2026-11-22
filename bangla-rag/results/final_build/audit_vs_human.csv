@@ -1,0 +1,4 @@
+audit_group,n,human_exclude,human_keep,true_positive,false_positive,false_negative,true_negative,metric,definition,metric_k,metric_n,metric_rate,metric_wilson_95_low,metric_wilson_95_high
+leaked,12,5,7,5,7,17,65,precision,human excludes within audit-flagged group / all items flagged by group,5,12,0.416667,0.19326,0.680489
+ambiguous,52,10,42,10,42,12,30,precision,human excludes within audit-flagged group / all items flagged by group,10,52,0.192308,0.10796,0.318989
+clean_sample,30,7,23,7,23,15,49,false_clean_rate,human excludes labeled clean / all clean_sample items,7,30,0.233333,0.117924,0.409283

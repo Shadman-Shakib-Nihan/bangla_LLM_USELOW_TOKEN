@@ -1,0 +1,91 @@
+{
+  "truth": "my_decision after normalization (keep vs exclude)",
+  "audit_positive_groups": [
+    "leaked",
+    "ambiguous"
+  ],
+  "audit_negative_group": "clean_sample",
+  "total_human_exclude": 22,
+  "total_human_keep": 72,
+  "groups": {
+    "leaked": {
+      "audit_group": "leaked",
+      "n": 12,
+      "human_exclude": 5,
+      "human_keep": 7,
+      "true_positive": 5,
+      "false_positive": 7,
+      "false_negative": 17,
+      "true_negative": 65,
+      "metric": "precision",
+      "definition": "human excludes within audit-flagged group / all items flagged by group",
+      "metric_k": 5,
+      "metric_n": 12,
+      "metric_rate": 0.416667,
+      "metric_wilson_95_low": 0.19326,
+      "metric_wilson_95_high": 0.680489,
+      "recall": {
+        "k": 5,
+        "n": 22,
+        "rate": 0.227273,
+        "wilson_95_low": 0.10123,
+        "wilson_95_high": 0.4344
+      }
+    },
+    "ambiguous": {
+      "audit_group": "ambiguous",
+      "n": 52,
+      "human_exclude": 10,
+      "human_keep": 42,
+      "true_positive": 10,
+      "false_positive": 42,
+      "false_negative": 12,
+      "true_negative": 30,
+      "metric": "precision",
+      "definition": "human excludes within audit-flagged group / all items flagged by group",
+      "metric_k": 10,
+      "metric_n": 52,
+      "metric_rate": 0.192308,
+      "metric_wilson_95_low": 0.10796,
+      "metric_wilson_95_high": 0.318989,
+      "recall": {
+        "k": 10,
+        "n": 22,
+        "rate": 0.454545,
+        "wilson_95_low": 0.269203,
+        "wilson_95_high": 0.653402
+      }
+    },
+    "clean_sample": {
+      "audit_group": "clean_sample",
+      "n": 30,
+      "human_exclude": 7,
+      "human_keep": 23,
+      "true_positive": 7,
+      "false_positive": 23,
+      "false_negative": 15,
+      "true_negative": 49,
+      "metric": "false_clean_rate",
+      "definition": "human excludes labeled clean / all clean_sample items",
+      "metric_k": 7,
+      "metric_n": 30,
+      "metric_rate": 0.233333,
+      "metric_wilson_95_low": 0.117924,
+      "metric_wilson_95_high": 0.409283,
+      "specificity": {
+        "k": 23,
+        "n": 30,
+        "rate": 0.766667,
+        "wilson_95_low": 0.590717,
+        "wilson_95_high": 0.882076
+      },
+      "excluded_labeled_clean_share": {
+        "k": 7,
+        "n": 22,
+        "rate": 0.318182,
+        "wilson_95_low": 0.163606,
+        "wilson_95_high": 0.526814
+      }
+    }
+  }
+}

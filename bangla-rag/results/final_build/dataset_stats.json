@@ -1,0 +1,83 @@
+{
+  "rows": 418,
+  "columns": [
+    "source_record_id",
+    "source_file",
+    "batch",
+    "category",
+    "question_type",
+    "question",
+    "answer",
+    "passage_id",
+    "passage_role",
+    "passage_text",
+    "alternate_evidence_ids",
+    "language_pair",
+    "removed_evidence_ids",
+    "evidence_passage_text",
+    "alternate_evidence_texts",
+    "removed_evidence_texts",
+    "review_status",
+    "my_notes"
+  ],
+  "category": {
+    "answerable": 311,
+    "naturally_unanswerable": 35,
+    "removed_evidence": 72
+  },
+  "unanswerable_type": {
+    "answerable": 311,
+    "hand_written_naturally_unanswerable": 35,
+    "removed_evidence": 72
+  },
+  "review_status": {
+    "human_reviewed": 251,
+    "unreviewed_population": 167
+  },
+  "question_type": {
+    "how_many": 49,
+    "what": 178,
+    "when": 66,
+    "where": 48,
+    "who": 61,
+    "why_how": 16
+  },
+  "answer_type": {
+    "not_applicable": 342,
+    "valid_full_date": 6,
+    "valid_number": 37,
+    "valid_year": 31,
+    "year_mismatch": 2
+  },
+  "year_question_share": {
+    "definition": "question_type == 'when' / rows",
+    "n": 66,
+    "total": 418,
+    "share": 0.157895
+  },
+  "explicit_year_share": {
+    "definition": "question text contains a 4-digit year / rows",
+    "n": 32,
+    "total": 418,
+    "share": 0.076555
+  },
+  "category_question_type": {
+    "answerable|how_many": 35,
+    "answerable|what": 137,
+    "answerable|when": 46,
+    "answerable|where": 42,
+    "answerable|who": 37,
+    "answerable|why_how": 14,
+    "naturally_unanswerable|how_many": 6,
+    "naturally_unanswerable|what": 4,
+    "naturally_unanswerable|when": 9,
+    "naturally_unanswerable|where": 2,
+    "naturally_unanswerable|who": 12,
+    "naturally_unanswerable|why_how": 2,
+    "removed_evidence|how_many": 8,
+    "removed_evidence|what": 37,
+    "removed_evidence|when": 11,
+    "removed_evidence|where": 4,
+    "removed_evidence|who": 12
+  }
+}
