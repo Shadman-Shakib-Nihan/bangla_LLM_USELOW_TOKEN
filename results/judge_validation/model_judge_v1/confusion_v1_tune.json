@@ -1,0 +1,38 @@
+{
+  "correct": {
+    "labels": [
+      "yes"
+    ],
+    "matrix": [
+      [
+        1
+      ]
+    ],
+    "rows": "human",
+    "cols": "judge"
+  },
+  "supported": {
+    "labels": [
+      "yes"
+    ],
+    "matrix": [
+      [
+        1
+      ]
+    ],
+    "rows": "human",
+    "cols": "judge"
+  },
+  "abstain_appropriate": {
+    "labels": [
+      "n/a"
+    ],
+    "matrix": [
+      [
+        1
+      ]
+    ],
+    "rows": "human",
+    "cols": "judge"
+  }
+}

@@ -1,0 +1,570 @@
+{
+  "api_verification": {
+    "key_loaded": true,
+    "key_disclosed": false,
+    "minimal_request_succeeded": true,
+    "model_requested_by_user": "gemini-3.1-flash",
+    "model_requested_available": false,
+    "model_used": "gemini-3.6-flash",
+    "quota_note": "No 429/billing failure; full judge prompts hit 503 high demand."
+  },
+  "frozen_prompt": null,
+  "prompt_revisions": [
+    {
+      "version": "v1",
+      "metrics": {
+        "correct": {
+          "n": 1,
+          "agreement": 1.0,
+          "kappa": 1.0,
+          "agreed": 1
+        },
+        "supported": {
+          "n": 1,
+          "agreement": 1.0,
+          "kappa": 1.0,
+          "agreed": 1
+        },
+        "abstain_appropriate": {
+          "n": 1,
+          "agreement": 1.0,
+          "kappa": 1.0,
+          "agreed": 1
+        }
+      },
+      "n_records": 1,
+      "deterministic_scorer": {
+        "deterministic_vs_human": {
+          "n": 1,
+          "agreement": 1.0,
+          "kappa": 1.0,
+          "agreed": 1
+        },
+        "deterministic_vs_judge": {
+          "n": 1,
+          "agreement": 1.0,
+          "kappa": 1.0,
+          "agreed": 1
+        },
+        "human_vs_judge": {
+          "n": 1,
+          "agreement": 1.0,
+          "kappa": 1.0,
+          "agreed": 1
+        }
+      },
+      "n_disagreements": 0
+    }
+  ],
+  "tune_rows_evaluated": 1,
+  "report_rows_evaluated": 0,
+  "tune_agreement": {
+    "correct": {
+      "n": 1,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "agreed": 1
+    },
+    "supported": {
+      "n": 1,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "agreed": 1
+    },
+    "abstain_appropriate": {
+      "n": 1,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "agreed": 1
+    }
+  },
+  "report_agreement": null,
+  "tune_confusion": {
+    "correct": {
+      "labels": [
+        "yes"
+      ],
+      "matrix": [
+        [
+          1
+        ]
+      ],
+      "rows": "human",
+      "cols": "judge"
+    },
+    "supported": {
+      "labels": [
+        "yes"
+      ],
+      "matrix": [
+        [
+          1
+        ]
+      ],
+      "rows": "human",
+      "cols": "judge"
+    },
+    "abstain_appropriate": {
+      "labels": [
+        "n/a"
+      ],
+      "matrix": [
+        [
+          1
+        ]
+      ],
+      "rows": "human",
+      "cols": "judge"
+    }
+  },
+  "report_confusion": null,
+  "tune_bootstrap": {
+    "correct": {
+      "n": 1,
+      "bootstrap_samples": 2000,
+      "agreement_ci95": [
+        1.0,
+        1.0
+      ],
+      "kappa_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "supported": {
+      "n": 1,
+      "bootstrap_samples": 2000,
+      "agreement_ci95": [
+        1.0,
+        1.0
+      ],
+      "kappa_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "abstain_appropriate": {
+      "n": 1,
+      "bootstrap_samples": 2000,
+      "agreement_ci95": [
+        1.0,
+        1.0
+      ],
+      "kappa_ci95": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "report_bootstrap": null,
+  "deterministic_scorer": {
+    "tune": {
+      "deterministic_vs_human": {
+        "n": 1,
+        "agreement": 1.0,
+        "kappa": 1.0,
+        "agreed": 1
+      },
+      "deterministic_vs_judge": {
+        "n": 1,
+        "agreement": 1.0,
+        "kappa": 1.0,
+        "agreed": 1
+      },
+      "human_vs_judge": {
+        "n": 1,
+        "agreement": 1.0,
+        "kappa": 1.0,
+        "agreed": 1
+      }
+    },
+    "report": null
+  },
+  "normalization": {
+    "fit": {
+      "status": "fit_on_tune_only",
+      "fit_split": "tune",
+      "fit_item_ids": [
+        "A:12204#8:131",
+        "A:249009#8:19",
+        "A:327781#3:136",
+        "A:347452#1:85",
+        "A:494099#8:107",
+        "A:497418#9:53",
+        "A:589444#1:138",
+        "A:65296#1:173",
+        "A:718811#3:126",
+        "B:377232#0:63",
+        "B:394252#1:56",
+        "B:704976#4:21",
+        "C:tydi_1cc5a84b4303c47c:122",
+        "C:tydi_6e1b869d760ede0b:134",
+        "C:tydi_ef98a8da82bd368b:104",
+        "cd_0022",
+        "cd_0058",
+        "cd_0101",
+        "cd_0155",
+        "cd_0159",
+        "cd_0165"
+      ],
+      "n_fit_rows": 51,
+      "selected_config": {
+        "variant": "baseline",
+        "rule": "near_match",
+        "threshold": 0.6
+      },
+      "selected_tune_metrics": {
+        "n": 51,
+        "correct_agreement": 0.843137,
+        "correct_kappa": 0.755981,
+        "abstain_agreement": 1.0,
+        "abstain_kappa": 1.0,
+        "objective": 0.843137
+      },
+      "tune_leaderboard": [
+        {
+          "config": {
+            "variant": "baseline",
+            "rule": "near_match",
+            "threshold": 0.6
+          },
+          "metrics": {
+            "n": 51,
+            "correct_agreement": 0.843137,
+            "correct_kappa": 0.755981,
+            "abstain_agreement": 1.0,
+            "abstain_kappa": 1.0,
+            "objective": 0.843137
+          }
+        },
+        {
+          "config": {
+            "variant": "collapse_repeats",
+            "rule": "near_match",
+            "threshold": 0.6
+          },
+          "metrics": {
+            "n": 51,
+            "correct_agreement": 0.843137,
+            "correct_kappa": 0.755981,
+            "abstain_agreement": 1.0,
+            "abstain_kappa": 1.0,
+            "objective": 0.843137
+          }
+        },
+        {
+          "config": {
+            "variant": "strip_after_semicolon",
+            "rule": "near_match",
+            "threshold": 0.6
+          },
+          "metrics": {
+            "n": 51,
+            "correct_agreement": 0.843137,
+            "correct_kappa": 0.755981,
+            "abstain_agreement": 1.0,
+            "abstain_kappa": 1.0,
+            "objective": 0.843137
+          }
+        },
+        {
+          "config": {
+            "variant": "strip_parentheticals",
+            "rule": "near_match",
+            "threshold": 0.6
+          },
+          "metrics": {
+            "n": 51,
+            "correct_agreement": 0.843137,
+            "correct_kappa": 0.755981,
+            "abstain_agreement": 1.0,
+            "abstain_kappa": 1.0,
+            "objective": 0.843137
+          }
+        },
+        {
+          "config": {
+            "variant": "baseline",
+            "rule": "near_match",
+            "threshold": 0.7
+          },
+          "metrics": {
+            "n": 51,
+            "correct_agreement": 0.823529,
+            "correct_kappa": 0.732205,
+            "abstain_agreement": 1.0,
+            "abstain_kappa": 1.0,
+            "objective": 0.823529
+          }
+        },
+        {
+          "config": {
+            "variant": "collapse_repeats",
+            "rule": "near_match",
+            "threshold": 0.7
+          },
+          "metrics": {
+            "n": 51,
+            "correct_agreement": 0.823529,
+            "correct_kappa": 0.732205,
+            "abstain_agreement": 1.0,
+            "abstain_kappa": 1.0,
+            "objective": 0.823529
+          }
+        },
+        {
+          "config": {
+            "variant": "strip_after_semicolon",
+            "rule": "near_match",
+            "threshold": 0.7
+          },
+          "metrics": {
+            "n": 51,
+            "correct_agreement": 0.823529,
+            "correct_kappa": 0.732205,
+            "abstain_agreement": 1.0,
+            "abstain_kappa": 1.0,
+            "objective": 0.823529
+          }
+        },
+        {
+          "config": {
+            "variant": "strip_parentheticals",
+            "rule": "near_match",
+            "threshold": 0.7
+          },
+          "metrics": {
+            "n": 51,
+            "correct_agreement": 0.823529,
+            "correct_kappa": 0.732205,
+            "abstain_agreement": 1.0,
+            "abstain_kappa": 1.0,
+            "objective": 0.823529
+          }
+        },
+        {
+          "config": {
+            "variant": "baseline",
+            "rule": "near_match",
+            "threshold": 0.75
+          },
+          "metrics": {
+            "n": 51,
+            "correct_agreement": 0.803922,
+            "correct_kappa": 0.709567,
+            "abstain_agreement": 1.0,
+            "abstain_kappa": 1.0,
+            "objective": 0.803922
+          }
+        },
+        {
+          "config": {
+            "variant": "baseline",
+            "rule": "near_match",
+            "threshold": 0.8
+          },
+          "metrics": {
+            "n": 51,
+            "correct_agreement": 0.803922,
+            "correct_kappa": 0.709567,
+            "abstain_agreement": 1.0,
+            "abstain_kappa": 1.0,
+            "objective": 0.803922
+          }
+        }
+      ],
+      "note": "No report-split labels or judge outputs were used to select the normalization."
+    },
+    "report_split": {
+      "n_rows": 89,
+      "before_baseline": {
+        "n": 89,
+        "correct_agreement": 0.842697,
+        "correct_kappa": 0.77083,
+        "abstain_agreement": 0.988764,
+        "abstain_kappa": 0.975769,
+        "objective": 0.842697
+      },
+      "after_selected": {
+        "n": 89,
+        "correct_agreement": 0.853933,
+        "correct_kappa": 0.781037,
+        "abstain_agreement": 0.988764,
+        "abstain_kappa": 0.975769,
+        "objective": 0.853933
+      },
+      "delta_correct_agreement": 0.011236,
+      "delta_correct_kappa": 0.010207,
+      "against_frozen_judge": {},
+      "baseline_config": {
+        "variant": "baseline",
+        "rule": "substring",
+        "threshold": null
+      },
+      "selected_config": {
+        "variant": "baseline",
+        "rule": "near_match",
+        "threshold": 0.6
+      }
+    }
+  },
+  "hidden_gold": {
+    "applicable": false,
+    "n_labeled_rows": 0,
+    "note": "Human sheets have no matches_hidden_gold labels; hidden-gold matching is reported as not applicable."
+  },
+  "disagreements": [],
+  "cost": {
+    "fresh_calls": 0,
+    "cached_calls": 1,
+    "cost_usd_est": 0.0,
+    "runs": [
+      {
+        "version": "v1",
+        "split": "tune",
+        "status": "stopped_api_error",
+        "fresh_calls": 0,
+        "cached_calls": 1,
+        "cost_usd_est": 0.0,
+        "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+        "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 0, \"pending_rows\": 51, \"cost_cap_usd\": 0.34076632}",
+        "correction": "cached-row cost excluded from ledger"
+      },
+      {
+        "version": "v1",
+        "split": "tune",
+        "status": "stopped_api_error",
+        "fresh_calls": 0,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0,
+        "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+        "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 1, \"pending_rows\": 50, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v1",
+        "split": "tune",
+        "status": "stopped_api_error",
+        "fresh_calls": 0,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0,
+        "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+        "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 1, \"pending_rows\": 50, \"cost_cap_usd\": 0.34076632}"
+      }
+    ]
+  },
+  "cost_estimate": {
+    "status": "awaiting_go_ahead",
+    "model_accepted": "gemini-3.6-flash",
+    "sample_n": 10,
+    "sample_input_tokens": [
+      974,
+      1649,
+      976,
+      476,
+      997,
+      1890,
+      987,
+      482,
+      538,
+      538
+    ],
+    "mean_input_tokens_per_row": 950.7,
+    "assumed_output_tokens_per_row": 120,
+    "cost_10_usd": 0.01163025,
+    "base_calls": 140,
+    "projected_base_usd": 0.1628235,
+    "tuning_worst_calls": 293,
+    "projected_worst_usd": 0.34076632,
+    "verification_cost_usd": 9.75e-06,
+    "pricing": {
+      "source": "https://aistudio.google.com/docs/pricing#gemini-3.6-flash",
+      "consulted": "2026-11-23",
+      "tier": "Paid Standard",
+      "input_per_m_usd": 0.75,
+      "output_per_m_usd": 3.75,
+      "note": "Prompts <=200k tokens; output price includes thinking tokens. Rates through 2026-12-31."
+    }
+  },
+  "checkpoint": {
+    "status": "blocked_api_503_full_prompts_after_wait_and_resume",
+    "generated_at_utc": "2026-11-23T21:05:00Z",
+    "api_key": {
+      "loaded_from": "bangla-rag/.env",
+      "loaded": true,
+      "value_disclosed": false,
+      "modified": false
+    },
+    "model": {
+      "requested_by_user": "gemini-3.1-flash",
+      "requested_model_available": false,
+      "requested_model_http_status": 404,
+      "user_decision": "keep existing gemini-3.6-flash",
+      "configured_and_used": "gemini-3.6-flash"
+    },
+    "quota": {
+      "minimal_requests_succeed": true,
+      "http_429_observed": false,
+      "billing_error_observed": false,
+      "note": "No quota-exhaustion or billing failure was observed. Large judge prompts fail with HTTP 503 UNAVAILABLE (high demand)."
+    },
+    "diagnostics": [
+      {
+        "test": "one-token generateContent, gemini-3.6-flash",
+        "result": "ok",
+        "model_version_returned": "gemini-3.6-flash"
+      },
+      {
+        "test": "structured-output call, 64 output tokens, gemini-3.6-flash",
+        "result": "ok"
+      },
+      {
+        "test": "short Bangla prompt, gemini-3.6-flash",
+        "result": "ok"
+      },
+      {
+        "test": "full judge prompt + responseSchema, gemini-3.6-flash",
+        "result": "503 UNAVAILABLE"
+      },
+      {
+        "test": "full judge prompt without responseSchema, gemini-3.6-flash",
+        "result": "503 UNAVAILABLE"
+      },
+      {
+        "test": "full judge prompt without thinkingConfig, gemini-3.6-flash",
+        "result": "503 UNAVAILABLE"
+      },
+      {
+        "test": "full judge prompt, gemini-3.1-flash-lite",
+        "result": "503 UNAVAILABLE"
+      }
+    ],
+    "checkpoint_preserved": {
+      "validation_and_split": "unchanged and valid (140 rows, 53 items, 21 tune / 32 report items)",
+      "judge_prompt_v1_md": "unchanged (sha256 6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee)",
+      "judge_v1_tune_jsonl_rows": 1,
+      "judge_v1_tune_valid_v1_rows": 1,
+      "stale_prompt_rows_backed_up": [
+        "judge_v1_tune.jsonl.stale-prompt.bak",
+        "judge_v1_tune.jsonl.stale.bak"
+      ],
+      "agreement_v1_tune_status": "stopped_api_error",
+      "fresh_judge_calls_completed": 0,
+      "cost_ledger_usd_est": 0.0,
+      "report_split_judge_run": "not started"
+    },
+    "resume_command": "bangla-rag/.venv/bin/python results/judge_validation/model_judge_v1/run_judge.py --version v1 --split tune --prompt judge_prompt_v1.md",
+    "resume_is_safe": true,
+    "resume_note": "Runner supports resume: completed rows are kept, pending rows only are called; 429 stops immediately; cost cap is enforced from cost_estimate.json.",
+    "updated_at_utc": "2026-11-23T15:39:09.878832+00:00",
+    "retry_attempts_after_prep": 1,
+    "test_results": {
+      "project_suite": "235 passed",
+      "judge_validation_suite": "8 passed, 2 skipped",
+      "files": [
+        "test_results_project.txt",
+        "test_results_judge.txt"
+      ]
+    },
+    "non_api_prep_complete": true
+  }
+}

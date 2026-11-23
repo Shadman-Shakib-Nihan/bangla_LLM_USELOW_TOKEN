@@ -1,0 +1,97 @@
+{
+  "seed": 20261112,
+  "source": "data/custom_final_v3.csv",
+  "source_sha256": "1849ac09a775d155e68d57dfa24820ef89a270c8dfe566205a49d2045a07c083",
+  "strata_fields": [
+    "category",
+    "unanswerable_type",
+    "review_status"
+  ],
+  "sizes": {
+    "pilot": 20,
+    "dev": 82,
+    "test": 316
+  },
+  "total": 418,
+  "pilot_target": {
+    "total": 20,
+    "answerable": 12,
+    "unanswerable": 8,
+    "answerable_observed": 12,
+    "unanswerable_observed": 8,
+    "human_reviewed_only": true
+  },
+  "dev_fraction_target": 0.25,
+  "dev_share_of_non_pilot": 0.20603,
+  "dev_share_of_eligible_non_pilot": 0.251534,
+  "constraints": {
+    "removal_items_test_only": true,
+    "removal_items_in_test": 72,
+    "splits_disjoint": true,
+    "split_ids_unique": true
+  },
+  "pilot_allocation": {
+    "answerable|answerable|human_reviewed": 12,
+    "naturally_unanswerable|hand_written_naturally_unanswerable|human_reviewed": 8
+  },
+  "dev_allocation": {
+    "answerable|answerable|human_reviewed": 33,
+    "answerable|answerable|unreviewed_population": 42,
+    "naturally_unanswerable|hand_written_naturally_unanswerable|human_reviewed": 7
+  },
+  "composition": {
+    "pilot": {
+      "n": 20,
+      "answerable": 12,
+      "unanswerable": 8,
+      "by_category": {
+        "answerable": 12,
+        "naturally_unanswerable": 8
+      },
+      "by_review_status": {
+        "human_reviewed": 20
+      },
+      "unanswerable_by_type": {
+        "naturally_unanswerable": 8
+      }
+    },
+    "dev": {
+      "n": 82,
+      "answerable": 75,
+      "unanswerable": 7,
+      "by_category": {
+        "answerable": 75,
+        "naturally_unanswerable": 7
+      },
+      "by_review_status": {
+        "human_reviewed": 40,
+        "unreviewed_population": 42
+      },
+      "unanswerable_by_type": {
+        "naturally_unanswerable": 7
+      }
+    },
+    "test": {
+      "n": 316,
+      "answerable": 224,
+      "unanswerable": 92,
+      "by_category": {
+        "answerable": 224,
+        "naturally_unanswerable": 20,
+        "removed_evidence": 72
+      },
+      "by_review_status": {
+        "human_reviewed": 191,
+        "unreviewed_population": 125
+      },
+      "unanswerable_by_type": {
+        "naturally_unanswerable": 20,
+        "removed_evidence": 72
+      }
+    }
+  },
+  "low_unanswerable_splits": [
+    "pilot",
+    "dev"
+  ]
+}

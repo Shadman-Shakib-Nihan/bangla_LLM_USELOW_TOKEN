@@ -1,0 +1,38 @@
+{
+  "correct": {
+    "n": 1,
+    "bootstrap_samples": 2000,
+    "agreement_ci95": [
+      1.0,
+      1.0
+    ],
+    "kappa_ci95": [
+      1.0,
+      1.0
+    ]
+  },
+  "supported": {
+    "n": 1,
+    "bootstrap_samples": 2000,
+    "agreement_ci95": [
+      1.0,
+      1.0
+    ],
+    "kappa_ci95": [
+      1.0,
+      1.0
+    ]
+  },
+  "abstain_appropriate": {
+    "n": 1,
+    "bootstrap_samples": 2000,
+    "agreement_ci95": [
+      1.0,
+      1.0
+    ],
+    "kappa_ci95": [
+      1.0,
+      1.0
+    ]
+  }
+}

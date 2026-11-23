@@ -1,0 +1,38 @@
+{
+  "fresh_calls": 0,
+  "cached_calls": 1,
+  "cost_usd_est": 0.0,
+  "runs": [
+    {
+      "version": "v1",
+      "split": "tune",
+      "status": "stopped_api_error",
+      "fresh_calls": 0,
+      "cached_calls": 1,
+      "cost_usd_est": 0.0,
+      "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+      "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 0, \"pending_rows\": 51, \"cost_cap_usd\": 0.34076632}",
+      "correction": "cached-row cost excluded from ledger"
+    },
+    {
+      "version": "v1",
+      "split": "tune",
+      "status": "stopped_api_error",
+      "fresh_calls": 0,
+      "cached_calls": 0,
+      "cost_usd_est": 0.0,
+      "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+      "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 1, \"pending_rows\": 50, \"cost_cap_usd\": 0.34076632}"
+    },
+    {
+      "version": "v1",
+      "split": "tune",
+      "status": "stopped_api_error",
+      "fresh_calls": 0,
+      "cached_calls": 0,
+      "cost_usd_est": 0.0,
+      "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+      "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 1, \"pending_rows\": 50, \"cost_cap_usd\": 0.34076632}"
+    }
+  ]
+}

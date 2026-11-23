@@ -1,0 +1,64 @@
+{
+  "seed": 20261112,
+  "source_csv": "data/custom_final_v3.csv",
+  "dev_split": "data/splits_v3b/dev.json",
+  "selected_items": "results/judge_validation/selected_items.json",
+  "output_dir": "results/judge_validation",
+  "model_requested": "gemini-3.1-flash-lite",
+  "model_verified": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "api_seed": 20261110,
+  "thinking_setting": {
+    "thinking_budget": 0
+  },
+  "max_output_tokens": 512,
+  "compression_budget_o200k": 512,
+  "retrieval": {
+    "policy": "question_text_only",
+    "top_k_C1": 5,
+    "top_k_C2_C3": 10,
+    "source": "Phase 3 dense e5-small artifacts",
+    "index": "FAISS IndexFlatIP over corpus units",
+    "model": "intfloat/multilingual-e5-small"
+  },
+  "configs": [
+    "C0",
+    "C1",
+    "C2",
+    "C3"
+  ],
+  "spending_cap_usd": 0.5,
+  "pricing": {
+    "source": "https://aistudio.google.com/docs/pricing#gemini-3.1-flash-lite",
+    "consulted": "2026-11-22",
+    "tier": "Paid Standard, text",
+    "input_per_m_usd": 0.25,
+    "output_per_m_usd": 1.5,
+    "note": "Output price includes thinking tokens."
+  },
+  "cache": {
+    "path": "results/phase5_v3/cache.sqlite",
+    "key": [
+      "model",
+      "thinking_setting",
+      "prompt_hash"
+    ]
+  },
+  "reuse_paths": {
+    "phase3_dense_retriever": "src/phase3_artifacts.py",
+    "phase3_rank_parents": "src/retrieval.py",
+    "phase4_e5_encoder_and_o200k": "experiments/phase4_context_compression.py",
+    "phase4_m1_m2": "src/compression.py",
+    "prompts_and_deterministic_scoring": "src/phase5_eval.py",
+    "gemini_client_and_error_helpers": "src/batch2_gemini.py"
+  },
+  "checkpoint": {
+    "n_items": 3,
+    "selection": "seeded stratified sample from selected 40: 2 answerable, 1 unanswerable",
+    "max_live_calls": 12
+  },
+  "retry": {
+    "max_attempts": 3,
+    "note": "initial call plus at most 2 retries for transient errors; 429 stops immediately"
+  }
+}

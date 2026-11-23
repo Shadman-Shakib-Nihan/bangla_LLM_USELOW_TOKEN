@@ -1,0 +1,78 @@
+{
+  "status": "pass",
+  "seed": 20261112,
+  "inputs": {
+    "pilot": {
+      "sheet": "bangla-rag/results/phase5_v3/label_sheet.csv",
+      "key": "bangla-rag/results/phase5_v3/label_key.csv",
+      "sheet_sha256": "ace73bc695e9d2d070f0da60a78223dd8fa2d9acb7ff7ef1f6b0fca1ef68abb9",
+      "key_sha256": "21743a75e29b0727bfbe77302d29835b300628d3b3209238f74515a414dd3155",
+      "n_rows": 80,
+      "n_items": 20,
+      "label_counts": {
+        "unanswerable_type": {
+          "answerable": 48,
+          "hand_written_naturally_unanswerable": 32
+        },
+        "human_correct": {
+          "yes": 32,
+          "no": 11,
+          "abstained": 35,
+          "partly": 2
+        },
+        "human_supported": {
+          "yes": 28,
+          "n/a": 51,
+          "partly": 1
+        },
+        "abstain_appropriate": {
+          "n/a": 45,
+          "yes": 32,
+          "no": 3
+        }
+      }
+    },
+    "dev": {
+      "sheet": "results/judge_validation/judge_label_sheet.csv",
+      "key": "results/judge_validation/judge_label_key.csv",
+      "sheet_sha256": "5710e713fd0e8039f3a3b6d50492887956172d633c804ff21843283cb8acc849",
+      "key_sha256": "836439baabe8f3a21bc613b49f67b8b248c66bd4d15d36b3cc3f6017f5b9fb28",
+      "n_rows": 60,
+      "n_items": 33,
+      "label_counts": {
+        "unanswerable_type": {
+          "answerable": 39,
+          "hand_written_naturally_unanswerable": 8,
+          "removed_evidence": 13
+        },
+        "human_correct": {
+          "yes": 25,
+          "partly": 4,
+          "no": 15,
+          "abstained": 16
+        },
+        "human_supported": {
+          "yes": 18,
+          "partly": 5,
+          "n/a": 29,
+          "no": 8
+        },
+        "abstain_appropriate": {
+          "n/a": 46,
+          "yes": 11,
+          "no": 3
+        }
+      }
+    }
+  },
+  "n_rows": 140,
+  "n_items": 53,
+  "category_item_counts": {
+    "answerable": 31,
+    "naturally_unanswerable": 14,
+    "removed_evidence": 8
+  },
+  "gold_typo_item": "cd_0058",
+  "gold_typo_rows": 3,
+  "problems": []
+}

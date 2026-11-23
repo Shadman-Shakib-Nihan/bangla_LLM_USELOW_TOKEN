@@ -1,0 +1,49 @@
+{
+  "versions": [
+    {
+      "version": "v1",
+      "metrics": {
+        "correct": {
+          "n": 1,
+          "agreement": 1.0,
+          "kappa": 1.0,
+          "agreed": 1
+        },
+        "supported": {
+          "n": 1,
+          "agreement": 1.0,
+          "kappa": 1.0,
+          "agreed": 1
+        },
+        "abstain_appropriate": {
+          "n": 1,
+          "agreement": 1.0,
+          "kappa": 1.0,
+          "agreed": 1
+        }
+      },
+      "n_records": 1,
+      "deterministic_scorer": {
+        "deterministic_vs_human": {
+          "n": 1,
+          "agreement": 1.0,
+          "kappa": 1.0,
+          "agreed": 1
+        },
+        "deterministic_vs_judge": {
+          "n": 1,
+          "agreement": 1.0,
+          "kappa": 1.0,
+          "agreed": 1
+        },
+        "human_vs_judge": {
+          "n": 1,
+          "agreement": 1.0,
+          "kappa": 1.0,
+          "agreed": 1
+        }
+      },
+      "n_disagreements": 0
+    }
+  ]
+}

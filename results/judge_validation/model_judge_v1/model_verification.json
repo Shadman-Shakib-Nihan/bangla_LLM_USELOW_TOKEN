@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "requested_candidates": [
+    "gemini-3.6-flash"
+  ],
+  "accepted_model": "gemini-3.6-flash",
+  "returned_model": null,
+  "text": "H",
+  "usage": {
+    "input_tokens": 8,
+    "output_tokens": 1,
+    "thinking_tokens": 3,
+    "total_tokens": 12
+  },
+  "attempts": []
+}

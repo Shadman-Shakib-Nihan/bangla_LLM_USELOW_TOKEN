@@ -1,0 +1,33 @@
+{
+  "status": "awaiting_go_ahead",
+  "model_accepted": "gemini-3.6-flash",
+  "sample_n": 10,
+  "sample_input_tokens": [
+    974,
+    1649,
+    976,
+    476,
+    997,
+    1890,
+    987,
+    482,
+    538,
+    538
+  ],
+  "mean_input_tokens_per_row": 950.7,
+  "assumed_output_tokens_per_row": 120,
+  "cost_10_usd": 0.01163025,
+  "base_calls": 140,
+  "projected_base_usd": 0.1628235,
+  "tuning_worst_calls": 293,
+  "projected_worst_usd": 0.34076632,
+  "verification_cost_usd": 9.75e-06,
+  "pricing": {
+    "source": "https://aistudio.google.com/docs/pricing#gemini-3.6-flash",
+    "consulted": "2026-11-23",
+    "tier": "Paid Standard",
+    "input_per_m_usd": 0.75,
+    "output_per_m_usd": 3.75,
+    "note": "Prompts <=200k tokens; output price includes thinking tokens. Rates through 2026-12-31."
+  }
+}

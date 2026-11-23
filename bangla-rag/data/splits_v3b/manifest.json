@@ -1,0 +1,163 @@
+{
+  "seed": 20261112,
+  "source": "data/custom_final_v3.csv",
+  "source_sha256": "1849ac09a775d155e68d57dfa24820ef89a270c8dfe566205a49d2045a07c083",
+  "source_read_only": true,
+  "split_dir": "data/splits_v3b",
+  "pilot_source": "data/splits_v3/pilot.json",
+  "pilot_source_sha256": "b341a22d878f63b5d431680c820f3324f0dd50a8b2b6504122f6290890ef7123",
+  "splits_v3_dir_sha256_before": "286a4ca52eae987d86c14308156f5fd5056e410c9c74ae56129ac21289d04f01",
+  "splits_v3_dir_sha256_after": "286a4ca52eae987d86c14308156f5fd5056e410c9c74ae56129ac21289d04f01",
+  "id_hash_definition": "sha256 of concatenated lines '<split>\\t<source_record_id>\\n' in split order pilot,dev,test with ids sorted",
+  "chosen_ids_sha256": "89e7dc6731544cc5a53f4b62c0d13d6e7433f11d6682322337c296fb730853c9",
+  "per_split_ids_sha256": {
+    "pilot": "87df14a2c593d4349a17c42ef5959989b70251c142e375306f99cd30e1f922ca",
+    "dev": "9176a377b2e6de1298f5a03847f909fdeba5bdbed22d18a71ae5a65e8676c46e",
+    "test": "1963be00417c63cd22aca8c1d59aa26b6e95822824a49e1b1284a07e21eff8aa"
+  },
+  "sizes": {
+    "pilot": 20,
+    "dev": 123,
+    "test": 275
+  },
+  "unanswerable_counts": {
+    "pilot": 8,
+    "dev": 48,
+    "test": 51
+  },
+  "unreviewed_share": {
+    "pilot": 0.0,
+    "dev": 0.341463,
+    "test": 0.454545
+  },
+  "category_counts": {
+    "pilot": {
+      "answerable": 12,
+      "naturally_unanswerable": 8
+    },
+    "dev": {
+      "answerable": 75,
+      "naturally_unanswerable": 12,
+      "removed_evidence": 36
+    },
+    "test": {
+      "answerable": 224,
+      "naturally_unanswerable": 15,
+      "removed_evidence": 36
+    }
+  },
+  "distributions": {
+    "pilot": {
+      "category": {
+        "answerable": 12,
+        "naturally_unanswerable": 8
+      },
+      "unanswerable_type": {
+        "answerable": 12,
+        "hand_written_naturally_unanswerable": 8
+      },
+      "question_type": {
+        "how_many": 2,
+        "what": 8,
+        "when": 2,
+        "where": 2,
+        "who": 3,
+        "why_how": 3
+      },
+      "review_status": {
+        "human_reviewed": 20
+      }
+    },
+    "dev": {
+      "category": {
+        "answerable": 75,
+        "naturally_unanswerable": 12,
+        "removed_evidence": 36
+      },
+      "unanswerable_type": {
+        "answerable": 75,
+        "hand_written_naturally_unanswerable": 12,
+        "removed_evidence": 36
+      },
+      "question_type": {
+        "how_many": 15,
+        "what": 53,
+        "when": 20,
+        "where": 13,
+        "who": 19,
+        "why_how": 3
+      },
+      "review_status": {
+        "human_reviewed": 81,
+        "unreviewed_population": 42
+      }
+    },
+    "test": {
+      "category": {
+        "answerable": 224,
+        "naturally_unanswerable": 15,
+        "removed_evidence": 36
+      },
+      "unanswerable_type": {
+        "answerable": 224,
+        "hand_written_naturally_unanswerable": 15,
+        "removed_evidence": 36
+      },
+      "question_type": {
+        "how_many": 32,
+        "what": 117,
+        "when": 44,
+        "where": 33,
+        "who": 39,
+        "why_how": 10
+      },
+      "review_status": {
+        "human_reviewed": 150,
+        "unreviewed_population": 125
+      }
+    }
+  },
+  "multi_row_groups": [
+    {
+      "ids": [
+        "C:tydi_bdd45588b6facee7:123",
+        "C:tydi_bdd45588b6facee7:129"
+      ],
+      "category": "removed_evidence",
+      "question_type": "when",
+      "review_status": "human_reviewed",
+      "split": "dev"
+    }
+  ],
+  "cross_split_groups": [],
+  "allocation": {
+    "pilot": "unchanged from data/splits_v3/pilot.json",
+    "removal": {
+      "dev": 36,
+      "test": 36,
+      "stratified_by": [
+        "question_type"
+      ]
+    },
+    "handwritten": {
+      "pilot": 8,
+      "dev": 12,
+      "test": 15,
+      "stratified_by": [
+        "question_type"
+      ],
+      "note": "27 handwritten rows remain after the fixed pilot"
+    },
+    "answerable": {
+      "pilot": 12,
+      "dev": 75,
+      "test": 224,
+      "dev_share_of_remaining": 0.250836,
+      "stratified_by": [
+        "question_type",
+        "review_status"
+      ]
+    }
+  },
+  "group_rule": "connected components over shared identifiers: passage_id or any removed_evidence_ids value"
+}

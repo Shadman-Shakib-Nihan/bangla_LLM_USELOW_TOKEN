@@ -1,0 +1,64 @@
+{
+  "seed": 20261112,
+  "api_seed": 20261112,
+  "temperature": 0.0,
+  "thinking_budget": 0,
+  "max_output_tokens": 256,
+  "model_requested": "gemini-3.5-flash (routed to gemini-3.6-flash)",
+  "model_accepted": "gemini-3.6-flash",
+  "model_returned": null,
+  "response_schema": {
+    "type": "OBJECT",
+    "properties": {
+      "correct": {
+        "type": "STRING",
+        "enum": [
+          "yes",
+          "partly",
+          "no",
+          "abstained"
+        ]
+      },
+      "supported": {
+        "type": "STRING",
+        "enum": [
+          "yes",
+          "partly",
+          "no",
+          "n/a"
+        ]
+      },
+      "abstain_appropriate": {
+        "type": "STRING",
+        "enum": [
+          "yes",
+          "no",
+          "n/a"
+        ]
+      },
+      "reason": {
+        "type": "STRING"
+      }
+    },
+    "required": [
+      "correct",
+      "supported",
+      "abstain_appropriate",
+      "reason"
+    ]
+  },
+  "cache_key": [
+    "model",
+    "thinking_budget",
+    "prompt_hash"
+  ],
+  "cache_path": "results/judge_validation/model_judge_v1/judge_cache.sqlite",
+  "pricing": {
+    "source": "https://aistudio.google.com/docs/pricing#gemini-3.6-flash",
+    "consulted": "2026-11-23",
+    "tier": "Paid Standard",
+    "input_per_m_usd": 0.75,
+    "output_per_m_usd": 3.75,
+    "note": "Prompts <=200k tokens; output price includes thinking tokens. Rates through 2026-12-31."
+  }
+}

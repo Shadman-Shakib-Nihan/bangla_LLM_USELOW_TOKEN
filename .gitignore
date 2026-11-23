@@ -10,6 +10,13 @@ __pycache__/
 .env.*
 !.env.example
 
+# Regenerable API/tokenizer caches and stale backups
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.bak
+**/data/tiktoken/
+
 # Logs and editor/OS scratch
 *.log
 logs/

@@ -1,0 +1,99 @@
+{
+  "status": "checkpoint_complete_awaiting_go_ahead",
+  "generated_at_utc": "2026-11-22T19:13:44.624513+00:00",
+  "seed": 20261112,
+  "model": {
+    "configured_model": "gemini-3.1-flash-lite",
+    "returned_model": "gemini-3.1-flash-lite",
+    "verified_at_utc": "2026-11-22T19:13:10.992325+00:00",
+    "temperature": 0.0,
+    "thinking_setting": {
+      "thinking_budget": 0
+    },
+    "max_output_tokens_verification": 1,
+    "prompt_hash": "775a61d9f41e965e92bf824a51c19ffc778c9c6a194869a2571438c643ab8bb6",
+    "usage": {
+      "input_tokens": 6,
+      "output_tokens": null,
+      "thinking_tokens": null,
+      "total_tokens": 6
+    }
+  },
+  "temperature": 0.0,
+  "thinking_setting": {
+    "thinking_budget": 0
+  },
+  "compression_budget_o200k": 512,
+  "cap_usd": 0.5,
+  "pricing": {
+    "source": "https://aistudio.google.com/docs/pricing#gemini-3.1-flash-lite",
+    "consulted": "2026-11-22",
+    "tier": "Paid Standard, text",
+    "input_per_m_usd": 0.25,
+    "output_per_m_usd": 1.5,
+    "note": "Output price includes thinking tokens."
+  },
+  "checkpoint_item_ids": [
+    "A:497418#9:53",
+    "C:tydi_351e5994413b22b4:126",
+    "cd_0049"
+  ],
+  "checkpoint_result_count": 12,
+  "fresh_checkpoint_calls": 12,
+  "token_means_per_config": {
+    "C0": {
+      "mean_prompt_tokens": 53.667,
+      "mean_output_tokens": 11.333,
+      "mean_thinking_tokens": 0,
+      "mean_cost_usd": 3.042e-05,
+      "n": 3
+    },
+    "C1": {
+      "mean_prompt_tokens": 1020.667,
+      "mean_output_tokens": 9.667,
+      "mean_thinking_tokens": 0,
+      "mean_cost_usd": 0.00026967,
+      "n": 3
+    },
+    "C2": {
+      "mean_prompt_tokens": 438.667,
+      "mean_output_tokens": 10.333,
+      "mean_thinking_tokens": 0,
+      "mean_cost_usd": 0.00012517,
+      "n": 3
+    },
+    "C3": {
+      "mean_prompt_tokens": 446,
+      "mean_output_tokens": 8.667,
+      "mean_thinking_tokens": 0,
+      "mean_cost_usd": 0.0001245,
+      "n": 3
+    }
+  },
+  "rerun_item_id": "A:497418#9:53",
+  "rerun_cache_count_before": 93,
+  "rerun_cache_count_after": 93,
+  "rerun_new_calls": 0,
+  "rerun_zero_new_calls": true,
+  "projection": {
+    "n_checkpoint_results": 12,
+    "n_fresh_calls": 12,
+    "n_projected_rows": 12,
+    "avg_cost_per_result_usd": 0.0001374375,
+    "max_cost_per_result_usd": 0.00039,
+    "per_config_avg_cost_usd": {
+      "C0": 3.0416666666666666e-05,
+      "C1": 0.0002696666666666667,
+      "C2": 0.00012516666666666666,
+      "C3": 0.00012450000000000002
+    },
+    "projected_80_overall_avg_usd": 0.02199,
+    "projected_80_per_config_usd": 0.021990000000000003,
+    "projected_80_upper_usd": 0.0624
+  },
+  "projected_160_usd": 0.02199,
+  "projected_160_upper_usd": 0.0624,
+  "under_cap": true,
+  "retrieval_note": "Only item['question'] is embedded and placed in prompts; gold answers, gold passages, and evidence ids are never used for retrieval or prompts.",
+  "c0_note": "C0 uses a different DONT_KNOW instruction and is a general-knowledge memory baseline, not a retrieval ablation."
+}

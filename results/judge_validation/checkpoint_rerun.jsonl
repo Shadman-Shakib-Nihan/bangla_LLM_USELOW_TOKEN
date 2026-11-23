@@ -1,0 +1,4 @@
+{"item_id": "A:497418#9:53", "config": "C0", "cache_hit": true, "new_call": false, "prompt_hash": "e7f65f753f4712cf6f6cca47ed32cd61d4e2f1af5b66db496ae24eb8ba7d80c5", "latency_seconds": 0.000124}
+{"item_id": "A:497418#9:53", "config": "C1", "cache_hit": true, "new_call": false, "prompt_hash": "394bf88e70a0016d3501e39b6f34a863c7bc663cfa102aff0639433766d5ee85", "latency_seconds": 0.000714}
+{"item_id": "A:497418#9:53", "config": "C2", "cache_hit": true, "new_call": false, "prompt_hash": "4c523f04a5875cf67c1c56c1a8fbed49e2bb36f8bcdb885c4123118e50a3b210", "latency_seconds": 0.000253}
+{"item_id": "A:497418#9:53", "config": "C3", "cache_hit": true, "new_call": false, "prompt_hash": "3d281e080612060ee5c35e02a6e0a2c7ec202d9f50462108227d6d8daf2882ce", "latency_seconds": 0.000272}

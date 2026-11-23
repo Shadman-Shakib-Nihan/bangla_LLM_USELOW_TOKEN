@@ -1,0 +1,194 @@
+{
+  "status": "fit_on_tune_only",
+  "fit_split": "tune",
+  "fit_item_ids": [
+    "A:12204#8:131",
+    "A:249009#8:19",
+    "A:327781#3:136",
+    "A:347452#1:85",
+    "A:494099#8:107",
+    "A:497418#9:53",
+    "A:589444#1:138",
+    "A:65296#1:173",
+    "A:718811#3:126",
+    "B:377232#0:63",
+    "B:394252#1:56",
+    "B:704976#4:21",
+    "C:tydi_1cc5a84b4303c47c:122",
+    "C:tydi_6e1b869d760ede0b:134",
+    "C:tydi_ef98a8da82bd368b:104",
+    "cd_0022",
+    "cd_0058",
+    "cd_0101",
+    "cd_0155",
+    "cd_0159",
+    "cd_0165"
+  ],
+  "n_fit_rows": 51,
+  "selected_config": {
+    "variant": "baseline",
+    "rule": "near_match",
+    "threshold": 0.6
+  },
+  "selected_tune_metrics": {
+    "n": 51,
+    "correct_agreement": 0.843137,
+    "correct_kappa": 0.755981,
+    "abstain_agreement": 1.0,
+    "abstain_kappa": 1.0,
+    "objective": 0.843137
+  },
+  "tune_leaderboard": [
+    {
+      "config": {
+        "variant": "baseline",
+        "rule": "near_match",
+        "threshold": 0.6
+      },
+      "metrics": {
+        "n": 51,
+        "correct_agreement": 0.843137,
+        "correct_kappa": 0.755981,
+        "abstain_agreement": 1.0,
+        "abstain_kappa": 1.0,
+        "objective": 0.843137
+      }
+    },
+    {
+      "config": {
+        "variant": "collapse_repeats",
+        "rule": "near_match",
+        "threshold": 0.6
+      },
+      "metrics": {
+        "n": 51,
+        "correct_agreement": 0.843137,
+        "correct_kappa": 0.755981,
+        "abstain_agreement": 1.0,
+        "abstain_kappa": 1.0,
+        "objective": 0.843137
+      }
+    },
+    {
+      "config": {
+        "variant": "strip_after_semicolon",
+        "rule": "near_match",
+        "threshold": 0.6
+      },
+      "metrics": {
+        "n": 51,
+        "correct_agreement": 0.843137,
+        "correct_kappa": 0.755981,
+        "abstain_agreement": 1.0,
+        "abstain_kappa": 1.0,
+        "objective": 0.843137
+      }
+    },
+    {
+      "config": {
+        "variant": "strip_parentheticals",
+        "rule": "near_match",
+        "threshold": 0.6
+      },
+      "metrics": {
+        "n": 51,
+        "correct_agreement": 0.843137,
+        "correct_kappa": 0.755981,
+        "abstain_agreement": 1.0,
+        "abstain_kappa": 1.0,
+        "objective": 0.843137
+      }
+    },
+    {
+      "config": {
+        "variant": "baseline",
+        "rule": "near_match",
+        "threshold": 0.7
+      },
+      "metrics": {
+        "n": 51,
+        "correct_agreement": 0.823529,
+        "correct_kappa": 0.732205,
+        "abstain_agreement": 1.0,
+        "abstain_kappa": 1.0,
+        "objective": 0.823529
+      }
+    },
+    {
+      "config": {
+        "variant": "collapse_repeats",
+        "rule": "near_match",
+        "threshold": 0.7
+      },
+      "metrics": {
+        "n": 51,
+        "correct_agreement": 0.823529,
+        "correct_kappa": 0.732205,
+        "abstain_agreement": 1.0,
+        "abstain_kappa": 1.0,
+        "objective": 0.823529
+      }
+    },
+    {
+      "config": {
+        "variant": "strip_after_semicolon",
+        "rule": "near_match",
+        "threshold": 0.7
+      },
+      "metrics": {
+        "n": 51,
+        "correct_agreement": 0.823529,
+        "correct_kappa": 0.732205,
+        "abstain_agreement": 1.0,
+        "abstain_kappa": 1.0,
+        "objective": 0.823529
+      }
+    },
+    {
+      "config": {
+        "variant": "strip_parentheticals",
+        "rule": "near_match",
+        "threshold": 0.7
+      },
+      "metrics": {
+        "n": 51,
+        "correct_agreement": 0.823529,
+        "correct_kappa": 0.732205,
+        "abstain_agreement": 1.0,
+        "abstain_kappa": 1.0,
+        "objective": 0.823529
+      }
+    },
+    {
+      "config": {
+        "variant": "baseline",
+        "rule": "near_match",
+        "threshold": 0.75
+      },
+      "metrics": {
+        "n": 51,
+        "correct_agreement": 0.803922,
+        "correct_kappa": 0.709567,
+        "abstain_agreement": 1.0,
+        "abstain_kappa": 1.0,
+        "objective": 0.803922
+      }
+    },
+    {
+      "config": {
+        "variant": "baseline",
+        "rule": "near_match",
+        "threshold": 0.8
+      },
+      "metrics": {
+        "n": 51,
+        "correct_agreement": 0.803922,
+        "correct_kappa": 0.709567,
+        "abstain_agreement": 1.0,
+        "abstain_kappa": 1.0,
+        "objective": 0.803922
+      }
+    }
+  ],
+  "note": "No report-split labels or judge outputs were used to select the normalization."
+}

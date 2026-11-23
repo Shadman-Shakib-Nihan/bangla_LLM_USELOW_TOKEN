@@ -1,0 +1,56 @@
+{
+  "status": "calls_complete_label_sheet_written",
+  "generated_at_utc": "2026-11-22T19:35:39.237485+00:00",
+  "seed": 20261112,
+  "model": "gemini-3.1-flash-lite",
+  "model_verification": {
+    "configured_model": "gemini-3.1-flash-lite",
+    "returned_model": "gemini-3.1-flash-lite",
+    "verified_at_utc": "2026-11-22T19:13:10.992325+00:00",
+    "temperature": 0.0,
+    "thinking_setting": {
+      "thinking_budget": 0
+    },
+    "max_output_tokens_verification": 1,
+    "prompt_hash": "775a61d9f41e965e92bf824a51c19ffc778c9c6a194869a2571438c643ab8bb6",
+    "usage": {
+      "input_tokens": 6,
+      "output_tokens": null,
+      "thinking_tokens": null,
+      "total_tokens": 6
+    }
+  },
+  "temperature": 0.0,
+  "thinking_setting": {
+    "thinking_budget": 0
+  },
+  "compression_budget_o200k": 512,
+  "n_results": 160,
+  "n_fresh_calls": 148,
+  "n_cache_hits": 12,
+  "budget": {
+    "calls": 148,
+    "cached_calls": 12,
+    "failed_calls": 0,
+    "input_tokens": 63578,
+    "output_tokens": 1604,
+    "thinking_tokens": 0,
+    "cost_usd_est": 0.0183005,
+    "cap_usd": 0.5,
+    "pricing_usd_per_1m_tokens": {
+      "input": 0.25,
+      "output": 1.5
+    }
+  },
+  "pricing": {
+    "source": "https://aistudio.google.com/docs/pricing#gemini-3.1-flash-lite",
+    "consulted": "2026-11-22",
+    "tier": "Paid Standard, text",
+    "input_per_m_usd": 0.25,
+    "output_per_m_usd": 1.5,
+    "note": "Output price includes thinking tokens."
+  },
+  "label_sheet": "results/judge_validation/judge_label_sheet.csv",
+  "label_key": "results/judge_validation/judge_label_key.csv",
+  "c0_note": "C0 uses a different instruction and is a general-knowledge memory baseline, not an ablation of retrieval."
+}

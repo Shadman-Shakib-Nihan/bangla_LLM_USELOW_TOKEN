@@ -1,0 +1,1 @@
+.venv/bin/python results/judge_validation/run_judge_validation.py --mode full

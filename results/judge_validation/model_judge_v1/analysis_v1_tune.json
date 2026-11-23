@@ -1,0 +1,50 @@
+{
+  "version": "v1",
+  "split": "tune",
+  "n_records": 1,
+  "columns": {
+    "correct": {
+      "n": 1,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "agreed": 1
+    },
+    "supported": {
+      "n": 1,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "agreed": 1
+    },
+    "abstain_appropriate": {
+      "n": 1,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "agreed": 1
+    }
+  },
+  "deterministic_scorer": {
+    "deterministic_vs_human": {
+      "n": 1,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "agreed": 1
+    },
+    "deterministic_vs_judge": {
+      "n": 1,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "agreed": 1
+    },
+    "human_vs_judge": {
+      "n": 1,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "agreed": 1
+    }
+  },
+  "hidden_gold": {
+    "applicable": false,
+    "n_labeled_rows": 0,
+    "note": "Human sheets have no matches_hidden_gold labels; hidden-gold matching is reported as not applicable."
+  }
+}
