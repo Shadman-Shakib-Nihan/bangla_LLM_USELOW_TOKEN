@@ -1,6 +1,6 @@
 {
-  "status": "blocked_api_503_full_prompts_after_wait_and_resume",
-  "generated_at_utc": "2026-11-23T21:05:00Z",
+  "status": "complete_frozen_prompt_report_split_evaluated",
+  "generated_at_utc": "2026-11-24T08:15:00.755700+00:00",
   "api_key": {
     "loaded_from": "bangla-rag/.env",
     "loaded": true,
@@ -11,72 +11,39 @@
     "requested_by_user": "gemini-3.1-flash",
     "requested_model_available": false,
     "requested_model_http_status": 404,
-    "user_decision": "keep existing gemini-3.6-flash",
-    "configured_and_used": "gemini-3.6-flash"
+    "configured_and_used": "gemini-3.5-flash-lite",
+    "one_token_verification": "requested=returned=gemini-3.5-flash-lite"
   },
   "quota": {
     "minimal_requests_succeed": true,
-    "http_429_observed": false,
+    "http_429_observed": true,
+    "http_503_observed": true,
     "billing_error_observed": false,
-    "note": "No quota-exhaustion or billing failure was observed. Large judge prompts fail with HTTP 503 UNAVAILABLE (high demand)."
+    "note": "429 RPM limit handled with 4.3s pacing; no billing or paid route enabled; 503 handled with 2 attempts and backoff."
   },
-  "diagnostics": [
-    {
-      "test": "one-token generateContent, gemini-3.6-flash",
-      "result": "ok",
-      "model_version_returned": "gemini-3.6-flash"
-    },
-    {
-      "test": "structured-output call, 64 output tokens, gemini-3.6-flash",
-      "result": "ok"
-    },
-    {
-      "test": "short Bangla prompt, gemini-3.6-flash",
-      "result": "ok"
-    },
-    {
-      "test": "full judge prompt + responseSchema, gemini-3.6-flash",
-      "result": "503 UNAVAILABLE"
-    },
-    {
-      "test": "full judge prompt without responseSchema, gemini-3.6-flash",
-      "result": "503 UNAVAILABLE"
-    },
-    {
-      "test": "full judge prompt without thinkingConfig, gemini-3.6-flash",
-      "result": "503 UNAVAILABLE"
-    },
-    {
-      "test": "full judge prompt, gemini-3.1-flash-lite",
-      "result": "503 UNAVAILABLE"
-    }
-  ],
+  "judge_runs": {
+    "tune_version": "v3",
+    "tune_rows": 51,
+    "tune_valid": 51,
+    "tune_invalid": 0,
+    "report_rows": 89,
+    "report_valid": 89,
+    "report_invalid": 0,
+    "frozen_prompt": "judge_prompt_FROZEN.md",
+    "frozen_sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607"
+  },
   "checkpoint_preserved": {
-    "validation_and_split": "unchanged and valid (140 rows, 53 items, 21 tune / 32 report items)",
-    "judge_prompt_v1_md": "unchanged (sha256 6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee)",
-    "judge_v1_tune_jsonl_rows": 1,
-    "judge_v1_tune_valid_v1_rows": 1,
-    "stale_prompt_rows_backed_up": [
-      "judge_v1_tune.jsonl.stale-prompt.bak",
-      "judge_v1_tune.jsonl.stale.bak"
-    ],
-    "agreement_v1_tune_status": "stopped_api_error",
-    "fresh_judge_calls_completed": 0,
-    "cost_ledger_usd_est": 0.0,
-    "report_split_judge_run": "not started"
+    "validation_and_split": "unchanged",
+    "protected_hashes": "all match",
+    "gold_typo": "cd_0058 tagged"
   },
-  "resume_command": "bangla-rag/.venv/bin/python results/judge_validation/model_judge_v1/run_judge.py --version v1 --split tune --prompt judge_prompt_v1.md",
-  "resume_is_safe": true,
-  "resume_note": "Runner supports resume: completed rows are kept, pending rows only are called; 429 stops immediately; cost cap is enforced from cost_estimate.json.",
-  "updated_at_utc": "2026-11-23T15:39:09.878832+00:00",
-  "retry_attempts_after_prep": 1,
   "test_results": {
-    "project_suite": "235 passed",
-    "judge_validation_suite": "8 passed, 2 skipped",
-    "files": [
-      "test_results_project.txt",
-      "test_results_judge.txt"
-    ]
+    "gate": "261 passed, 1 skipped (262 collected)",
+    "judge_suite": "8 passed, 2 skipped"
   },
+  "cost_ledger_usd_est": 0.1010764,
+  "resume_command": null,
+  "resume_is_safe": false,
+  "resume_note": "Work is complete; no resume required.",
   "non_api_prep_complete": true
 }

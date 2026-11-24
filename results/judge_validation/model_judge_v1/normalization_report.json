@@ -213,7 +213,18 @@
     },
     "delta_correct_agreement": 0.011236,
     "delta_correct_kappa": 0.010207,
-    "against_frozen_judge": {},
+    "against_frozen_judge": {
+      "before": {
+        "n": 89,
+        "agreement_vs_judge": 0.910112,
+        "kappa_vs_judge": 0.866617
+      },
+      "after": {
+        "n": 89,
+        "agreement_vs_judge": 0.910112,
+        "kappa_vs_judge": 0.866617
+      }
+    },
     "baseline_config": {
       "variant": "baseline",
       "rule": "substring",

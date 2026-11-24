@@ -1,0 +1,34 @@
+{
+  "n": 51,
+  "columns": {
+    "correct": {
+      "n": 51,
+      "agreement": 0.921569,
+      "kappa": 0.87696,
+      "agreed": 47
+    },
+    "supported": {
+      "n": 51,
+      "agreement": 0.921569,
+      "kappa": 0.843678,
+      "agreed": 47
+    },
+    "abstain_appropriate": {
+      "n": 51,
+      "agreement": 0.960784,
+      "kappa": 0.919811,
+      "agreed": 49
+    }
+  },
+  "version": "v3",
+  "split": "tune",
+  "status": "complete",
+  "prompt_file": "judge_prompt_v3.md",
+  "prompt_sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607",
+  "model": "gemini-3.5-flash-lite",
+  "fresh_calls": 51,
+  "cached_calls": 0,
+  "cost_usd_est": 0.0212036,
+  "invalid_outputs": 0,
+  "error": null
+}

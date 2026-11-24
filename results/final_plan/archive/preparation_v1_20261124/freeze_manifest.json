@@ -1,0 +1,72 @@
+{
+  "status": "planning_only_do_not_run",
+  "purpose": "Pre-run freeze gate for the final test run. Recompute and fail on any mismatch.",
+  "paths": {
+    "judge_prompt": {
+      "path": "results/judge_validation/model_judge_v1/judge_prompt_FROZEN.md",
+      "sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607"
+    },
+    "judge_config": {
+      "path": "results/judge_validation/model_judge_v1/judge_config.json",
+      "sha256": "bf59f1fc3aa7848b674a3babd37f3f5873b122f4140b82e33afe0e1baa25904e"
+    },
+    "generation_prompts": {
+      "path": "bangla-rag/results/phase5_v3/prompts.md",
+      "sha256": "23ec4dcd64506d77ef10fabc6bd0661789a736b4381c918bd0d235faea70a849"
+    },
+    "generation_config": {
+      "path": "bangla-rag/results/phase5_v3/config.json",
+      "sha256": "657707d3f39a58c5a52266d42b6dab6ea5effd2828bf4df0384d1473526f38ae"
+    },
+    "final_run_config": {
+      "path": "results/final_plan/final_run_config.json",
+      "sha256": "9256e245e56942c49ad4deee323b16c2961693495c1050bd0c647834c613b01a"
+    },
+    "source_data": {
+      "path": "bangla-rag/data/custom_final_v3.csv",
+      "sha256": "1849ac09a775d155e68d57dfa24820ef89a270c8dfe566205a49d2045a07c083"
+    },
+    "splits": {
+      "pilot": {
+        "path": "bangla-rag/data/splits_v3b/pilot.json",
+        "sha256": "b341a22d878f63b5d431680c820f3324f0dd50a8b2b6504122f6290890ef7123"
+      },
+      "dev": {
+        "path": "bangla-rag/data/splits_v3b/dev.json",
+        "sha256": "6d858dfeb45b8f9cc509c76d2e8e5390b8c66f963958198055dc71b587f4590f"
+      },
+      "test": {
+        "path": "bangla-rag/data/splits_v3b/test.json",
+        "sha256": "71c763c92c30dbeb8452324a02dab25d2b8427d2ee3f0f5ab7fbc1aff5899d8e"
+      },
+      "manifest": {
+        "path": "bangla-rag/data/splits_v3b/manifest.json",
+        "sha256": "29388e027703b07be260a2c36ba16f1f26d71e07a894af7ec30e6f77c33e3e0b"
+      }
+    }
+  },
+  "seeds": {
+    "split_seed": 20261112,
+    "generation_api_seed": 20261110,
+    "spot_check_seed": 20261124
+  },
+  "models": {
+    "generation": "gemini-3.1-flash-lite",
+    "judge": "gemini-3.5-flash-lite"
+  },
+  "finalists": [
+    "C0",
+    "dense_top5_C1",
+    "M1_B512",
+    "M2_B512",
+    "M1_B1024",
+    "hybrid_M2_B1024"
+  ],
+  "gates": [
+    "fail_on_any_hash_mismatch",
+    "fail_if_api_key_is_printed_or_logged",
+    "fail_if_billing_is_enabled_or_paid_route_requested",
+    "fail_if_test_split_is_not_275_items",
+    "fail_if_any_judge_output_has_a_prompt_hash_other_than_8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607"
+  ]
+}

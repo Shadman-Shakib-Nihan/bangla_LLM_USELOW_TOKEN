@@ -1,0 +1,53 @@
+{
+  "status": "complete_zero_new_api_calls",
+  "config_status": "prepared_waiting_for_approval_do_not_run",
+  "usd_hard_cap": 2.0,
+  "estimated_fresh_calls": 0,
+  "estimated_cost_usd": 0.0,
+  "under_usd_hard_cap": true,
+  "generation": {
+    "calls_rows": 80,
+    "unique_answer_cache_keys": 80,
+    "duplicate_keys": 0,
+    "sqlite_generation_cache_rows": 241,
+    "calls_prompt_hashes_present_in_sqlite": 80,
+    "note": "Pilot generation smoke uses the recorded pilot answer cache; the recorded prompt hashes are present in the SQLite generation cache and no API call is attempted."
+  },
+  "generation_resume": {
+    "first_pass": {
+      "rows_before": 0,
+      "rows_appended": 80,
+      "rows_after": 80,
+      "new_calls": 0,
+      "cache_hits": 80
+    },
+    "second_pass": {
+      "rows_before": 80,
+      "rows_appended": 0,
+      "rows_after": 80,
+      "new_calls": 0,
+      "cache_hits": 0
+    },
+    "resume_verified": true,
+    "zero_new_calls": true
+  },
+  "judge": {
+    "pilot_judge_rows": 80,
+    "cache_hits": 80,
+    "new_calls": 0,
+    "cache_rows_before": 243,
+    "cache_rows_after": 243,
+    "cache_rows_changed": 0,
+    "label_mismatches_vs_frozen_report": []
+  },
+  "judge_execution_verified": true,
+  "protected_hash_mismatches": [],
+  "protected_hashes_equal": true,
+  "api_calls_attempted": 0,
+  "api_key_printed": false,
+  "billing_changed": false,
+  "outputs": {
+    "generation_resume": "results/final_plan/smoke/generation_resume.jsonl",
+    "judge_records": "results/final_plan/smoke/judge_records.jsonl"
+  }
+}

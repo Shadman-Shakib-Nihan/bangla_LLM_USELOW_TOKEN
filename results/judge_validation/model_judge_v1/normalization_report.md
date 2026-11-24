@@ -11,3 +11,8 @@ Selected: `{'variant': 'baseline', 'rule': 'near_match', 'threshold': 0.6}`
 | report (after, selected) | 0.8539 | 0.7810 | 0.9888 | 0.9758 |
 
 Delta correct agreement on report: **+0.0112**.
+
+Agreement of human labels with the deterministic scorer, restricted to report rows judged by the frozen prompt:
+
+- before: n=89, agreement=0.9101, kappa=0.8666
+- after: n=89, agreement=0.9101, kappa=0.8666

@@ -2,11 +2,11 @@
   "seed": 20261112,
   "api_seed": 20261112,
   "temperature": 0.0,
-  "thinking_budget": 0,
+  "thinking_budget": null,
   "max_output_tokens": 256,
-  "model_requested": "gemini-3.5-flash (routed to gemini-3.6-flash)",
-  "model_accepted": "gemini-3.6-flash",
-  "model_returned": null,
+  "model_requested": "gemini-3.5-flash-lite",
+  "model_accepted": "gemini-3.5-flash-lite",
+  "model_returned": "gemini-3.5-flash-lite",
   "response_schema": {
     "type": "OBJECT",
     "properties": {
@@ -54,11 +54,11 @@
   ],
   "cache_path": "results/judge_validation/model_judge_v1/judge_cache.sqlite",
   "pricing": {
-    "source": "https://aistudio.google.com/docs/pricing#gemini-3.6-flash",
-    "consulted": "2026-11-23",
-    "tier": "Paid Standard",
-    "input_per_m_usd": 0.75,
-    "output_per_m_usd": 3.75,
-    "note": "Prompts <=200k tokens; output price includes thinking tokens. Rates through 2026-12-31."
+    "source": "https://aistudio.google.com/docs/pricing#gemini-3.5-flash-lite",
+    "consulted": "2026-11-24",
+    "tier": "Free tier available; paid rates kept as conservative cap",
+    "input_per_m_usd": 0.3,
+    "output_per_m_usd": 2.5,
+    "note": "Free tier lists input and output as free of charge; paid Standard rates are $0.30/M input and $2.50/M output (output includes thinking tokens). Conservative paid rates retained for cost control."
   }
 }

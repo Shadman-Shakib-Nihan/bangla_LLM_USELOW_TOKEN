@@ -1,0 +1,14 @@
+{
+  "version": "v3",
+  "source_prompt_file": "judge_prompt_v3.md",
+  "frozen_prompt_file": "judge_prompt_FROZEN.md",
+  "prompt_sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607",
+  "frozen_at_utc": "2026-11-23T23:56:58.644479+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "tune_versions_evaluated": [
+    "v1",
+    "v2",
+    "v3"
+  ],
+  "rule": "Do not modify this prompt using report-split results."
+}

@@ -1,0 +1,70 @@
+{
+  "status": "pilot_dry_run_not_final_evidence",
+  "seed": 20261124,
+  "n": 60,
+  "target_counts": {
+    "C0": 10,
+    "non_C0_judge_supported_answered": 20,
+    "non_C0_abstentions": 20,
+    "non_C0_answered_not_judge_supported": 10
+  },
+  "selected_counts": {
+    "non_C0_judge_supported_answered": 20,
+    "C0": 10,
+    "non_C0_abstentions": 20,
+    "non_C0_answered_not_judge_supported": 10
+  },
+  "selected_config_counts": {
+    "C2": 15,
+    "C0": 19,
+    "C1": 11,
+    "C3": 15
+  },
+  "selected_category_counts": {
+    "answerable": 39,
+    "removed_evidence": 7,
+    "naturally_unanswerable": 14
+  },
+  "substitutions": [
+    {
+      "from_stratum": "non_C0_answered_not_judge_supported",
+      "missing": 9
+    }
+  ],
+  "input_rows_csv": "results/judge_validation/model_judge_v1/joined_rows.csv",
+  "input_judge_jsonl": "results/judge_validation/model_judge_v1/judge_v3_report.jsonl",
+  "input_sha256": {
+    "results/judge_validation/model_judge_v1/joined_rows.csv": "af260e63a64c2e251bd63f72b5c2a48839872ad2d7212bca94b379c6bf456cf8",
+    "results/judge_validation/model_judge_v1/judge_v3_report.jsonl": "5d9c06d18cc2f447f56231c95ea3186d0f476a36a0a20465fafa76dbbdf09ea7"
+  },
+  "outputs": {
+    "blind_sheet": "results/final_plan/spot_check_labeling_sheet.csv",
+    "hidden_key": "results/final_plan/spot_check_key.csv"
+  },
+  "blind_sheet_fields": [
+    "sample_id",
+    "question",
+    "gold_answer",
+    "context_sent",
+    "model_answer",
+    "category",
+    "human_correct",
+    "human_supported",
+    "human_abstain_appropriate",
+    "human_reason",
+    "human_note"
+  ],
+  "hidden_key_fields": [
+    "sample_id",
+    "stratum",
+    "qualified_row_id",
+    "row_id",
+    "item_id",
+    "category",
+    "config",
+    "judge_correct",
+    "judge_supported",
+    "judge_abstain_appropriate",
+    "judge_reason"
+  ]
+}

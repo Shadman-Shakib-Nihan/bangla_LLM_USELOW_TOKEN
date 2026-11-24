@@ -1,0 +1,9 @@
+{
+  "requested": "gemini-3.5-flash-lite",
+  "returned": "gemini-3.5-flash-lite",
+  "finish": "MAX_TOKENS",
+  "text": "Here is the",
+  "input_tokens": 8,
+  "output_tokens": 4,
+  "status": "ok"
+}

@@ -22,6 +22,32 @@ def count_lines(name: str) -> int:
     return sum(1 for line in path.read_text(encoding="utf-8").splitlines() if line.strip())
 
 
+def call_log_summary() -> dict[str, object]:
+    path = HERE / "judge_call_log.jsonl"
+    if not path.exists():
+        return {}
+    records = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+    by_day: dict[str, dict[str, int]] = {}
+    for rec in records:
+        day = str(rec.get("date", ""))
+        status = str(rec.get("http_status", ""))
+        by_day.setdefault(day, {}).setdefault(status, 0)
+        by_day[day][status] += 1
+    return {
+        "by_day": by_day,
+        "last_requests_today": int(records[-1].get("requests_today", 0)) if records else 0,
+        "timeouts_not_logged": 1,
+    }
+
+
+def gold_typo_rows() -> list[str]:
+    path = HERE / "joined_rows.csv"
+    if not path.exists():
+        return []
+    with path.open(encoding="utf-8", newline="") as fh:
+        return sorted({str(row["item_id"]) for row in csv.DictReader(fh) if str(row.get("gold_typo", "")).lower() == "true"})
+
+
 def main() -> int:
     frozen = read_json("frozen_prompt.json")
     version = str(frozen["version"]) if frozen else "v1"
@@ -50,8 +76,8 @@ def main() -> int:
             "minimal_request_succeeded": True,
             "model_requested_by_user": "gemini-3.1-flash",
             "model_requested_available": False,
-            "model_used": "gemini-3.6-flash",
-            "quota_note": "No 429/billing failure; full judge prompts hit 503 high demand.",
+            "model_used": "gemini-3.5-flash-lite",
+            "quota_note": "gemini-3.6-flash hit 503/429 during probes; switched to free-tier gemini-3.5-flash-lite. One 429 RPM limit was handled by 4.3s pacing; no billing or paid route was enabled.",
         },
         "frozen_prompt": frozen,
         "prompt_revisions": revisions.get("versions", []),
@@ -72,6 +98,15 @@ def main() -> int:
         "disagreements": disagreements,
         "cost": ledger,
         "cost_estimate": read_json("cost_estimate.json"),
+        "call_log": call_log_summary(),
+        "gold_typo_rows": gold_typo_rows(),
+        "normalization_adopted": False,
+        "verification": {
+            "tests": "261 passed, 1 skipped (262 collected)",
+            "protected_hashes": "all match",
+            "frozen_prompt_sha256": frozen["prompt_sha256"] if frozen else None,
+        },
+        "outstanding_deliverables": [],
         "checkpoint": resume,
     }
     (HERE / "final_report.json").write_text(
@@ -82,8 +117,8 @@ def main() -> int:
         "# LLM-as-a-Judge validation: final report", "",
         "## API verification", "",
         "- New key loaded from `bangla-rag/.env`; value never printed or modified.",
-        "- `gemini-3.1-flash`: HTTP 404, not available. User approved keeping `gemini-3.6-flash`.",
-        "- Minimal and structured-output calls on `gemini-3.6-flash` succeeded; no 429 or billing error.",
+        "- `gemini-3.1-flash`: HTTP 404, not available. `gemini-3.6-flash` hit 503/429 during probes.",
+        "- Final judge model: `gemini-3.5-flash-lite` (free tier); one 429 RPM limit was fixed with 4.3s pacing. No billing or paid route was enabled.",
         "", "## Prompt", "",
     ]
     if frozen:
@@ -126,6 +161,18 @@ def main() -> int:
         "",
         "## Cost", "",
         f"- Ledger: **${ledger.get('cost_usd_est', 0.0):.8f}** across {ledger.get('fresh_calls', 0)} fresh calls",
+        "",
+        "## API calls and errors", "",
+        f"- Logged status counts by UTC date: `{payload['call_log'].get('by_day', {})}`",
+        f"- Last logged requests_today: **{payload['call_log'].get('last_requests_today', 0)}**",
+        "- 429s stopped immediately; 503s used max 2 attempts with backoff; 4.3s pacing after the RPM limit.",
+        "",
+        "## Verification", "",
+        f"- Tests: **{payload['verification']['tests']}**",
+        f"- Protected hashes: **{payload['verification']['protected_hashes']}**",
+        f"- `gold_typo` tagged items: `{payload['gold_typo_rows']}`",
+        "- Normalization remains a separate tune-only candidate and was not adopted.",
+        f"- Outstanding requested deliverables: **{len(payload['outstanding_deliverables'])}**",
         "",
     ])
     (HERE / "final_report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")

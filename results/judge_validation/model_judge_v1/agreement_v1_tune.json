@@ -1,37 +1,34 @@
 {
-  "n": 1,
+  "n": 51,
   "columns": {
     "correct": {
-      "n": 1,
-      "agreement": 1.0,
-      "kappa": 1.0,
-      "agreed": 1
+      "n": 51,
+      "agreement": 0.921569,
+      "kappa": 0.87696,
+      "agreed": 47
     },
     "supported": {
-      "n": 1,
-      "agreement": 1.0,
-      "kappa": 1.0,
-      "agreed": 1
+      "n": 51,
+      "agreement": 0.921569,
+      "kappa": 0.843678,
+      "agreed": 47
     },
     "abstain_appropriate": {
-      "n": 1,
-      "agreement": 1.0,
-      "kappa": 1.0,
-      "agreed": 1
+      "n": 51,
+      "agreement": 0.941176,
+      "kappa": 0.87886,
+      "agreed": 48
     }
   },
   "version": "v1",
   "split": "tune",
-  "status": "stopped_api_error",
+  "status": "complete",
   "prompt_file": "judge_prompt_v1.md",
   "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
-  "model": "gemini-3.6-flash",
-  "fresh_calls": 0,
+  "model": "gemini-3.5-flash-lite",
+  "fresh_calls": 1,
   "cached_calls": 0,
-  "cost_usd_est": 0.0,
+  "cost_usd_est": 0.0002935,
   "invalid_outputs": 0,
-  "error": {
-    "http_status": 503,
-    "message": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-  }
+  "error": null
 }

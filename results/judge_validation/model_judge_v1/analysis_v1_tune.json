@@ -1,45 +1,45 @@
 {
   "version": "v1",
   "split": "tune",
-  "n_records": 1,
+  "n_records": 51,
   "columns": {
     "correct": {
-      "n": 1,
-      "agreement": 1.0,
-      "kappa": 1.0,
-      "agreed": 1
+      "n": 51,
+      "agreement": 0.921569,
+      "kappa": 0.87696,
+      "agreed": 47
     },
     "supported": {
-      "n": 1,
-      "agreement": 1.0,
-      "kappa": 1.0,
-      "agreed": 1
+      "n": 51,
+      "agreement": 0.921569,
+      "kappa": 0.843678,
+      "agreed": 47
     },
     "abstain_appropriate": {
-      "n": 1,
-      "agreement": 1.0,
-      "kappa": 1.0,
-      "agreed": 1
+      "n": 51,
+      "agreement": 0.941176,
+      "kappa": 0.87886,
+      "agreed": 48
     }
   },
   "deterministic_scorer": {
     "deterministic_vs_human": {
-      "n": 1,
-      "agreement": 1.0,
-      "kappa": 1.0,
-      "agreed": 1
+      "n": 51,
+      "agreement": 0.745098,
+      "kappa": 0.631257,
+      "agreed": 38
     },
     "deterministic_vs_judge": {
-      "n": 1,
-      "agreement": 1.0,
-      "kappa": 1.0,
-      "agreed": 1
+      "n": 51,
+      "agreement": 0.803922,
+      "kappa": 0.713161,
+      "agreed": 41
     },
     "human_vs_judge": {
-      "n": 1,
-      "agreement": 1.0,
-      "kappa": 1.0,
-      "agreed": 1
+      "n": 51,
+      "agreement": 0.921569,
+      "kappa": 0.87696,
+      "agreed": 47
     }
   },
   "hidden_gold": {

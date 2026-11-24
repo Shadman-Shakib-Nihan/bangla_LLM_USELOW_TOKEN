@@ -36,6 +36,10 @@ EXPECTED = {
 FORBIDDEN_TEMPLATE = ("{config}", "answer_correct", "human_correct", "human_supported", "bucket_hint")
 LEDGER_PATH = HERE / "cost_ledger.json"
 COST_ESTIMATE_PATH = HERE / "cost_estimate.json"
+CALL_LOG_PATH = HERE / "judge_call_log.jsonl"
+OTHER_MODELS = HERE / "other_models"
+MIN_CALL_INTERVAL_S = 4.3
+_last_request_time = 0.0
 
 
 def sanitize(text: Any) -> str:
@@ -112,15 +116,65 @@ def markdown_summary(version: str, split: str, summary: dict[str, Any], status: 
     return "\n".join(lines) + "\n"
 
 
-def call_with_retry(client: GeminiClient, spec: GeminiCallSpec) -> Any:
-    """429 stops immediately; only transient 5xx errors get bounded retries."""
-    for attempt in range(3):
+def log_requests_today() -> int:
+    if not CALL_LOG_PATH.exists():
+        return 0
+    day = time.strftime("%Y-%m-%d", time.gmtime())
+    total = 0
+    for line in CALL_LOG_PATH.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        record = json.loads(line)
+        if record.get("date") == day and not record.get("cached"):
+            total += 1
+    return total
+
+
+def log_call(entry: dict[str, Any]) -> None:
+    entry["date"] = time.strftime("%Y-%m-%d", time.gmtime())
+    fresh_so_far = log_requests_today()
+    entry["requests_today"] = fresh_so_far + (1 if not entry.get("cached") else 0)
+    with CALL_LOG_PATH.open("a", encoding="utf-8") as fh:
+        fh.write(json.dumps(entry, ensure_ascii=False) + "\n")
+
+
+def call_with_retry(
+    client: GeminiClient, spec: GeminiCallSpec, qualified_row_id: str, min_interval: float
+) -> tuple[Any, dict[str, Any]]:
+    """429 stops immediately; 503 gets at most two attempts with a wait."""
+    global _last_request_time
+    for attempt in range(2):
+        wait = min_interval - (time.monotonic() - _last_request_time)
+        if wait > 0:
+            time.sleep(wait)
+        _last_request_time = time.monotonic()
+        started = time.time()
         try:
-            return client.generate(spec, use_cache=True)
+            result = client.generate(spec, use_cache=True)
+            meta = {
+                "qualified_row_id": qualified_row_id,
+                "model": spec.model,
+                "http_status": 200,
+                "latency_s": round(time.time() - started, 3),
+                "attempt": attempt + 1,
+                "cached": result.cached,
+            }
+            log_call(meta)
+            return result, meta
         except GeminiAPIError as exc:
-            if exc.status == 429 or not exc.is_transient or attempt == 2:
+            meta = {
+                "qualified_row_id": qualified_row_id,
+                "model": spec.model,
+                "http_status": exc.status,
+                "latency_s": round(time.time() - started, 3),
+                "attempt": attempt + 1,
+                "cached": False,
+                "error": sanitize(exc.body)[:200],
+            }
+            log_call(meta)
+            if exc.status == 429 or not exc.is_transient or attempt == 1:
                 raise
-            time.sleep(2 ** attempt)
+            time.sleep(2)
     raise RuntimeError("unreachable")
 
 
@@ -161,6 +215,8 @@ def main() -> int:
     parser.add_argument("--version", required=True)
     parser.add_argument("--split", choices=("tune", "report"), required=True)
     parser.add_argument("--prompt", required=True)
+    parser.add_argument("--limit", type=int, default=0, help="process at most N pending rows (0 = all)")
+    parser.add_argument("--min-interval", type=float, default=MIN_CALL_INTERVAL_S)
     args = parser.parse_args()
 
     config = json.loads((HERE / "judge_config.json").read_text(encoding="utf-8"))
@@ -185,6 +241,8 @@ def main() -> int:
     records = load_resume(out_path, args.version, args.split, template_hash)
     done_ids = {r["qualified_row_id"] for r in records}
     pending = [r for r in rows if r["qualified_row_id"] not in done_ids]
+    if args.limit > 0:
+        pending = pending[: args.limit]
 
     cache = SQLiteGeminiCache(HERE / "judge_cache.sqlite")
     client = GeminiClient(cache=cache, timeout=90)
@@ -202,6 +260,7 @@ def main() -> int:
         "prompt_sha256": template_hash,
         "resumed_records": len(records),
         "pending_rows": len(pending),
+        "row_limit": args.limit,
         "cost_cap_usd": cost_cap,
     }, ensure_ascii=False)
 
@@ -224,7 +283,7 @@ def main() -> int:
             thinking_budget=config["thinking_budget"],
         )
         try:
-            result = call_with_retry(client, spec)
+            result, call_meta = call_with_retry(client, spec, row["qualified_row_id"], args.min_interval)
         except GeminiAPIError as exc:
             status = "stopped_api_error"
             error = {"http_status": exc.status, "message": sanitize(exc.body)[:500]}
@@ -273,6 +332,11 @@ def main() -> int:
             "category": row["category"],
             "gold_typo": row["gold_typo"] == "True",
             "prompt_sha256": template_hash,
+            "model": config["model_accepted"],
+            "model_returned": config["model_returned"],
+            "http_status": call_meta["http_status"],
+            "latency_s": call_meta["latency_s"],
+            "requests_today": log_requests_today(),
             "cache_key": result.cache_key,
             "cache_hit": result.cached,
             "input_tokens": usage.input_tokens,

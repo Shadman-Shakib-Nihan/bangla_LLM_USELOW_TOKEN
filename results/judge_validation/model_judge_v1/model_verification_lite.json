@@ -1,0 +1,101 @@
+{
+  "verified_at_utc": "2026-11-24T00:00:00Z",
+  "status": "verified",
+  "api_key": {
+    "loaded_from": "bangla-rag/.env via existing dotenv calls in run_judge.py",
+    "inherited_by_tool_process": false,
+    "loaded": true,
+    "value_disclosed": false,
+    "modified": false
+  },
+  "previous_model": {
+    "requested": "gemini-3.5-flash",
+    "returned": "gemini-3.6-flash",
+    "minimal_calls": "ok",
+    "full_judge_prompt": "503 then 429 quota exhausted",
+    "pricing_tier_docs": "free tier exists, but this key hit quota"
+  },
+  "selected_model": {
+    "requested": "gemini-3.5-flash-lite",
+    "returned": "gemini-3.5-flash-lite",
+    "alias_probe": "gemini-flash-lite-latest also resolved to gemini-3.5-flash-lite",
+    "reason": "only model tested that returns 200 with the full judge prompt, existing response schema, and api seed while staying within documented free tier"
+  },
+  "generation_config": {
+    "temperature": 0.0,
+    "seed": 20261112,
+    "max_output_tokens": 256,
+    "response_mime_type": "application/json",
+    "response_schema": "unchanged (4 required keys)",
+    "thinking_budget": null,
+    "thinking_budget_note": "thinkingBudget=0 returns HTTP 400 INVALID_ARGUMENT on gemini-3.5-flash-lite; omitting thinkingConfig works"
+  },
+  "tests": [
+    {
+      "test": "A authentication: GET /v1beta/models",
+      "result": "pass",
+      "http": 200,
+      "models_count": 50
+    },
+    {
+      "test": "B model: gemini-3.5-flash alias minimal generateContent",
+      "result": "ok",
+      "http": 200,
+      "returned": "gemini-3.6-flash"
+    },
+    {
+      "test": "C structured output: full judge prompt + response schema + seed, no thinkingConfig",
+      "result": "ok",
+      "http": 200,
+      "returned": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "input_tokens": 1379,
+        "output_tokens": 65,
+        "total_tokens": 1444
+      },
+      "parsed_keys": [
+        "correct",
+        "supported",
+        "abstain_appropriate",
+        "reason"
+      ]
+    },
+    {
+      "test": "C negative: same request with thinkingBudget=0",
+      "result": "error",
+      "http": 400,
+      "status": "INVALID_ARGUMENT"
+    },
+    {
+      "test": "alternatives: gemini-3.1-flash-lite minimal",
+      "result": "error",
+      "http": 503
+    },
+    {
+      "test": "alternatives: gemini-2.5-flash-lite minimal",
+      "result": "error",
+      "http": 404,
+      "note": "no longer available to new users"
+    }
+  ],
+  "cache": {
+    "path": "results/judge_validation/model_judge_v1/judge_cache.sqlite",
+    "existing_rows": 1,
+    "existing_model": "gemini-3.6-flash",
+    "action": "unchanged; cache key includes model and generation_config, so lite outputs cannot reuse old model outputs"
+  },
+  "checkpoint": {
+    "judge_v1_tune_jsonl": "unchanged, 1 valid v1 row",
+    "human_review_csv": "unchanged",
+    "hidden_gold": "unchanged",
+    "historical_pilot_and_budget": "unchanged",
+    "report_split": "not started"
+  },
+  "free_tier": {
+    "documented": "gemini-3.5-flash-lite free tier lists input and output as free of charge",
+    "quota_api_available_with_api_key": false,
+    "observed_error": "HTTP 429 quota exhausted on gemini-3.6-flash after repeated probes",
+    "billing_enabled_by_this_work": false
+  }
+}

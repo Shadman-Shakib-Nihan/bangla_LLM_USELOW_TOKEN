@@ -1,0 +1,78 @@
+{
+  "status": "planning_only_do_not_run",
+  "split": {
+    "name": "test",
+    "path": "bangla-rag/data/splits_v3b/test.json",
+    "manifest_path": "bangla-rag/data/splits_v3b/manifest.json",
+    "seed": 20261112,
+    "n_items": 275,
+    "answerable": 224,
+    "unanswerable": 51
+  },
+  "finalists": [
+    "C0",
+    "dense_top5_C1",
+    "M1_B512",
+    "M2_B512",
+    "M1_B1024",
+    "hybrid_M2_B1024"
+  ],
+  "candidates_budgeted": [
+    "C0",
+    "dense_top5_C1",
+    "M1_B256",
+    "M1_B512",
+    "M1_B1024",
+    "M2_B256",
+    "M2_B512",
+    "M2_B1024",
+    "hybrid_M2_B1024"
+  ],
+  "generation": {
+    "model": "gemini-3.1-flash-lite",
+    "temperature": 0.0,
+    "api_seed": 20261110,
+    "max_output_tokens": 512,
+    "compression_budget_o200k": 512,
+    "prompts_file": "bangla-rag/results/phase5_v3/prompts.md",
+    "config_file": "bangla-rag/results/phase5_v3/config.json",
+    "calls_per_config": 275
+  },
+  "judge": {
+    "model": "gemini-3.5-flash-lite",
+    "temperature": 0.0,
+    "prompt_file": "results/judge_validation/model_judge_v1/judge_prompt_FROZEN.md",
+    "prompt_sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607",
+    "calls_per_config": 275
+  },
+  "pricing": {
+    "generation": {
+      "source": "https://aistudio.google.com/docs/pricing#gemini-3.1-flash-lite",
+      "consulted": "2026-11-22",
+      "input_per_m_usd": 0.25,
+      "output_per_m_usd": 1.5
+    },
+    "judge": {
+      "source": "https://aistudio.google.com/docs/pricing#gemini-3.5-flash-lite",
+      "consulted": "2026-11-24",
+      "input_per_m_usd": 0.3,
+      "output_per_m_usd": 2.5
+    }
+  },
+  "observed_daily_successful_requests": {
+    "2026-11-23": 148,
+    "2026-11-24": 89,
+    "conservative_per_day": 89,
+    "observed_high_per_day": 148
+  },
+  "spot_check": {
+    "seed": 20261124,
+    "n": 60,
+    "strata": {
+      "C0": 10,
+      "non_C0_judge_supported_answered": 20,
+      "non_C0_abstentions": 20,
+      "non_C0_answered_not_judge_supported": 10
+    }
+  }
+}

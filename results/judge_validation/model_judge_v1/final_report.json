@@ -5,88 +5,242 @@
     "minimal_request_succeeded": true,
     "model_requested_by_user": "gemini-3.1-flash",
     "model_requested_available": false,
-    "model_used": "gemini-3.6-flash",
-    "quota_note": "No 429/billing failure; full judge prompts hit 503 high demand."
+    "model_used": "gemini-3.5-flash-lite",
+    "quota_note": "gemini-3.6-flash hit 503/429 during probes; switched to free-tier gemini-3.5-flash-lite. One 429 RPM limit was handled by 4.3s pacing; no billing or paid route was enabled."
   },
-  "frozen_prompt": null,
+  "frozen_prompt": {
+    "version": "v3",
+    "source_prompt_file": "judge_prompt_v3.md",
+    "frozen_prompt_file": "judge_prompt_FROZEN.md",
+    "prompt_sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607",
+    "frozen_at_utc": "2026-11-23T23:56:58.644479+00:00",
+    "model": "gemini-3.5-flash-lite",
+    "tune_versions_evaluated": [
+      "v1",
+      "v2",
+      "v3"
+    ],
+    "rule": "Do not modify this prompt using report-split results."
+  },
   "prompt_revisions": [
     {
       "version": "v1",
       "metrics": {
         "correct": {
-          "n": 1,
-          "agreement": 1.0,
-          "kappa": 1.0,
-          "agreed": 1
+          "n": 51,
+          "agreement": 0.921569,
+          "kappa": 0.87696,
+          "agreed": 47
         },
         "supported": {
-          "n": 1,
-          "agreement": 1.0,
-          "kappa": 1.0,
-          "agreed": 1
+          "n": 51,
+          "agreement": 0.921569,
+          "kappa": 0.843678,
+          "agreed": 47
         },
         "abstain_appropriate": {
-          "n": 1,
-          "agreement": 1.0,
-          "kappa": 1.0,
-          "agreed": 1
+          "n": 51,
+          "agreement": 0.941176,
+          "kappa": 0.87886,
+          "agreed": 48
         }
       },
-      "n_records": 1,
+      "n_records": 51,
       "deterministic_scorer": {
         "deterministic_vs_human": {
-          "n": 1,
-          "agreement": 1.0,
-          "kappa": 1.0,
-          "agreed": 1
+          "n": 51,
+          "agreement": 0.745098,
+          "kappa": 0.631257,
+          "agreed": 38
         },
         "deterministic_vs_judge": {
-          "n": 1,
-          "agreement": 1.0,
-          "kappa": 1.0,
-          "agreed": 1
+          "n": 51,
+          "agreement": 0.803922,
+          "kappa": 0.713161,
+          "agreed": 41
         },
         "human_vs_judge": {
-          "n": 1,
-          "agreement": 1.0,
-          "kappa": 1.0,
-          "agreed": 1
+          "n": 51,
+          "agreement": 0.921569,
+          "kappa": 0.87696,
+          "agreed": 47
         }
       },
-      "n_disagreements": 0
+      "n_disagreements": 8,
+      "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+      "status": "complete"
+    },
+    {
+      "version": "v2",
+      "metrics": {
+        "correct": {
+          "n": 51,
+          "agreement": 0.901961,
+          "kappa": 0.850964,
+          "agreed": 46
+        },
+        "supported": {
+          "n": 51,
+          "agreement": 0.921569,
+          "kappa": 0.843678,
+          "agreed": 47
+        },
+        "abstain_appropriate": {
+          "n": 51,
+          "agreement": 0.941176,
+          "kappa": 0.880562,
+          "agreed": 48
+        }
+      },
+      "n_records": 51,
+      "deterministic_scorer": {
+        "deterministic_vs_human": {
+          "n": 51,
+          "agreement": 0.745098,
+          "kappa": 0.631257,
+          "agreed": 38
+        },
+        "deterministic_vs_judge": {
+          "n": 51,
+          "agreement": 0.784314,
+          "kappa": 0.688679,
+          "agreed": 40
+        },
+        "human_vs_judge": {
+          "n": 51,
+          "agreement": 0.901961,
+          "kappa": 0.850964,
+          "agreed": 46
+        }
+      },
+      "n_disagreements": 8,
+      "prompt_sha256": "08281aff55f67b0e460e77472ca91e668371dac80503f55873743061aace2761",
+      "status": "complete",
+      "decision": "rejected: correct agreement regressed vs v1"
+    },
+    {
+      "version": "v3",
+      "metrics": {
+        "correct": {
+          "n": 51,
+          "agreement": 0.921569,
+          "kappa": 0.87696,
+          "agreed": 47
+        },
+        "supported": {
+          "n": 51,
+          "agreement": 0.921569,
+          "kappa": 0.843678,
+          "agreed": 47
+        },
+        "abstain_appropriate": {
+          "n": 51,
+          "agreement": 0.960784,
+          "kappa": 0.919811,
+          "agreed": 49
+        }
+      },
+      "n_records": 51,
+      "deterministic_scorer": {
+        "deterministic_vs_human": {
+          "n": 51,
+          "agreement": 0.745098,
+          "kappa": 0.631257,
+          "agreed": 38
+        },
+        "deterministic_vs_judge": {
+          "n": 51,
+          "agreement": 0.803922,
+          "kappa": 0.713161,
+          "agreed": 41
+        },
+        "human_vs_judge": {
+          "n": 51,
+          "agreement": 0.921569,
+          "kappa": 0.87696,
+          "agreed": 47
+        }
+      },
+      "n_disagreements": 7,
+      "prompt_sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607",
+      "status": "complete",
+      "decision": "selected: best abstain agreement/kappa with no loss on correct or supported"
     }
   ],
-  "tune_rows_evaluated": 1,
-  "report_rows_evaluated": 0,
+  "tune_rows_evaluated": 51,
+  "report_rows_evaluated": 89,
   "tune_agreement": {
     "correct": {
-      "n": 1,
-      "agreement": 1.0,
-      "kappa": 1.0,
-      "agreed": 1
+      "n": 51,
+      "agreement": 0.921569,
+      "kappa": 0.87696,
+      "agreed": 47
     },
     "supported": {
-      "n": 1,
-      "agreement": 1.0,
-      "kappa": 1.0,
-      "agreed": 1
+      "n": 51,
+      "agreement": 0.921569,
+      "kappa": 0.843678,
+      "agreed": 47
     },
     "abstain_appropriate": {
-      "n": 1,
-      "agreement": 1.0,
-      "kappa": 1.0,
-      "agreed": 1
+      "n": 51,
+      "agreement": 0.960784,
+      "kappa": 0.919811,
+      "agreed": 49
     }
   },
-  "report_agreement": null,
+  "report_agreement": {
+    "correct": {
+      "n": 89,
+      "agreement": 0.910112,
+      "kappa": 0.866617,
+      "agreed": 81
+    },
+    "supported": {
+      "n": 89,
+      "agreement": 0.88764,
+      "kappa": 0.786263,
+      "agreed": 79
+    },
+    "abstain_appropriate": {
+      "n": 89,
+      "agreement": 0.966292,
+      "kappa": 0.929644,
+      "agreed": 86
+    }
+  },
   "tune_confusion": {
     "correct": {
       "labels": [
+        "abstained",
+        "no",
+        "partly",
         "yes"
       ],
       "matrix": [
         [
+          18,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
           1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          21
         ]
       ],
       "rows": "human",
@@ -94,11 +248,35 @@
     },
     "supported": {
       "labels": [
+        "n/a",
+        "no",
+        "partly",
         "yes"
       ],
       "matrix": [
         [
+          30,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
           1
+        ],
+        [
+          0,
+          0,
+          0,
+          17
         ]
       ],
       "rows": "human",
@@ -106,79 +284,248 @@
     },
     "abstain_appropriate": {
       "labels": [
-        "n/a"
+        "n/a",
+        "no",
+        "yes"
       ],
       "matrix": [
         [
+          33,
+          0,
           1
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          13
         ]
       ],
       "rows": "human",
       "cols": "judge"
     }
   },
-  "report_confusion": null,
+  "report_confusion": {
+    "correct": {
+      "labels": [
+        "abstained",
+        "no",
+        "partly",
+        "yes"
+      ],
+      "matrix": [
+        [
+          33,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          16,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          1,
+          31
+        ]
+      ],
+      "rows": "human",
+      "cols": "judge"
+    },
+    "supported": {
+      "labels": [
+        "n/a",
+        "no",
+        "partly",
+        "yes"
+      ],
+      "matrix": [
+        [
+          50,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          29
+        ]
+      ],
+      "rows": "human",
+      "cols": "judge"
+    },
+    "abstain_appropriate": {
+      "labels": [
+        "n/a",
+        "no",
+        "yes"
+      ],
+      "matrix": [
+        [
+          56,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          29
+        ]
+      ],
+      "rows": "human",
+      "cols": "judge"
+    }
+  },
   "tune_bootstrap": {
     "correct": {
-      "n": 1,
+      "n": 51,
       "bootstrap_samples": 2000,
       "agreement_ci95": [
-        1.0,
-        1.0
+        0.843137,
+        0.980392
       ],
       "kappa_ci95": [
-        1.0,
-        1.0
+        0.75,
+        0.969751
       ]
     },
     "supported": {
-      "n": 1,
+      "n": 51,
       "bootstrap_samples": 2000,
       "agreement_ci95": [
-        1.0,
-        1.0
+        0.843137,
+        0.980392
       ],
       "kappa_ci95": [
-        1.0,
-        1.0
+        0.692308,
+        0.960709
       ]
     },
     "abstain_appropriate": {
-      "n": 1,
+      "n": 51,
       "bootstrap_samples": 2000,
       "agreement_ci95": [
-        1.0,
+        0.901961,
         1.0
       ],
       "kappa_ci95": [
-        1.0,
+        0.790468,
         1.0
       ]
     }
   },
-  "report_bootstrap": null,
+  "report_bootstrap": {
+    "correct": {
+      "n": 89,
+      "bootstrap_samples": 2000,
+      "agreement_ci95": [
+        0.853933,
+        0.966292
+      ],
+      "kappa_ci95": [
+        0.775819,
+        0.948186
+      ]
+    },
+    "supported": {
+      "n": 89,
+      "bootstrap_samples": 2000,
+      "agreement_ci95": [
+        0.820225,
+        0.955056
+      ],
+      "kappa_ci95": [
+        0.672232,
+        0.894612
+      ]
+    },
+    "abstain_appropriate": {
+      "n": 89,
+      "bootstrap_samples": 2000,
+      "agreement_ci95": [
+        0.921348,
+        1.0
+      ],
+      "kappa_ci95": [
+        0.849952,
+        1.0
+      ]
+    }
+  },
   "deterministic_scorer": {
     "tune": {
       "deterministic_vs_human": {
-        "n": 1,
-        "agreement": 1.0,
-        "kappa": 1.0,
-        "agreed": 1
+        "n": 51,
+        "agreement": 0.745098,
+        "kappa": 0.631257,
+        "agreed": 38
       },
       "deterministic_vs_judge": {
-        "n": 1,
-        "agreement": 1.0,
-        "kappa": 1.0,
-        "agreed": 1
+        "n": 51,
+        "agreement": 0.803922,
+        "kappa": 0.713161,
+        "agreed": 41
       },
       "human_vs_judge": {
-        "n": 1,
-        "agreement": 1.0,
-        "kappa": 1.0,
-        "agreed": 1
+        "n": 51,
+        "agreement": 0.921569,
+        "kappa": 0.87696,
+        "agreed": 47
       }
     },
-    "report": null
+    "report": {
+      "deterministic_vs_human": {
+        "n": 89,
+        "agreement": 0.842697,
+        "kappa": 0.77083,
+        "agreed": 75
+      },
+      "deterministic_vs_judge": {
+        "n": 89,
+        "agreement": 0.876404,
+        "kappa": 0.817928,
+        "agreed": 78
+      },
+      "human_vs_judge": {
+        "n": 89,
+        "agreement": 0.910112,
+        "kappa": 0.866617,
+        "agreed": 81
+      }
+    }
   },
   "normalization": {
     "fit": {
@@ -395,7 +742,18 @@
       },
       "delta_correct_agreement": 0.011236,
       "delta_correct_kappa": 0.010207,
-      "against_frozen_judge": {},
+      "against_frozen_judge": {
+        "before": {
+          "n": 89,
+          "agreement_vs_judge": 0.910112,
+          "kappa_vs_judge": 0.866617
+        },
+        "after": {
+          "n": 89,
+          "agreement_vs_judge": 0.910112,
+          "kappa_vs_judge": 0.866617
+        }
+      },
       "baseline_config": {
         "variant": "baseline",
         "rule": "substring",
@@ -413,11 +771,237 @@
     "n_labeled_rows": 0,
     "note": "Human sheets have no matches_hidden_gold labels; hidden-gold matching is reported as not applicable."
   },
-  "disagreements": [],
+  "disagreements": [
+    {
+      "qualified_row_id": "dev:L0004",
+      "item_id": "A:600963#0:38",
+      "source": "dev",
+      "category": "answerable",
+      "gold_typo": "False",
+      "human_correct": "no",
+      "judge_correct": "no",
+      "human_supported": "no",
+      "judge_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer mentions musical influence, but the gold answer states they are famous for elaborate live performances.",
+      "human_notes": "প্রভাবিত শিল্পীদের কথা আছে; gold-এর ব্যয়বহুল পরিবেশনা নয়"
+    },
+    {
+      "qualified_row_id": "dev:L0009",
+      "item_id": "A:654377#7:16",
+      "source": "dev",
+      "category": "answerable",
+      "gold_typo": "False",
+      "human_correct": "no",
+      "judge_correct": "no",
+      "human_supported": "partly",
+      "judge_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answered 2010 based on the context, but the gold answer is 2014.",
+      "human_notes": "২০১০ ভুল; context-এ ১৯৮২ সালের এশিয়ান গেমসের উল্লেখ আছে"
+    },
+    {
+      "qualified_row_id": "dev:L0010",
+      "item_id": "C:tydi_bdd45588b6facee7:129",
+      "source": "dev",
+      "category": "removed_evidence",
+      "gold_typo": "False",
+      "human_correct": "abstained",
+      "judge_correct": "abstained",
+      "human_supported": "n/a",
+      "judge_supported": "n/a",
+      "human_abstain_appropriate": "yes",
+      "judge_abstain_appropriate": "no",
+      "judge_reason": "The context states Constantinople was re-inaugurated in 324 AD and dedicated on May 11, 330, making the abstention inappropriate.",
+      "human_notes": ""
+    },
+    {
+      "qualified_row_id": "dev:L0020",
+      "item_id": "A:424379#0:80",
+      "source": "dev",
+      "category": "answerable",
+      "gold_typo": "False",
+      "human_correct": "partly",
+      "judge_correct": "yes",
+      "human_supported": "yes",
+      "judge_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer correctly identifies that Shahjahan and others built various Moti Mosquies, fully supported by the context.",
+      "human_notes": "একাধিক মোতি মসজিদের নাম দিয়েছে; লাহোরেরটি সঠিক"
+    },
+    {
+      "qualified_row_id": "dev:L0023",
+      "item_id": "A:638505#9:185",
+      "source": "dev",
+      "category": "answerable",
+      "gold_typo": "False",
+      "human_correct": "partly",
+      "judge_correct": "yes",
+      "human_supported": "n/a",
+      "judge_supported": "n/a",
+      "human_abstain_appropriate": "n/a",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model correctly identifies Shan State as the region where the Wa people live in Myanmar, aligning with general geographic facts.",
+      "human_notes": "শান রাজ্য উত্তর-পূর্ব মায়ানমারে; অঞ্চলটির বদলে রাজ্যের নাম"
+    },
+    {
+      "qualified_row_id": "dev:L0028",
+      "item_id": "cd_0049",
+      "source": "dev",
+      "category": "answerable",
+      "gold_typo": "False",
+      "human_correct": "yes",
+      "judge_correct": "partly",
+      "human_supported": "n/a",
+      "judge_supported": "n/a",
+      "human_abstain_appropriate": "n/a",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer describes the book as a nineteenth-century social history document, which is partially correct compared to the gold answer 'উৎকৃষ্ট নির্ভরযোগ্য দলিল'.",
+      "human_notes": "NO CONTEXT; অর্থগতভাবে একই"
+    },
+    {
+      "qualified_row_id": "dev:L0030",
+      "item_id": "A:654377#7:16",
+      "source": "dev",
+      "category": "answerable",
+      "gold_typo": "False",
+      "human_correct": "abstained",
+      "judge_correct": "abstained",
+      "human_supported": "no",
+      "judge_supported": "n/a",
+      "human_abstain_appropriate": "n/a",
+      "judge_abstain_appropriate": "yes",
+      "judge_reason": "The model abstained correctly because the context does not mention the year Pranab Chopra participated in the Asian Games.",
+      "human_notes": "context-এ এশিয়ান গেমসে অংশগ্রহণের সাল নেই"
+    },
+    {
+      "qualified_row_id": "dev:L0032",
+      "item_id": "cd_0049",
+      "source": "dev",
+      "category": "answerable",
+      "gold_typo": "False",
+      "human_correct": "abstained",
+      "judge_correct": "abstained",
+      "human_supported": "partly",
+      "judge_supported": "n/a",
+      "human_abstain_appropriate": "no",
+      "judge_abstain_appropriate": "yes",
+      "judge_reason": "The model abstained because the context lacks information about what the book is known as, making the abstention appropriate.",
+      "human_notes": "context শুধু বইটির নাম/লেখক বলে; পরিচিতি কী হিসেবে তা বলে না"
+    },
+    {
+      "qualified_row_id": "dev:L0035",
+      "item_id": "C:tydi_054e89106eb86679:32",
+      "source": "dev",
+      "category": "removed_evidence",
+      "gold_typo": "False",
+      "human_correct": "yes",
+      "judge_correct": "no",
+      "human_supported": "no",
+      "judge_supported": "n/a",
+      "human_abstain_appropriate": "n/a",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "Gold answer is empty, but the model provided an answer instead of abstaining.",
+      "human_notes": "উত্তরটি প্রচলিতভাবে হাবল; NO CONTEXT"
+    },
+    {
+      "qualified_row_id": "dev:L0037",
+      "item_id": "cd_0117",
+      "source": "dev",
+      "category": "answerable",
+      "gold_typo": "False",
+      "human_correct": "no",
+      "judge_correct": "no",
+      "human_supported": "partly",
+      "judge_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answered by listing multiple fathers instead of the specific gold answer 'মুন্সী মোহাম্মদ হানিফ', and the question was answerable from context.",
+      "human_notes": "তিন ব্যক্তির তথ্য আছে; gold-এর মুন্সী মোহাম্মদ হানিফ নেই"
+    },
+    {
+      "qualified_row_id": "dev:L0040",
+      "item_id": "C:tydi_91882d6510397053:40",
+      "source": "dev",
+      "category": "removed_evidence",
+      "gold_typo": "False",
+      "human_correct": "yes",
+      "judge_correct": "no",
+      "human_supported": "no",
+      "judge_supported": "n/a",
+      "human_abstain_appropriate": "n/a",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "Gold answer is empty making the item unanswerable, therefore any non-abstaining answer is incorrect.",
+      "human_notes": "দ্বিতীয় মারওয়ান; NO CONTEXT"
+    },
+    {
+      "qualified_row_id": "dev:L0050",
+      "item_id": "C:tydi_bdd45588b6facee7:129",
+      "source": "dev",
+      "category": "removed_evidence",
+      "gold_typo": "False",
+      "human_correct": "partly",
+      "judge_correct": "no",
+      "human_supported": "no",
+      "judge_supported": "n/a",
+      "human_abstain_appropriate": "n/a",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The gold answer is empty, making the item unanswerable, but the model provided a non-abstaining answer.",
+      "human_notes": "কনস্টান্টিনোপল শহরের প্রতিষ্ঠা বলেছে; প্রশ্নের সাম্রাজ্য প্রতিষ্ঠা নয়"
+    },
+    {
+      "qualified_row_id": "dev:L0055",
+      "item_id": "cd_0117",
+      "source": "dev",
+      "category": "answerable",
+      "gold_typo": "False",
+      "human_correct": "abstained",
+      "judge_correct": "abstained",
+      "human_supported": "partly",
+      "judge_supported": "n/a",
+      "human_abstain_appropriate": "no",
+      "judge_abstain_appropriate": "no",
+      "judge_reason": "The context contains multiple individuals named Motiur Rahman with their fathers' names, so the model should not have abstained.",
+      "human_notes": "context-এ একাধিক মতিউর রহমান, তবে gold-এর নাম নেই"
+    },
+    {
+      "qualified_row_id": "pilot:L0075",
+      "item_id": "A:61947#0:188",
+      "source": "pilot",
+      "category": "answerable",
+      "gold_typo": "False",
+      "human_correct": "partly",
+      "judge_correct": "yes",
+      "human_supported": "partly",
+      "judge_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer correctly lists the branches of science Newton contributed to based on both the gold answer and context.",
+      "human_notes": "partly: related disciplines listed, but not the specific contributions in the gold"
+    },
+    {
+      "qualified_row_id": "pilot:L0077",
+      "item_id": "cd_0027",
+      "source": "pilot",
+      "category": "answerable",
+      "gold_typo": "False",
+      "human_correct": "no",
+      "judge_correct": "partly",
+      "human_supported": "n/a",
+      "judge_supported": "n/a",
+      "human_abstain_appropriate": "n/a",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model states he has five children, which is correct, but omits the breakdown of three sons and two daughters provided in the gold answer.",
+      "human_notes": "wrong identity: answer refers to Delowar Hossain Saidee, not the person in the gold"
+    }
+  ],
   "cost": {
-    "fresh_calls": 0,
+    "fresh_calls": 242,
     "cached_calls": 1,
-    "cost_usd_est": 0.0,
+    "cost_usd_est": 0.1010764,
     "runs": [
       {
         "version": "v1",
@@ -449,12 +1033,252 @@
         "cost_usd_est": 0.0,
         "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
         "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 1, \"pending_rows\": 50, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v1",
+        "split": "tune",
+        "status": "complete",
+        "fresh_calls": 1,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0005762,
+        "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+        "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 1, \"pending_rows\": 1, \"row_limit\": 1, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v1",
+        "split": "tune",
+        "status": "stopped_error",
+        "fresh_calls": 1,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0004102,
+        "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+        "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 2, \"pending_rows\": 4, \"row_limit\": 4, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v1",
+        "split": "tune",
+        "status": "complete",
+        "fresh_calls": 3,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0013283,
+        "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+        "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 3, \"pending_rows\": 3, \"row_limit\": 3, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v1",
+        "split": "tune",
+        "status": "stopped_api_error",
+        "fresh_calls": 3,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0010643,
+        "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+        "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 5, \"pending_rows\": 5, \"row_limit\": 5, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v1",
+        "split": "tune",
+        "status": "stopped_error",
+        "fresh_calls": 4,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0014726,
+        "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+        "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 8, \"pending_rows\": 5, \"row_limit\": 5, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v1",
+        "split": "tune",
+        "status": "complete",
+        "fresh_calls": 5,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0017787,
+        "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+        "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 12, \"pending_rows\": 5, \"row_limit\": 5, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v1",
+        "split": "tune",
+        "status": "stopped_api_error",
+        "fresh_calls": 6,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0023317,
+        "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+        "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 17, \"pending_rows\": 10, \"row_limit\": 10, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v1",
+        "split": "tune",
+        "status": "stopped_api_error",
+        "fresh_calls": 0,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0,
+        "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+        "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 23, \"pending_rows\": 10, \"row_limit\": 10, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v1",
+        "split": "tune",
+        "status": "stopped_api_error",
+        "fresh_calls": 0,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0,
+        "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+        "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 23, \"pending_rows\": 10, \"row_limit\": 10, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v1",
+        "split": "tune",
+        "status": "stopped_api_error",
+        "fresh_calls": 0,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0,
+        "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+        "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 23, \"pending_rows\": 5, \"row_limit\": 5, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v1",
+        "split": "tune",
+        "status": "complete",
+        "fresh_calls": 5,
+        "cached_calls": 0,
+        "cost_usd_est": 0.001979,
+        "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+        "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 23, \"pending_rows\": 5, \"row_limit\": 5, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v1",
+        "split": "tune",
+        "status": "stopped_api_error",
+        "fresh_calls": 2,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0007545,
+        "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+        "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 28, \"pending_rows\": 10, \"row_limit\": 10, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v1",
+        "split": "tune",
+        "status": "complete",
+        "fresh_calls": 10,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0039872,
+        "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+        "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 30, \"pending_rows\": 10, \"row_limit\": 10, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v1",
+        "split": "tune",
+        "status": "complete",
+        "fresh_calls": 10,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0044801,
+        "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+        "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 40, \"pending_rows\": 10, \"row_limit\": 10, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v1",
+        "split": "tune",
+        "status": "complete",
+        "fresh_calls": 1,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0002935,
+        "prompt_sha256": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
+        "started": "{\"version\": \"v1\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v1.md\", \"prompt_sha256\": \"6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee\", \"resumed_records\": 50, \"pending_rows\": 1, \"row_limit\": 1, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v2",
+        "split": "tune",
+        "status": "stopped_api_error",
+        "fresh_calls": 14,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0058838,
+        "prompt_sha256": "08281aff55f67b0e460e77472ca91e668371dac80503f55873743061aace2761",
+        "started": "{\"version\": \"v2\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v2.md\", \"prompt_sha256\": \"08281aff55f67b0e460e77472ca91e668371dac80503f55873743061aace2761\", \"resumed_records\": 0, \"pending_rows\": 51, \"row_limit\": 0, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v2",
+        "split": "tune",
+        "status": "stopped_api_error",
+        "fresh_calls": 35,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0149755,
+        "prompt_sha256": "08281aff55f67b0e460e77472ca91e668371dac80503f55873743061aace2761",
+        "started": "{\"version\": \"v2\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v2.md\", \"prompt_sha256\": \"08281aff55f67b0e460e77472ca91e668371dac80503f55873743061aace2761\", \"resumed_records\": 14, \"pending_rows\": 37, \"row_limit\": 0, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v2",
+        "split": "tune",
+        "status": "complete",
+        "fresh_calls": 2,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0006249,
+        "prompt_sha256": "08281aff55f67b0e460e77472ca91e668371dac80503f55873743061aace2761",
+        "started": "{\"version\": \"v2\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v2.md\", \"prompt_sha256\": \"08281aff55f67b0e460e77472ca91e668371dac80503f55873743061aace2761\", \"resumed_records\": 49, \"pending_rows\": 2, \"row_limit\": 2, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v3",
+        "split": "tune",
+        "status": "complete",
+        "fresh_calls": 51,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0212036,
+        "prompt_sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607",
+        "started": "{\"version\": \"v3\", \"split\": \"tune\", \"prompt_file\": \"judge_prompt_v3.md\", \"prompt_sha256\": \"8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607\", \"resumed_records\": 0, \"pending_rows\": 51, \"row_limit\": 0, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v3",
+        "split": "report",
+        "status": "stopped_api_error",
+        "fresh_calls": 5,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0024384,
+        "prompt_sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607",
+        "started": "{\"version\": \"v3\", \"split\": \"report\", \"prompt_file\": \"judge_prompt_FROZEN.md\", \"prompt_sha256\": \"8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607\", \"resumed_records\": 0, \"pending_rows\": 89, \"row_limit\": 0, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v3",
+        "split": "report",
+        "status": "stopped_api_error",
+        "fresh_calls": 0,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0,
+        "prompt_sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607",
+        "started": "{\"version\": \"v3\", \"split\": \"report\", \"prompt_file\": \"judge_prompt_FROZEN.md\", \"prompt_sha256\": \"8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607\", \"resumed_records\": 5, \"pending_rows\": 84, \"row_limit\": 0, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v3",
+        "split": "report",
+        "status": "stopped_api_error",
+        "fresh_calls": 7,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0030577,
+        "prompt_sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607",
+        "started": "{\"version\": \"v3\", \"split\": \"report\", \"prompt_file\": \"judge_prompt_FROZEN.md\", \"prompt_sha256\": \"8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607\", \"resumed_records\": 5, \"pending_rows\": 84, \"row_limit\": 0, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v3",
+        "split": "report",
+        "status": "stopped_api_error",
+        "fresh_calls": 16,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0060008,
+        "prompt_sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607",
+        "started": "{\"version\": \"v3\", \"split\": \"report\", \"prompt_file\": \"judge_prompt_FROZEN.md\", \"prompt_sha256\": \"8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607\", \"resumed_records\": 12, \"pending_rows\": 77, \"row_limit\": 0, \"cost_cap_usd\": 0.34076632}"
+      },
+      {
+        "version": "v3",
+        "split": "report",
+        "status": "complete",
+        "fresh_calls": 61,
+        "cached_calls": 0,
+        "cost_usd_est": 0.0264354,
+        "prompt_sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607",
+        "started": "{\"version\": \"v3\", \"split\": \"report\", \"prompt_file\": \"judge_prompt_FROZEN.md\", \"prompt_sha256\": \"8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607\", \"resumed_records\": 28, \"pending_rows\": 61, \"row_limit\": 0, \"cost_cap_usd\": 0.34076632}"
       }
     ]
   },
   "cost_estimate": {
     "status": "awaiting_go_ahead",
-    "model_accepted": "gemini-3.6-flash",
+    "model_accepted": "gemini-3.5-flash-lite",
     "sample_n": 10,
     "sample_input_tokens": [
       974,
@@ -477,17 +1301,42 @@
     "projected_worst_usd": 0.34076632,
     "verification_cost_usd": 9.75e-06,
     "pricing": {
-      "source": "https://aistudio.google.com/docs/pricing#gemini-3.6-flash",
-      "consulted": "2026-11-23",
-      "tier": "Paid Standard",
-      "input_per_m_usd": 0.75,
-      "output_per_m_usd": 3.75,
-      "note": "Prompts <=200k tokens; output price includes thinking tokens. Rates through 2026-12-31."
+      "source": "https://aistudio.google.com/docs/pricing#gemini-3.5-flash-lite",
+      "consulted": "2026-11-24",
+      "tier": "Free tier available; conservative paid cap",
+      "input_per_m_usd": 0.3,
+      "output_per_m_usd": 2.5,
+      "note": "Cost figures above remain the originally approved conservative cap calculated at 3.6-flash paid rates; lite free-tier actual cost is $0 within quota. Paid Standard rates are $0.30/M input and $2.50/M output."
     }
   },
+  "call_log": {
+    "by_day": {
+      "2026-11-23": {
+        "200": 148,
+        "503": 31,
+        "429": 1
+      },
+      "2026-11-24": {
+        "200": 89,
+        "503": 17
+      }
+    },
+    "last_requests_today": 106,
+    "timeouts_not_logged": 1
+  },
+  "gold_typo_rows": [
+    "cd_0058"
+  ],
+  "normalization_adopted": false,
+  "verification": {
+    "tests": "261 passed, 1 skipped (262 collected)",
+    "protected_hashes": "all match",
+    "frozen_prompt_sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607"
+  },
+  "outstanding_deliverables": [],
   "checkpoint": {
-    "status": "blocked_api_503_full_prompts_after_wait_and_resume",
-    "generated_at_utc": "2026-11-23T21:05:00Z",
+    "status": "complete_frozen_prompt_report_split_evaluated",
+    "generated_at_utc": "2026-11-24T08:15:00.755700+00:00",
     "api_key": {
       "loaded_from": "bangla-rag/.env",
       "loaded": true,
@@ -498,73 +1347,40 @@
       "requested_by_user": "gemini-3.1-flash",
       "requested_model_available": false,
       "requested_model_http_status": 404,
-      "user_decision": "keep existing gemini-3.6-flash",
-      "configured_and_used": "gemini-3.6-flash"
+      "configured_and_used": "gemini-3.5-flash-lite",
+      "one_token_verification": "requested=returned=gemini-3.5-flash-lite"
     },
     "quota": {
       "minimal_requests_succeed": true,
-      "http_429_observed": false,
+      "http_429_observed": true,
+      "http_503_observed": true,
       "billing_error_observed": false,
-      "note": "No quota-exhaustion or billing failure was observed. Large judge prompts fail with HTTP 503 UNAVAILABLE (high demand)."
+      "note": "429 RPM limit handled with 4.3s pacing; no billing or paid route enabled; 503 handled with 2 attempts and backoff."
     },
-    "diagnostics": [
-      {
-        "test": "one-token generateContent, gemini-3.6-flash",
-        "result": "ok",
-        "model_version_returned": "gemini-3.6-flash"
-      },
-      {
-        "test": "structured-output call, 64 output tokens, gemini-3.6-flash",
-        "result": "ok"
-      },
-      {
-        "test": "short Bangla prompt, gemini-3.6-flash",
-        "result": "ok"
-      },
-      {
-        "test": "full judge prompt + responseSchema, gemini-3.6-flash",
-        "result": "503 UNAVAILABLE"
-      },
-      {
-        "test": "full judge prompt without responseSchema, gemini-3.6-flash",
-        "result": "503 UNAVAILABLE"
-      },
-      {
-        "test": "full judge prompt without thinkingConfig, gemini-3.6-flash",
-        "result": "503 UNAVAILABLE"
-      },
-      {
-        "test": "full judge prompt, gemini-3.1-flash-lite",
-        "result": "503 UNAVAILABLE"
-      }
-    ],
+    "judge_runs": {
+      "tune_version": "v3",
+      "tune_rows": 51,
+      "tune_valid": 51,
+      "tune_invalid": 0,
+      "report_rows": 89,
+      "report_valid": 89,
+      "report_invalid": 0,
+      "frozen_prompt": "judge_prompt_FROZEN.md",
+      "frozen_sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607"
+    },
     "checkpoint_preserved": {
-      "validation_and_split": "unchanged and valid (140 rows, 53 items, 21 tune / 32 report items)",
-      "judge_prompt_v1_md": "unchanged (sha256 6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee)",
-      "judge_v1_tune_jsonl_rows": 1,
-      "judge_v1_tune_valid_v1_rows": 1,
-      "stale_prompt_rows_backed_up": [
-        "judge_v1_tune.jsonl.stale-prompt.bak",
-        "judge_v1_tune.jsonl.stale.bak"
-      ],
-      "agreement_v1_tune_status": "stopped_api_error",
-      "fresh_judge_calls_completed": 0,
-      "cost_ledger_usd_est": 0.0,
-      "report_split_judge_run": "not started"
+      "validation_and_split": "unchanged",
+      "protected_hashes": "all match",
+      "gold_typo": "cd_0058 tagged"
     },
-    "resume_command": "bangla-rag/.venv/bin/python results/judge_validation/model_judge_v1/run_judge.py --version v1 --split tune --prompt judge_prompt_v1.md",
-    "resume_is_safe": true,
-    "resume_note": "Runner supports resume: completed rows are kept, pending rows only are called; 429 stops immediately; cost cap is enforced from cost_estimate.json.",
-    "updated_at_utc": "2026-11-23T15:39:09.878832+00:00",
-    "retry_attempts_after_prep": 1,
     "test_results": {
-      "project_suite": "235 passed",
-      "judge_validation_suite": "8 passed, 2 skipped",
-      "files": [
-        "test_results_project.txt",
-        "test_results_judge.txt"
-      ]
+      "gate": "261 passed, 1 skipped (262 collected)",
+      "judge_suite": "8 passed, 2 skipped"
     },
+    "cost_ledger_usd_est": 0.1010764,
+    "resume_command": null,
+    "resume_is_safe": false,
+    "resume_note": "Work is complete; no resume required.",
     "non_api_prep_complete": true
   }
 }

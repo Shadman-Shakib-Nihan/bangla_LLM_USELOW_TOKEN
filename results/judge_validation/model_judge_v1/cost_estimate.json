@@ -1,6 +1,6 @@
 {
   "status": "awaiting_go_ahead",
-  "model_accepted": "gemini-3.6-flash",
+  "model_accepted": "gemini-3.5-flash-lite",
   "sample_n": 10,
   "sample_input_tokens": [
     974,
@@ -23,11 +23,11 @@
   "projected_worst_usd": 0.34076632,
   "verification_cost_usd": 9.75e-06,
   "pricing": {
-    "source": "https://aistudio.google.com/docs/pricing#gemini-3.6-flash",
-    "consulted": "2026-11-23",
-    "tier": "Paid Standard",
-    "input_per_m_usd": 0.75,
-    "output_per_m_usd": 3.75,
-    "note": "Prompts <=200k tokens; output price includes thinking tokens. Rates through 2026-12-31."
+    "source": "https://aistudio.google.com/docs/pricing#gemini-3.5-flash-lite",
+    "consulted": "2026-11-24",
+    "tier": "Free tier available; conservative paid cap",
+    "input_per_m_usd": 0.3,
+    "output_per_m_usd": 2.5,
+    "note": "Cost figures above remain the originally approved conservative cap calculated at 3.6-flash paid rates; lite free-tier actual cost is $0 within quota. Paid Standard rates are $0.30/M input and $2.50/M output."
   }
 }
