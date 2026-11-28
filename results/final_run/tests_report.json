@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "generated_at_utc": "2026-11-28T19:45:07Z",
+  "commands": [
+    {
+      "command": "PYTHONPATH=\"bangla-rag/results/phase5_v3/analysis:bangla-rag:$PYTHONPATH\" bangla-rag/.venv/bin/python -m pytest -p pytest_skip_stale_blank_labels bangla-rag/tests bangla-rag/results/final_build/tests bangla-rag/results/phase5_v3/tests results/final_plan/test_freeze_hashes.py results/final_run/tests -q",
+      "result": "285 passed, 1 skipped"
+    },
+    {
+      "command": "bangla-rag/.venv/bin/python results/final_run/run_stage4_audit.py",
+      "result": "stage4_complete; 60 rows; 6 rows with any disagreement; correct=5, supported=4, abstain_appropriate=0; 20/20 protected hashes before and after; 0 API calls"
+    },
+    {
+      "command": "bangla-rag/.venv/bin/python -c \"import sys; sys.path.insert(0, 'results/final_run'); import run_stage3_stage4 as rs; print('20/20 OK' if rs.verify_hashes() == 20 else 'HASH_COUNT_MISMATCH')\"",
+      "result": "20/20 OK"
+    },
+    {
+      "command": "bangla-rag/.venv/bin/python -c \"import sys; sys.path.insert(0, 'results/final_run'); import run_stage1 as rs; e=rs.rf.api_key_exposure_check(); print('exposed_paths', len(e['paths']))\"",
+      "result": "ok; 0 exposed paths"
+    }
+  ],
+  "api_calls": 372,
+  "frozen_artifacts_modified": false,
+  "protected_hashes": "20/20 OK"
+}

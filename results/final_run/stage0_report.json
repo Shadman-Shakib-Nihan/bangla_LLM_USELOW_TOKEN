@@ -1,0 +1,1553 @@
+{
+  "stage": "stage0",
+  "status": "complete",
+  "generated_at_utc": "2026-11-25T22:41:34.655043+00:00",
+  "active_scope": [
+    "C0",
+    "dense_top5_C1",
+    "M1_B512",
+    "M2_B512"
+  ],
+  "api_scheduler_state": {
+    "breaker_last_pause_seconds": 0.0,
+    "breaker_open_until": 0.0,
+    "breaker_trips": 0,
+    "consecutive_503": 0,
+    "daily_count": 358,
+    "quota_day_pt": "2026-11-25",
+    "starts": [
+      {
+        "at_monotonic": 86187.08386677624,
+        "at_wall": 1795646376.2268102
+      },
+      {
+        "at_monotonic": 86193.08998650433,
+        "at_wall": 1795646382.23293
+      },
+      {
+        "at_monotonic": 86199.09194249035,
+        "at_wall": 1795646388.234886
+      },
+      {
+        "at_monotonic": 86205.09748858334,
+        "at_wall": 1795646394.240432
+      },
+      {
+        "at_monotonic": 86211.10331267239,
+        "at_wall": 1795646400.246256
+      },
+      {
+        "at_monotonic": 86217.1092786205,
+        "at_wall": 1795646406.252222
+      },
+      {
+        "at_monotonic": 86223.11510652424,
+        "at_wall": 1795646412.25805
+      },
+      {
+        "at_monotonic": 86229.12103957059,
+        "at_wall": 1795646418.263983
+      },
+      {
+        "at_monotonic": 86235.1268517387,
+        "at_wall": 1795646424.2697952
+      },
+      {
+        "at_monotonic": 86241.20634645344,
+        "at_wall": 1795646430.34929
+      }
+    ],
+    "updated_at_utc": "2026-11-25T22:40:31.752502+00:00",
+    "version": 1
+  },
+  "billing_state": "FREE",
+  "billing_evidence": {
+    "free_tier_only": true,
+    "billing_changes_enabled": false,
+    "paid_route_enabled": false,
+    "usd_hard_cap": 2.0
+  },
+  "api_key_printed": false,
+  "api_key_exposure_check": {
+    "ok": true,
+    "paths": []
+  },
+  "calls": {
+    "planned_total": 200,
+    "planned_generation": 100,
+    "planned_judge": 100,
+    "completed_generation": 100,
+    "completed_judge": 100,
+    "fresh_total": 267,
+    "cached_total": 0
+  },
+  "cost": {
+    "conservative_paid_estimate_usd_for_25_items": 0.05618009,
+    "conservative_paid_actual_usd": 0.0659418,
+    "under_estimate": false,
+    "hard_cap_usd": 2.0
+  },
+  "http_and_requests": {
+    "call_log_entries": 447,
+    "http_status_counts": {
+      "200": 267,
+      "503": 177,
+      "None": 3
+    },
+    "requests_by_day": {
+      "2026-11-24": {
+        "total": 89,
+        "fresh": 89,
+        "cached": 0,
+        "status_counts": {
+          "200": 54,
+          "503": 35
+        }
+      },
+      "2026-11-25": {
+        "total": 358,
+        "fresh": 358,
+        "cached": 0,
+        "status_counts": {
+          "200": 213,
+          "503": 142,
+          "None": 3
+        }
+      }
+    },
+    "max_requests_today": 358,
+    "errors": [
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "C0:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "C0:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B1024:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B1024:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B256:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B256:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "hybrid_M2_B1024:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "hybrid_M2_B1024:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "C0:A:405239#0:18",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "C0:A:405239#0:18",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:A:405239#0:18",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:A:405239#0:18",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:A:405239#0:18",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:A:405239#0:18",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:A:405239#0:18",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:A:405239#0:18",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B1024:A:405239#0:18",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B1024:A:405239#0:18",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B256:A:405239#0:18",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B256:A:405239#0:18",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:A:405239#0:18",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:A:405239#0:18",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "hybrid_M2_B1024:A:405239#0:18",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:A:476044#6:58",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:A:476044#6:58",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:A:476044#6:58",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:A:670859#0:180",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "C0:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B1024:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B256:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": null,
+        "qualified_row_id": "M1_B512:C:tydi_4841055b42cf460f:54",
+        "error": "The read operation timed out"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": null,
+        "qualified_row_id": "C0:cd_0046",
+        "error": "The read operation timed out"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:cd_0094",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:cd_0094",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:cd_0094",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:cd_0094",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:cd_0094",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:cd_0094",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B1024:cd_0094",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B1024:cd_0094",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B256:cd_0094",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B256:cd_0094",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:cd_0094",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:cd_0094",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "hybrid_M2_B1024:cd_0094",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "hybrid_M2_B1024:cd_0094",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "C0:cd_0103",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "C0:cd_0103",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:cd_0103",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:cd_0103",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:cd_0103",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:cd_0103",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:cd_0103",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:cd_0103",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B1024:cd_0103",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B1024:cd_0103",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B256:cd_0103",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B256:cd_0103",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:cd_0103",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:cd_0103",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "hybrid_M2_B1024:cd_0103",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "hybrid_M2_B1024:cd_0103",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "C0:cd_0113",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "C0:cd_0113",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:cd_0113",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:cd_0113",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:cd_0113",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:cd_0113",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:cd_0113",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:cd_0113",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B1024:cd_0113",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B1024:cd_0113",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B256:cd_0113",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B256:cd_0113",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:cd_0113",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:cd_0113",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "hybrid_M2_B1024:cd_0113",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "hybrid_M2_B1024:cd_0113",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "C0:cd_0114",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "C0:cd_0114",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:cd_0114",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:cd_0114",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:cd_0114",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:cd_0114",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:cd_0114",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:cd_0114",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B1024:cd_0114",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B1024:cd_0114",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B256:cd_0114",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B256:cd_0114",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:cd_0114",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:cd_0114",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "hybrid_M2_B1024:cd_0114",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "hybrid_M2_B1024:cd_0114",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "C0:cd_0124",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "C0:cd_0124",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:cd_0124",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:cd_0124",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:cd_0124",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:cd_0124",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:cd_0124",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:cd_0124",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B1024:cd_0124",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B1024:cd_0124",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B256:cd_0124",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B256:cd_0124",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:cd_0124",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:cd_0124",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "hybrid_M2_B1024:cd_0124",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "hybrid_M2_B1024:cd_0124",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "C0:cd_0156",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "C0:cd_0156",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:cd_0156",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:cd_0156",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:cd_0156",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:cd_0156",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:cd_0156",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:cd_0156",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B1024:cd_0156",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B1024:cd_0156",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B256:cd_0156",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B256:cd_0156",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:cd_0156",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:cd_0156",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "hybrid_M2_B1024:cd_0156",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "hybrid_M2_B1024:cd_0156",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "C0:cd_0162",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "C0:cd_0162",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:cd_0162",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:cd_0162",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:cd_0162",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:cd_0162",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:cd_0162",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:cd_0162",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B1024:cd_0162",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B1024:cd_0162",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B256:cd_0162",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B256:cd_0162",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:cd_0162",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:cd_0162",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "hybrid_M2_B1024:cd_0162",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "hybrid_M2_B1024:cd_0162",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "C0:cd_0178",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "C0:cd_0178",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:cd_0178",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "dense_top5_C1:cd_0178",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:cd_0178",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B256:cd_0178",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:cd_0178",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:cd_0178",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B1024:cd_0178",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M1_B1024:cd_0178",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B256:cd_0178",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B256:cd_0178",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:cd_0178",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:cd_0178",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "hybrid_M2_B1024:cd_0178",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": 503,
+        "qualified_row_id": "hybrid_M2_B1024:cd_0178",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "generation",
+        "http_status": null,
+        "qualified_row_id": "C0:cd_0156",
+        "error": "The read operation timed out"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "judge",
+        "http_status": 503,
+        "qualified_row_id": "C0:A:476044#6:58",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "judge",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:A:476044#6:58",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "judge",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:A:340919#6:166",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "judge",
+        "http_status": 503,
+        "qualified_row_id": "M1_B512:C:tydi_5c616b6aac3366de:74",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "judge",
+        "http_status": 503,
+        "qualified_row_id": "C0:cd_0046",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "judge",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:cd_0113",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "judge",
+        "http_status": 503,
+        "qualified_row_id": "C0:cd_0114",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "judge",
+        "http_status": 503,
+        "qualified_row_id": "C0:cd_0156",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "judge",
+        "http_status": 503,
+        "qualified_row_id": "M2_B512:cd_0156",
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      }
+    ]
+  },
+  "requests_pt_day": {
+    "quota_date_pt": "2026-11-25",
+    "total": 358,
+    "fresh": 358,
+    "cap": 400,
+    "remaining": 42
+  },
+  "out_of_scope_aborted_arms": {
+    "file": "results/final_run/stage0_out_of_scope_aborted_arms.jsonl",
+    "archived_rows": 67,
+    "excluded_from_canary_and_final_tables": true
+  },
+  "parse_failures": {
+    "generation_empty_text": 0,
+    "judge_invalid_schema": 0
+  },
+  "cache_hits": {
+    "generation": 0,
+    "judge": 0
+  },
+  "abstention_rates_per_arm": {
+    "C0": {
+      "sentinel": "DONT_KNOW",
+      "all": {
+        "k": 0,
+        "n": 25,
+        "rate": 0.0
+      },
+      "answerable": {
+        "k": 0,
+        "n": 18,
+        "rate": 0.0
+      },
+      "unanswerable_all": {
+        "k": 0,
+        "n": 7,
+        "rate": 0.0
+      },
+      "removed_evidence": {
+        "k": 0,
+        "n": 3,
+        "rate": 0.0
+      },
+      "hand_written_naturally_unanswerable": {
+        "k": 0,
+        "n": 4,
+        "rate": 0.0
+      }
+    },
+    "dense_top5_C1": {
+      "sentinel": "INSUFFICIENT_EVIDENCE",
+      "all": {
+        "k": 7,
+        "n": 25,
+        "rate": 0.28
+      },
+      "answerable": {
+        "k": 1,
+        "n": 18,
+        "rate": 0.055556
+      },
+      "unanswerable_all": {
+        "k": 6,
+        "n": 7,
+        "rate": 0.857143
+      },
+      "removed_evidence": {
+        "k": 2,
+        "n": 3,
+        "rate": 0.666667
+      },
+      "hand_written_naturally_unanswerable": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      }
+    },
+    "M1_B512": {
+      "sentinel": "INSUFFICIENT_EVIDENCE",
+      "all": {
+        "k": 7,
+        "n": 25,
+        "rate": 0.28
+      },
+      "answerable": {
+        "k": 1,
+        "n": 18,
+        "rate": 0.055556
+      },
+      "unanswerable_all": {
+        "k": 6,
+        "n": 7,
+        "rate": 0.857143
+      },
+      "removed_evidence": {
+        "k": 2,
+        "n": 3,
+        "rate": 0.666667
+      },
+      "hand_written_naturally_unanswerable": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      }
+    },
+    "M2_B512": {
+      "sentinel": "INSUFFICIENT_EVIDENCE",
+      "all": {
+        "k": 7,
+        "n": 25,
+        "rate": 0.28
+      },
+      "answerable": {
+        "k": 1,
+        "n": 18,
+        "rate": 0.055556
+      },
+      "unanswerable_all": {
+        "k": 6,
+        "n": 7,
+        "rate": 0.857143
+      },
+      "removed_evidence": {
+        "k": 2,
+        "n": 3,
+        "rate": 0.666667
+      },
+      "hand_written_naturally_unanswerable": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      }
+    }
+  },
+  "judge_input_confirmation": {
+    "judge_prompt_sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607",
+    "rows_checked": 100,
+    "rows_ok": 100,
+    "config_names_found": [],
+    "forbidden_score_or_label_fields_found": [],
+    "rendered_fields_are_question_gold_context_model_answer_only": true
+  },
+  "deferred_rows": [],
+  "tests": {
+    "status": "passed",
+    "generated_at_utc": "2026-11-25T22:41:12Z",
+    "commands": [
+      {
+        "command": "bangla-rag/.venv/bin/python -m py_compile results/final_run/run_final.py results/final_run/api_scheduler.py bangla-rag/src/batch2_gemini.py results/final_plan/test_freeze_hashes.py",
+        "result": "passed"
+      },
+      {
+        "command": "bangla-rag/.venv/bin/python -m pytest results/final_run/tests results/final_plan/test_freeze_hashes.py -q",
+        "result": "22 passed"
+      },
+      {
+        "command": "PYTHONPATH=\"bangla-rag/results/phase5_v3/analysis:bangla-rag:$PYTHONPATH\" bangla-rag/.venv/bin/python -m pytest -p pytest_skip_stale_blank_labels bangla-rag/tests bangla-rag/results/final_build/tests bangla-rag/results/phase5_v3/tests results/final_plan/test_freeze_hashes.py results/final_run/tests -q",
+        "result": "283 passed, 1 skipped"
+      }
+    ],
+    "api_calls": 0,
+    "frozen_artifacts_modified": false,
+    "protected_hashes": "18/18 OK"
+  },
+  "stop_info": null,
+  "remaining": {
+    "generation": 0,
+    "judge": 0,
+    "deferred_rows": 0
+  },
+  "resume_command": "bangla-rag/.venv/bin/python results/final_run/run_final.py stage0"
+}

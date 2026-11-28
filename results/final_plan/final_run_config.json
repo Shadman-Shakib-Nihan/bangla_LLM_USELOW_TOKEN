@@ -15,8 +15,18 @@
     "allow_api_calls_after_approval_only": true,
     "stop_immediately_on_429": true,
     "max_503_retries": 2,
-    "wait_between_requests_seconds": 4.3,
-    "max_fresh_requests_per_day": 89,
+    "max_requests_per_60s": 10,
+    "rolling_window_seconds": 60,
+    "max_concurrent_requests": 1,
+    "wait_between_requests_seconds": 6.0,
+    "circuit_breaker_503_threshold": 8,
+    "circuit_breaker_pause_seconds": 600,
+    "daily_quota_reset_timezone": "America/Los_Angeles",
+    "per_model_daily_caps_pt": {
+      "gemini-3.1-flash-lite": 480,
+      "gemini-3.5-flash-lite": 480
+    },
+    "default_daily_cap_model": "gemini-3.1-flash-lite",
     "observed_high_requests_per_day": 148
   },
   "cache": {
@@ -111,18 +121,6 @@
       "estimated_paid_usd": 0.22084
     },
     {
-      "arm_id": "M1_B256",
-      "display_name": "M1 B256",
-      "role": "finalist_added",
-      "kind": "hard_truncation",
-      "compression_budget_o200k": 256,
-      "retriever_top_k": 10,
-      "generation_calls": 275,
-      "judge_calls": 275,
-      "total_calls": 550,
-      "estimated_paid_usd": 0.113677
-    },
-    {
       "arm_id": "M1_B512",
       "display_name": "M1 B512",
       "role": "finalist",
@@ -135,30 +133,6 @@
       "estimated_paid_usd": 0.149365
     },
     {
-      "arm_id": "M1_B1024",
-      "display_name": "M1 B1024",
-      "role": "finalist",
-      "kind": "hard_truncation",
-      "compression_budget_o200k": 1024,
-      "retriever_top_k": 10,
-      "generation_calls": 275,
-      "judge_calls": 275,
-      "total_calls": 550,
-      "estimated_paid_usd": 0.220452
-    },
-    {
-      "arm_id": "M2_B256",
-      "display_name": "M2 B256",
-      "role": "finalist_added",
-      "kind": "extractive_compression",
-      "compression_budget_o200k": 256,
-      "retriever_top_k": 10,
-      "generation_calls": 275,
-      "judge_calls": 275,
-      "total_calls": 550,
-      "estimated_paid_usd": 0.11362
-    },
-    {
       "arm_id": "M2_B512",
       "display_name": "M2 B512",
       "role": "finalist",
@@ -169,33 +143,23 @@
       "judge_calls": 275,
       "total_calls": 550,
       "estimated_paid_usd": 0.149531
-    },
-    {
-      "arm_id": "hybrid_M2_B1024",
-      "display_name": "hybrid M2 B1024",
-      "role": "secondary",
-      "kind": "hybrid_retrieval",
-      "compression_budget_o200k": 1024,
-      "retriever_top_k": 10,
-      "generation_calls": 275,
-      "judge_calls": 275,
-      "total_calls": 550,
-      "estimated_paid_usd": 0.220913
     }
   ],
   "excluded_candidates": [
     "M2_B1024"
   ],
   "budget_totals": {
-    "arms": 8,
-    "generation_calls": 2200,
-    "judge_calls": 2200,
-    "total_calls": 4400,
-    "estimated_paid_usd": 1.286644,
+    "arms": 4,
+    "generation_calls": 1100,
+    "judge_calls": 1100,
+    "total_calls": 2200,
+    "estimated_paid_usd": 0.617981,
     "free_tier_actual_usd": 0.0,
     "under_usd_hard_cap": true,
-    "free_days_at_89_per_day": 50,
-    "free_days_at_148_per_day": 30
+    "per_model_daily_cap_estimate_days": {
+      "gemini-3.1-flash-lite": 3,
+      "gemini-3.5-flash-lite": 3
+    }
   },
   "spot_check": {
     "seed": 20261124,

@@ -1,0 +1,70 @@
+{
+  "stage": "stage1",
+  "status": "complete",
+  "seed": 20261112,
+  "item_batch_size": 25,
+  "processed_batches": [
+    "batch_01",
+    "batch_02",
+    "batch_03",
+    "batch_04",
+    "batch_05",
+    "batch_06",
+    "batch_07",
+    "batch_08",
+    "batch_09",
+    "batch_10"
+  ],
+  "updated_at_utc": "2026-11-28T16:44:22.866263+00:00",
+  "current_batch": "batch_10",
+  "batch_validation": {
+    "batch_id": "batch_10",
+    "expected_rows": 100,
+    "generation_rows": 100,
+    "judge_rows": 100,
+    "generation_complete": true,
+    "judge_complete": true,
+    "generation_validation": {
+      "rows": 100,
+      "unique_rows": 100,
+      "nonempty_text": 100,
+      "prompt_hashes_present": 100,
+      "ok": true
+    },
+    "judge_validation": {
+      "rows": 100,
+      "unique_rows": 100,
+      "parse_ok": 100,
+      "prompt_hash_ok": 100,
+      "ok": true
+    },
+    "judge_prompt_hash_rows_ok": true,
+    "unresolved_deferred_rows": 0,
+    "ok": true
+  },
+  "batch_stats": {
+    "batch_id": "batch_10",
+    "http_status_counts": {
+      "200": 200,
+      "503": 3,
+      "None": 2
+    },
+    "latency_s": {
+      "count": 205,
+      "avg": 8.669,
+      "max": 90.14
+    },
+    "requests_used_today_pt_by_model": {
+      "gemini-3.1-flash-lite": 171,
+      "gemini-3.5-flash-lite": 201
+    },
+    "daily_cap_pt_by_model": {
+      "gemini-3.1-flash-lite": 480,
+      "gemini-3.5-flash-lite": 480
+    },
+    "cumulative_cost_usd": 0.61837735,
+    "under_usd_hard_cap": true
+  },
+  "stop_info": null,
+  "current_stage": "deferred_recovery"
+}

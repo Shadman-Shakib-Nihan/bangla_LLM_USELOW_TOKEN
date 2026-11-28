@@ -1,0 +1,8 @@
+{
+  "status": "stage0_complete",
+  "updated_at_utc": "2026-11-25T22:41:34.619575+00:00",
+  "generation_completed": 167,
+  "judge_completed": 100,
+  "deferred_rows": 0,
+  "resume_command": "bangla-rag/.venv/bin/python results/final_run/run_final.py stage0"
+}

@@ -1,0 +1,56 @@
+{
+  "breaker_last_pause_seconds": 0.0,
+  "breaker_open_until": 0.0,
+  "breaker_trips": 2,
+  "consecutive_503": 0,
+  "daily_count": 372,
+  "daily_counts_by_model": {
+    "gemini-3.1-flash-lite": 171,
+    "gemini-3.5-flash-lite": 201
+  },
+  "quota_day_pt": "2026-11-28",
+  "starts": [
+    {
+      "at_monotonic": 199799.14496943436,
+      "at_wall": 1795884120.488121
+    },
+    {
+      "at_monotonic": 199805.15035030327,
+      "at_wall": 1795884126.493502
+    },
+    {
+      "at_monotonic": 199811.15979644738,
+      "at_wall": 1795884132.502948
+    },
+    {
+      "at_monotonic": 199817.1618745037,
+      "at_wall": 1795884138.505026
+    },
+    {
+      "at_monotonic": 199823.17278644524,
+      "at_wall": 1795884144.515938
+    },
+    {
+      "at_monotonic": 199829.18450161896,
+      "at_wall": 1795884150.5276532
+    },
+    {
+      "at_monotonic": 199835.19520637474,
+      "at_wall": 1795884156.538358
+    },
+    {
+      "at_monotonic": 199841.20069643937,
+      "at_wall": 1795884162.543848
+    },
+    {
+      "at_monotonic": 199847.20221921883,
+      "at_wall": 1795884168.5453708
+    },
+    {
+      "at_monotonic": 199853.21003744088,
+      "at_wall": 1795884174.553189
+    }
+  ],
+  "updated_at_utc": "2026-11-28T16:42:55.773673+00:00",
+  "version": 2
+}

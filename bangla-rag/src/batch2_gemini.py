@@ -9,8 +9,10 @@ import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
-from typing import Any
+from typing import Any, Mapping
 
 from src.batch2_text import BATCH2_SEED, sha256_json
 
@@ -23,10 +25,11 @@ DEFAULT_PRICING_URL = "https://ai.google.dev/gemini-api/docs/pricing"
 class GeminiAPIError(RuntimeError):
     """Structured Gemini HTTP error carrying status, body, and retry hint."""
 
-    def __init__(self, status: int, body: str) -> None:
+    def __init__(self, status: int, body: str, headers: Mapping[str, str] | None = None) -> None:
         self.status = int(status)
         self.body = body or ""
-        self.retry_after_seconds = _parse_retry_after(self.body)
+        self.headers = dict(headers or {})
+        self.retry_after_seconds = _parse_retry_after(self.body, self.headers)
         super().__init__(f"Gemini API HTTP {self.status}: {self.body[:200]}")
 
     @property
@@ -35,14 +38,15 @@ class GeminiAPIError(RuntimeError):
         return self.status == 429 and (
             "per day" in text
             or "perday" in text
+            or "daily quota" in text
+            or "quota exceeded for the day" in text
             or "free_tier" in text
             or "free tier" in text
-            or "resource_exhausted" in text
         ) and not self._looks_like_per_minute()
 
     def _looks_like_per_minute(self) -> bool:
         text = self.body.lower()
-        return "per minute" in text or "perminute" in text
+        return "per minute" in text or "perminute" in text or "requests per minute" in text
 
     @property
     def is_rate_limit(self) -> bool:
@@ -53,19 +57,66 @@ class GeminiAPIError(RuntimeError):
         return self.status in {500, 502, 503, 504}
 
 
-def _parse_retry_after(body: str) -> float | None:
+def _parse_retry_after(body: str, headers: Mapping[str, str] | None = None) -> float | None:
+    candidates: list[float] = []
     match = re.search(r"retry in ([0-9]+(?:\.[0-9]+)?)h([0-9]+)m([0-9]+(?:\.[0-9]+)?)s", body)
     if match:
-        return int(match.group(1)) * 3600 + int(match.group(2)) * 60 + float(match.group(3))
+        candidates.append(int(match.group(1)) * 3600 + int(match.group(2)) * 60 + float(match.group(3)))
     match = re.search(r"retry in ([0-9]+(?:\.[0-9]+)?)s", body)
     if match:
-        return float(match.group(1))
+        candidates.append(float(match.group(1)))
     match = re.search(r"retry in ([0-9]+)m([0-9]+(?:\.[0-9]+)?)s", body)
     if match:
-        return int(match.group(1)) * 60 + float(match.group(2))
-    match = re.search(r"retryDelay\"?\s*:\s*\"([0-9.]+)s\"", body)
-    if match:
-        return float(match.group(1))
+        candidates.append(int(match.group(1)) * 60 + float(match.group(2)))
+    retry_info = _parse_retry_info(body)
+    if retry_info is not None:
+        candidates.append(retry_info)
+    header_value = _parse_retry_after_header(headers or {})
+    if header_value is not None:
+        candidates.append(header_value)
+    return max(candidates) if candidates else None
+
+
+def _parse_retry_info(body: str) -> float | None:
+    try:
+        payload = json.loads(body)
+    except (TypeError, ValueError):
+        return None
+    stack: list[Any] = [payload]
+    while stack:
+        item = stack.pop()
+        if isinstance(item, list):
+            stack.extend(item)
+            continue
+        if not isinstance(item, dict):
+            continue
+        type_name = str(item.get("@type", ""))
+        if "RetryInfo" in type_name or "retryDelay" in item:
+            value = item.get("retryDelay")
+            if isinstance(value, str):
+                match = re.fullmatch(r"([0-9]+(?:\.[0-9]+)?)s", value.strip())
+                if match:
+                    return float(match.group(1))
+        stack.extend(item.values())
+    return None
+
+
+def _parse_retry_after_header(headers: Mapping[str, str]) -> float | None:
+    for name, value in headers.items():
+        if name.lower() != "retry-after":
+            continue
+        text = str(value).strip()
+        try:
+            return max(0.0, float(text))
+        except ValueError:
+            pass
+        try:
+            when = parsedate_to_datetime(text)
+        except (TypeError, ValueError):
+            return None
+        if when.tzinfo is None:
+            when = when.replace(tzinfo=timezone.utc)
+        return max(0.0, (when - datetime.now(timezone.utc)).total_seconds())
     return None
 
 
@@ -282,7 +333,7 @@ class GeminiClient:
                 body = exc.read().decode("utf-8", errors="replace")
             except Exception:
                 pass
-            raise GeminiAPIError(exc.code, body) from exc
+            raise GeminiAPIError(exc.code, body, dict(exc.headers.items())) from exc
 
     def list_models(self) -> dict[str, Any]:
         return self._request(f"{API_BASE}?key={self.api_key}")

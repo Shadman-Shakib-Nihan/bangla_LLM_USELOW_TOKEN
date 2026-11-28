@@ -8,7 +8,7 @@
     "results/judge_validation/model_judge_v1/judge_prompt_v1.md": "6cd6667e6d5b6085d0f45f23ef7b8330ba42bfb0676c1feac93b53a64a5097ee",
     "bangla-rag/results/phase5_v3/prompts.md": "23ec4dcd64506d77ef10fabc6bd0661789a736b4381c918bd0d235faea70a849",
     "bangla-rag/results/phase5_v3/config.json": "657707d3f39a58c5a52266d42b6dab6ea5effd2828bf4df0384d1473526f38ae",
-    "results/final_plan/final_run_config.json": "0990763ae825873b4a370dd95e11547175f7b7b0b628fa7cfbd6ab76468c95f9",
+    "results/final_plan/final_run_config.json": "e8ef0d4251c108e7d40ca3e2adf44d1c786ebd75e39ab93bb6b81047936de0c4",
     "bangla-rag/data/custom_final_v3.csv": "1849ac09a775d155e68d57dfa24820ef89a270c8dfe566205a49d2045a07c083",
     "bangla-rag/data/splits_v3b/pilot.json": "b341a22d878f63b5d431680c820f3324f0dd50a8b2b6504122f6290890ef7123",
     "bangla-rag/data/splits_v3b/dev.json": "6d858dfeb45b8f9cc509c76d2e8e5390b8c66f963958198055dc71b587f4590f",
@@ -32,16 +32,10 @@
     "arms": [
       "C0",
       "dense_top5_C1",
-      "M1_B256",
       "M1_B512",
-      "M1_B1024",
-      "M2_B256",
-      "M2_B512",
-      "hybrid_M2_B1024"
+      "M2_B512"
     ],
-    "secondary_arms": [
-      "hybrid_M2_B1024"
-    ]
+    "secondary_arms": []
   },
   "gates": [
     "fail_on_any_hash_mismatch",
@@ -50,6 +44,11 @@
     "fail_if_usd_hard_cap_exceeded",
     "stop_immediately_on_429",
     "max_2_retries_on_503",
+    "max_10_requests_per_rolling_60s",
+    "max_1_concurrent_gemini_request",
+    "circuit_breaker_after_8_consecutive_503s_for_600s",
+    "max_480_fresh_requests_per_pt_day_per_gemini-3.1-flash-lite",
+    "max_480_fresh_requests_per_pt_day_per_gemini-3.5-flash-lite",
     "fail_if_test_split_is_not_275_items",
     "fail_if_any_judge_output_has_a_prompt_hash_other_than_8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607"
   ],

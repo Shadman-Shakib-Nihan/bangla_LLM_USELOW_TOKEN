@@ -1,0 +1,127 @@
+[
+  {
+    "item_id": "A:340919#6:166",
+    "category": "answerable",
+    "unanswerable_type": "answerable"
+  },
+  {
+    "item_id": "A:405239#0:18",
+    "category": "answerable",
+    "unanswerable_type": "answerable"
+  },
+  {
+    "item_id": "A:433819#4:78",
+    "category": "answerable",
+    "unanswerable_type": "answerable"
+  },
+  {
+    "item_id": "A:433835#13:49",
+    "category": "answerable",
+    "unanswerable_type": "answerable"
+  },
+  {
+    "item_id": "A:472576#1:128",
+    "category": "answerable",
+    "unanswerable_type": "answerable"
+  },
+  {
+    "item_id": "A:476044#6:58",
+    "category": "answerable",
+    "unanswerable_type": "answerable"
+  },
+  {
+    "item_id": "A:555975#2:79",
+    "category": "answerable",
+    "unanswerable_type": "answerable"
+  },
+  {
+    "item_id": "A:59995#5:189",
+    "category": "answerable",
+    "unanswerable_type": "answerable"
+  },
+  {
+    "item_id": "A:670859#0:180",
+    "category": "answerable",
+    "unanswerable_type": "answerable"
+  },
+  {
+    "item_id": "A:70229#1:171",
+    "category": "answerable",
+    "unanswerable_type": "answerable"
+  },
+  {
+    "item_id": "A:96124#2:182",
+    "category": "answerable",
+    "unanswerable_type": "answerable"
+  },
+  {
+    "item_id": "B:406724#7:5",
+    "category": "naturally_unanswerable",
+    "unanswerable_type": "hand_written_naturally_unanswerable"
+  },
+  {
+    "item_id": "C:tydi_4841055b42cf460f:54",
+    "category": "removed_evidence",
+    "unanswerable_type": "removed_evidence"
+  },
+  {
+    "item_id": "C:tydi_5c616b6aac3366de:74",
+    "category": "removed_evidence",
+    "unanswerable_type": "removed_evidence"
+  },
+  {
+    "item_id": "C:tydi_e95652a6323f9be6:99",
+    "category": "removed_evidence",
+    "unanswerable_type": "removed_evidence"
+  },
+  {
+    "item_id": "cd_0008",
+    "category": "answerable",
+    "unanswerable_type": "answerable"
+  },
+  {
+    "item_id": "cd_0046",
+    "category": "answerable",
+    "unanswerable_type": "answerable"
+  },
+  {
+    "item_id": "cd_0094",
+    "category": "answerable",
+    "unanswerable_type": "answerable"
+  },
+  {
+    "item_id": "cd_0103",
+    "category": "answerable",
+    "unanswerable_type": "answerable"
+  },
+  {
+    "item_id": "cd_0113",
+    "category": "answerable",
+    "unanswerable_type": "answerable"
+  },
+  {
+    "item_id": "cd_0114",
+    "category": "answerable",
+    "unanswerable_type": "answerable"
+  },
+  {
+    "item_id": "cd_0124",
+    "category": "answerable",
+    "unanswerable_type": "answerable"
+  },
+  {
+    "item_id": "cd_0156",
+    "category": "naturally_unanswerable",
+    "unanswerable_type": "hand_written_naturally_unanswerable"
+  },
+  {
+    "item_id": "cd_0162",
+    "category": "naturally_unanswerable",
+    "unanswerable_type": "hand_written_naturally_unanswerable"
+  },
+  {
+    "item_id": "cd_0178",
+    "category": "naturally_unanswerable",
+    "unanswerable_type": "hand_written_naturally_unanswerable"
+  }
+]

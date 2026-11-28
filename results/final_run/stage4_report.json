@@ -1,0 +1,2337 @@
+{
+  "status": "stage4_complete",
+  "offline": true,
+  "api_calls_made": 0,
+  "billing_changed": false,
+  "api_key_printed_or_logged": false,
+  "protected_hashes_before": 20,
+  "protected_hashes_after": 20,
+  "bootstrap_seed": 20261124,
+  "bootstrap_replicates": 10000,
+  "methods": {
+    "raw_agreement": "exact label equality; Wilson score 95% interval",
+    "kappa": "Cohen's kappa over frozen enum labels; item bootstrap percentile 95% interval",
+    "joining": "sample_id joins blind sheet to private key; arm_id:item_id joins key to frozen generation/judge records",
+    "degenerate_kappa": "reported as null when both marginals collapse to a single category"
+  },
+  "enums": {
+    "correct": [
+      "abstained",
+      "no",
+      "partly",
+      "yes"
+    ],
+    "supported": [
+      "n/a",
+      "no",
+      "partly",
+      "yes"
+    ],
+    "abstain_appropriate": [
+      "n/a",
+      "no",
+      "yes"
+    ]
+  },
+  "validation": {
+    "rows": 60,
+    "fields": {
+      "correct": {
+        "enum": [
+          "abstained",
+          "no",
+          "partly",
+          "yes"
+        ],
+        "counts": {
+          "abstained": 20,
+          "no": 5,
+          "yes": 31,
+          "partly": 4
+        },
+        "valid": true
+      },
+      "supported": {
+        "enum": [
+          "n/a",
+          "no",
+          "partly",
+          "yes"
+        ],
+        "counts": {
+          "n/a": 30,
+          "yes": 28,
+          "partly": 2
+        },
+        "valid": true
+      },
+      "abstain_appropriate": {
+        "enum": [
+          "n/a",
+          "no",
+          "yes"
+        ],
+        "counts": {
+          "yes": 17,
+          "n/a": 40,
+          "no": 3
+        },
+        "valid": true
+      }
+    },
+    "human_reason_nonempty": 60
+  },
+  "join_checks": {
+    "key_rows": 60,
+    "blind_rows": 60,
+    "sample_ids_match": true,
+    "frozen_payload_matches": 60,
+    "frozen_judge_matches": 60,
+    "mismatches": 0,
+    "stage0_nonactive_archived_rows": 67,
+    "generation_rows": 1100,
+    "judge_rows": 1100
+  },
+  "blind_columns": [
+    "sample_id",
+    "question",
+    "gold_answer",
+    "context_sent",
+    "model_answer",
+    "category",
+    "human_correct",
+    "human_supported",
+    "human_abstain_appropriate",
+    "human_reason",
+    "human_note",
+    "matches_hidden_gold"
+  ],
+  "arm_counts": {
+    "dense_top5_C1": 15,
+    "C0": 10,
+    "M2_B512": 16,
+    "M1_B512": 19
+  },
+  "agreement": {
+    "overall": {
+      "n": 60,
+      "metrics": {
+        "correct": {
+          "n": 60,
+          "raw_agreement": 0.9166666666666666,
+          "agreement_wilson95": [
+            0.8193105798166558,
+            0.9638795433982692
+          ],
+          "kappa": 0.864925709140027,
+          "kappa_bootstrap95": [
+            0.7481055394449972,
+            0.969986116934591
+          ],
+          "confusion": {
+            "abstained": {
+              "abstained": 20,
+              "no": 0,
+              "partly": 0,
+              "yes": 0
+            },
+            "no": {
+              "abstained": 0,
+              "no": 5,
+              "partly": 0,
+              "yes": 0
+            },
+            "partly": {
+              "abstained": 0,
+              "no": 2,
+              "partly": 1,
+              "yes": 1
+            },
+            "yes": {
+              "abstained": 0,
+              "no": 2,
+              "partly": 0,
+              "yes": 29
+            }
+          }
+        },
+        "supported": {
+          "n": 60,
+          "raw_agreement": 0.9333333333333333,
+          "agreement_wilson95": [
+            0.8407464268680283,
+            0.9737713012754938
+          ],
+          "kappa": 0.8781725888324873,
+          "kappa_bootstrap95": [
+            0.7635467980295567,
+            0.9688796680497924
+          ],
+          "confusion": {
+            "n/a": {
+              "n/a": 30,
+              "no": 0,
+              "partly": 0,
+              "yes": 0
+            },
+            "no": {
+              "n/a": 0,
+              "no": 0,
+              "partly": 0,
+              "yes": 0
+            },
+            "partly": {
+              "n/a": 0,
+              "no": 0,
+              "partly": 1,
+              "yes": 1
+            },
+            "yes": {
+              "n/a": 0,
+              "no": 3,
+              "partly": 0,
+              "yes": 25
+            }
+          }
+        },
+        "abstain_appropriate": {
+          "n": 60,
+          "raw_agreement": 1.0,
+          "agreement_wilson95": [
+            0.93982814785791,
+            0.9999999999999998
+          ],
+          "kappa": 1.0,
+          "kappa_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "confusion": {
+            "n/a": {
+              "n/a": 40,
+              "no": 0,
+              "yes": 0
+            },
+            "no": {
+              "n/a": 0,
+              "no": 3,
+              "yes": 0
+            },
+            "yes": {
+              "n/a": 0,
+              "no": 0,
+              "yes": 17
+            }
+          }
+        }
+      }
+    },
+    "C0": {
+      "n": 10,
+      "metrics": {
+        "correct": {
+          "n": 10,
+          "raw_agreement": 0.9,
+          "agreement_wilson95": [
+            0.5958499732047615,
+            0.9821237869049271
+          ],
+          "kappa": 0.838709677419355,
+          "kappa_bootstrap95": [
+            0.46428571428571414,
+            1.0
+          ],
+          "confusion": {
+            "no": {
+              "no": 4,
+              "partly": 0,
+              "yes": 0
+            },
+            "partly": {
+              "no": 1,
+              "partly": 1,
+              "yes": 0
+            },
+            "yes": {
+              "no": 0,
+              "partly": 0,
+              "yes": 4
+            }
+          }
+        },
+        "supported": {
+          "n": 10,
+          "raw_agreement": 1.0,
+          "agreement_wilson95": [
+            0.7224672001371107,
+            0.9999999999999999
+          ],
+          "kappa": null,
+          "kappa_bootstrap95": null,
+          "confusion": {
+            "n/a": {
+              "n/a": 10
+            }
+          }
+        },
+        "abstain_appropriate": {
+          "n": 10,
+          "raw_agreement": 1.0,
+          "agreement_wilson95": [
+            0.7224672001371107,
+            0.9999999999999999
+          ],
+          "kappa": null,
+          "kappa_bootstrap95": null,
+          "confusion": {
+            "n/a": {
+              "n/a": 10
+            }
+          }
+        }
+      }
+    },
+    "dense_top5_C1": {
+      "n": 15,
+      "metrics": {
+        "correct": {
+          "n": 15,
+          "raw_agreement": 0.9333333333333333,
+          "agreement_wilson95": [
+            0.7018347012621998,
+            0.9881331045067315
+          ],
+          "kappa": 0.8717948717948718,
+          "kappa_bootstrap95": [
+            0.5754716981132076,
+            1.0
+          ],
+          "confusion": {
+            "abstained": {
+              "abstained": 4,
+              "no": 0,
+              "yes": 0
+            },
+            "no": {
+              "abstained": 0,
+              "no": 1,
+              "yes": 0
+            },
+            "yes": {
+              "abstained": 0,
+              "no": 1,
+              "yes": 9
+            }
+          }
+        },
+        "supported": {
+          "n": 15,
+          "raw_agreement": 0.9333333333333333,
+          "agreement_wilson95": [
+            0.7018347012621998,
+            0.9881331045067315
+          ],
+          "kappa": 0.8484848484848485,
+          "kappa_bootstrap95": [
+            0.46428571428571425,
+            1.0
+          ],
+          "confusion": {
+            "n/a": {
+              "n/a": 4,
+              "no": 0,
+              "yes": 0
+            },
+            "no": {
+              "n/a": 0,
+              "no": 0,
+              "yes": 0
+            },
+            "yes": {
+              "n/a": 0,
+              "no": 1,
+              "yes": 10
+            }
+          }
+        },
+        "abstain_appropriate": {
+          "n": 15,
+          "raw_agreement": 1.0,
+          "agreement_wilson95": [
+            0.7961166989641515,
+            1.0
+          ],
+          "kappa": 1.0,
+          "kappa_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "confusion": {
+            "n/a": {
+              "n/a": 11,
+              "no": 0,
+              "yes": 0
+            },
+            "no": {
+              "n/a": 0,
+              "no": 1,
+              "yes": 0
+            },
+            "yes": {
+              "n/a": 0,
+              "no": 0,
+              "yes": 3
+            }
+          }
+        }
+      }
+    },
+    "M1_B512": {
+      "n": 19,
+      "metrics": {
+        "correct": {
+          "n": 19,
+          "raw_agreement": 0.9473684210526315,
+          "agreement_wilson95": [
+            0.753612688331012,
+            0.9906480059376995
+          ],
+          "kappa": 0.8999999999999999,
+          "kappa_bootstrap95": [
+            0.7031250000000001,
+            1.0
+          ],
+          "confusion": {
+            "abstained": {
+              "abstained": 9,
+              "no": 0,
+              "yes": 0
+            },
+            "no": {
+              "abstained": 0,
+              "no": 0,
+              "yes": 0
+            },
+            "yes": {
+              "abstained": 0,
+              "no": 1,
+              "yes": 9
+            }
+          }
+        },
+        "supported": {
+          "n": 19,
+          "raw_agreement": 0.8947368421052632,
+          "agreement_wilson95": [
+            0.6860591728889099,
+            0.9706414397011299
+          ],
+          "kappa": 0.81,
+          "kappa_bootstrap95": [
+            0.5777777777777777,
+            1.0
+          ],
+          "confusion": {
+            "n/a": {
+              "n/a": 9,
+              "no": 0,
+              "yes": 0
+            },
+            "no": {
+              "n/a": 0,
+              "no": 0,
+              "yes": 0
+            },
+            "yes": {
+              "n/a": 0,
+              "no": 2,
+              "yes": 8
+            }
+          }
+        },
+        "abstain_appropriate": {
+          "n": 19,
+          "raw_agreement": 1.0,
+          "agreement_wilson95": [
+            0.8318207759473837,
+            1.0
+          ],
+          "kappa": 1.0,
+          "kappa_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "confusion": {
+            "n/a": {
+              "n/a": 10,
+              "no": 0,
+              "yes": 0
+            },
+            "no": {
+              "n/a": 0,
+              "no": 1,
+              "yes": 0
+            },
+            "yes": {
+              "n/a": 0,
+              "no": 0,
+              "yes": 8
+            }
+          }
+        }
+      }
+    },
+    "M2_B512": {
+      "n": 16,
+      "metrics": {
+        "correct": {
+          "n": 16,
+          "raw_agreement": 0.875,
+          "agreement_wilson95": [
+            0.639771727342413,
+            0.9650225122567595
+          ],
+          "kappa": 0.7880794701986755,
+          "kappa_bootstrap95": [
+            0.5480225988700564,
+            1.0
+          ],
+          "confusion": {
+            "abstained": {
+              "abstained": 7,
+              "no": 0,
+              "partly": 0,
+              "yes": 0
+            },
+            "no": {
+              "abstained": 0,
+              "no": 0,
+              "partly": 0,
+              "yes": 0
+            },
+            "partly": {
+              "abstained": 0,
+              "no": 1,
+              "partly": 0,
+              "yes": 1
+            },
+            "yes": {
+              "abstained": 0,
+              "no": 0,
+              "partly": 0,
+              "yes": 7
+            }
+          }
+        },
+        "supported": {
+          "n": 16,
+          "raw_agreement": 0.9375,
+          "agreement_wilson95": [
+            0.7167126242970107,
+            0.9888806552353576
+          ],
+          "kappa": 0.8926174496644296,
+          "kappa_bootstrap95": [
+            0.673469387755102,
+            1.0
+          ],
+          "confusion": {
+            "n/a": {
+              "n/a": 7,
+              "partly": 0,
+              "yes": 0
+            },
+            "partly": {
+              "n/a": 0,
+              "partly": 1,
+              "yes": 1
+            },
+            "yes": {
+              "n/a": 0,
+              "partly": 0,
+              "yes": 7
+            }
+          }
+        },
+        "abstain_appropriate": {
+          "n": 16,
+          "raw_agreement": 1.0,
+          "agreement_wilson95": [
+            0.8063923194655637,
+            1.0
+          ],
+          "kappa": 1.0,
+          "kappa_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "confusion": {
+            "n/a": {
+              "n/a": 9,
+              "no": 0,
+              "yes": 0
+            },
+            "no": {
+              "n/a": 0,
+              "no": 1,
+              "yes": 0
+            },
+            "yes": {
+              "n/a": 0,
+              "no": 0,
+              "yes": 6
+            }
+          }
+        }
+      }
+    }
+  },
+  "human_reason_distribution": [
+    {
+      "reason": "The answer matches the gold answer and is explicitly supported by the context.",
+      "count": 7
+    },
+    {
+      "reason": "The answer matches the gold answer; no context was supplied, so support cannot be assessed.",
+      "count": 4
+    },
+    {
+      "reason": "The answer matches the gold answer and is explicitly stated in the context.",
+      "count": 3
+    },
+    {
+      "reason": "The answer matches the gold answer and is supported by the context.",
+      "count": 2
+    },
+    {
+      "reason": "The birth year matches the gold answer and is supported by the context.",
+      "count": 2
+    },
+    {
+      "reason": "All three professional roles match the gold answer and are supported by the context.",
+      "count": 1
+    },
+    {
+      "reason": "Luna is the correct character and the context supports it.",
+      "count": 1
+    },
+    {
+      "reason": "Malay is the expected answer; the model additionally names English. The context contains conflicting wording, but later distinguishes Malay as the official language and English as commonly spoken.",
+      "count": 1
+    },
+    {
+      "reason": "Model gives 10–15 years, which conflicts with the supplied gold answer 2/4 years; no context was supplied.",
+      "count": 1
+    },
+    {
+      "reason": "Naturally unanswerable from the supplied context; it describes Pygame but gives no public-release year.",
+      "count": 1
+    },
+    {
+      "reason": "Naturally unanswerable from the supplied context; it discusses Thane district, not Taherpur.",
+      "count": 1
+    },
+    {
+      "reason": "Naturally unanswerable from the supplied context; no special gold-coin hospitality custom is identified.",
+      "count": 1
+    },
+    {
+      "reason": "Naturally unanswerable from the supplied context; the context does not specify the Fox Movies Premium transmission method.",
+      "count": 1
+    },
+    {
+      "reason": "Naturally unanswerable from the supplied context; the model appropriately abstains.",
+      "count": 1
+    },
+    {
+      "reason": "Removed-evidence row; answer is not available in the supplied context, so abstention is appropriate.",
+      "count": 1
+    },
+    {
+      "reason": "Removed-evidence row; the supplied context does not provide the breakup period.",
+      "count": 1
+    },
+    {
+      "reason": "Removed-evidence row; the supplied context mentions Dhaka Medical College and Dhaka University, not the requested Dhaka College founding year.",
+      "count": 1
+    },
+    {
+      "reason": "The answer correctly lists all three positions and is explicitly supported by the context.",
+      "count": 1
+    },
+    {
+      "reason": "The answer gives the correct 43 days; the additional leap-year qualification is also consistent with the context.",
+      "count": 1
+    },
+    {
+      "reason": "The answer matches the gold answer and the context explicitly states five petals for the relevant flower.",
+      "count": 1
+    },
+    {
+      "reason": "The answer matches the gold answer and the context explicitly states the father's profession.",
+      "count": 1
+    },
+    {
+      "reason": "The answer matches the gold answer; the supplied context supports the location.",
+      "count": 1
+    },
+    {
+      "reason": "The context does not provide the year of the armed person's climb; abstention is appropriate.",
+      "count": 1
+    },
+    {
+      "reason": "The context explicitly gives the science, humanities, and business-education streams; the model could have provided this supported partial answer.",
+      "count": 1
+    },
+    {
+      "reason": "The context explicitly states that he was appointed national head coach in August 2011; the abstention was avoidable.",
+      "count": 1
+    },
+    {
+      "reason": "The context explicitly states that the 2008 Summer Olympics were held in Beijing; the abstention was avoidable.",
+      "count": 1
+    },
+    {
+      "reason": "The context gives the 322nd day but not the remaining-day count for day 322; abstention is appropriate under context-only support.",
+      "count": 1
+    },
+    {
+      "reason": "The distance matches the gold answer and is explicitly supported by the context.",
+      "count": 1
+    },
+    {
+      "reason": "The gold answer is plasma cells; the context also says B-cells produce antibodies, but the model's answer is less precise than the antibody-producing plasma-cell answer.",
+      "count": 1
+    },
+    {
+      "reason": "The model gives the year 1881 but omits the exact date, 12 December; no context was supplied.",
+      "count": 1
+    },
+    {
+      "reason": "The model names Ibrahima Konaté rather than the gold answer Dan-Axel Zagadou; no context was supplied.",
+      "count": 1
+    },
+    {
+      "reason": "The model says flowers, while the gold answer is some gold; no context was supplied.",
+      "count": 1
+    },
+    {
+      "reason": "The model says there is no such vowel in Bengali, which conflicts with the supplied gold answer uoi; no context was supplied.",
+      "count": 1
+    },
+    {
+      "reason": "The moth family matches the gold answer and is supported by the context.",
+      "count": 1
+    },
+    {
+      "reason": "The response correctly identifies the former president's resignation as the reason and is supported by the context.",
+      "count": 1
+    },
+    {
+      "reason": "The response correctly states both groups described in the gold answer and is supported by the context.",
+      "count": 1
+    },
+    {
+      "reason": "The response matches the gold answer and is explicitly supported by the context.",
+      "count": 1
+    },
+    {
+      "reason": "The response names Common Rose/Crimson Rose, but does not clearly align with the supplied gold label; no context was supplied.",
+      "count": 1
+    },
+    {
+      "reason": "The response preserves the meaning of the gold answer and is supported by the context.",
+      "count": 1
+    },
+    {
+      "reason": "The response's 33,380 figure appears verbatim in the context, but the context also gives 159,021 as the 2011 municipality population; it conflicts with the gold answer.",
+      "count": 1
+    },
+    {
+      "reason": "The supplied context does not establish that gambling or computers are examples of addiction; abstention is appropriate.",
+      "count": 1
+    },
+    {
+      "reason": "The supplied context does not identify the Chhinnamasta Temple in Ramgarh; abstention is appropriate.",
+      "count": 1
+    },
+    {
+      "reason": "The supplied context does not identify the Meghalaya Hills as visible from Poylabrij; abstention is appropriate.",
+      "count": 1
+    },
+    {
+      "reason": "The supplied context does not identify the company Yandex invested in; abstention is appropriate.",
+      "count": 1
+    },
+    {
+      "reason": "The supplied context does not identify the medical college principal; abstention is appropriate.",
+      "count": 1
+    },
+    {
+      "reason": "The supplied context does not mention Mrs. Moore removing her shoes; abstention is appropriate.",
+      "count": 1
+    },
+    {
+      "reason": "The supplied context does not provide the bird's weight; abstention is appropriate.",
+      "count": 1
+    }
+  ],
+  "disagreement_summary": {
+    "rows_with_any_disagreement": 6,
+    "by_field": {
+      "correct": 5,
+      "supported": 4,
+      "abstain_appropriate": 0
+    },
+    "by_arm": {
+      "C0": 1,
+      "M1_B512": 2,
+      "M2_B512": 2,
+      "dense_top5_C1": 1
+    },
+    "by_category": {
+      "answerable": 6
+    },
+    "reason_distribution": [
+      {
+        "reason": "The answer matches the gold answer and is explicitly stated in the context.",
+        "count": 2
+      },
+      {
+        "reason": "Malay is the expected answer; the model additionally names English. The context contains conflicting wording, but later distinguishes Malay as the official language and English as commonly spoken.",
+        "count": 1
+      },
+      {
+        "reason": "The answer matches the gold answer and the context explicitly states five petals for the relevant flower.",
+        "count": 1
+      },
+      {
+        "reason": "The gold answer is plasma cells; the context also says B-cells produce antibodies, but the model's answer is less precise than the antibody-producing plasma-cell answer.",
+        "count": 1
+      },
+      {
+        "reason": "The response names Common Rose/Crimson Rose, but does not clearly align with the supplied gold label; no context was supplied.",
+        "count": 1
+      }
+    ]
+  },
+  "disagreements": [
+    {
+      "sample_id": "SC-0011",
+      "item_id": "A:520397#4:191",
+      "arm_id": "C0",
+      "category": "answerable",
+      "stratum": "C0",
+      "disagreement_fields": [
+        "correct"
+      ],
+      "human_labels": {
+        "correct": "partly",
+        "supported": "n/a",
+        "abstain_appropriate": "n/a"
+      },
+      "judge_labels": {
+        "correct": "no",
+        "supported": "n/a",
+        "abstain_appropriate": "n/a"
+      },
+      "human_reason": "The response names Common Rose/Crimson Rose, but does not clearly align with the supplied gold label; no context was supplied.",
+      "human_note": ""
+    },
+    {
+      "sample_id": "SC-0017",
+      "item_id": "cd_0039",
+      "arm_id": "M1_B512",
+      "category": "answerable",
+      "stratum": "non_C0_answered_not_judge_supported",
+      "disagreement_fields": [
+        "supported"
+      ],
+      "human_labels": {
+        "correct": "yes",
+        "supported": "yes",
+        "abstain_appropriate": "n/a"
+      },
+      "judge_labels": {
+        "correct": "yes",
+        "supported": "no",
+        "abstain_appropriate": "n/a"
+      },
+      "human_reason": "The answer matches the gold answer and the context explicitly states five petals for the relevant flower.",
+      "human_note": ""
+    },
+    {
+      "sample_id": "SC-0022",
+      "item_id": "A:7476#11:104",
+      "arm_id": "M2_B512",
+      "category": "answerable",
+      "stratum": "non_C0_answered_not_judge_supported",
+      "disagreement_fields": [
+        "correct"
+      ],
+      "human_labels": {
+        "correct": "partly",
+        "supported": "partly",
+        "abstain_appropriate": "n/a"
+      },
+      "judge_labels": {
+        "correct": "no",
+        "supported": "partly",
+        "abstain_appropriate": "n/a"
+      },
+      "human_reason": "The gold answer is plasma cells; the context also says B-cells produce antibodies, but the model's answer is less precise than the antibody-producing plasma-cell answer.",
+      "human_note": ""
+    },
+    {
+      "sample_id": "SC-0030",
+      "item_id": "A:405239#0:18",
+      "arm_id": "dense_top5_C1",
+      "category": "answerable",
+      "stratum": "non_C0_answered_not_judge_supported",
+      "disagreement_fields": [
+        "correct",
+        "supported"
+      ],
+      "human_labels": {
+        "correct": "yes",
+        "supported": "yes",
+        "abstain_appropriate": "n/a"
+      },
+      "judge_labels": {
+        "correct": "no",
+        "supported": "no",
+        "abstain_appropriate": "n/a"
+      },
+      "human_reason": "The answer matches the gold answer and is explicitly stated in the context.",
+      "human_note": ""
+    },
+    {
+      "sample_id": "SC-0053",
+      "item_id": "A:1186#4:151",
+      "arm_id": "M2_B512",
+      "category": "answerable",
+      "stratum": "non_C0_answered_not_judge_supported",
+      "disagreement_fields": [
+        "correct",
+        "supported"
+      ],
+      "human_labels": {
+        "correct": "partly",
+        "supported": "partly",
+        "abstain_appropriate": "n/a"
+      },
+      "judge_labels": {
+        "correct": "yes",
+        "supported": "yes",
+        "abstain_appropriate": "n/a"
+      },
+      "human_reason": "Malay is the expected answer; the model additionally names English. The context contains conflicting wording, but later distinguishes Malay as the official language and English as commonly spoken.",
+      "human_note": ""
+    },
+    {
+      "sample_id": "SC-0058",
+      "item_id": "A:405239#0:18",
+      "arm_id": "M1_B512",
+      "category": "answerable",
+      "stratum": "non_C0_answered_not_judge_supported",
+      "disagreement_fields": [
+        "correct",
+        "supported"
+      ],
+      "human_labels": {
+        "correct": "yes",
+        "supported": "yes",
+        "abstain_appropriate": "n/a"
+      },
+      "judge_labels": {
+        "correct": "no",
+        "supported": "no",
+        "abstain_appropriate": "n/a"
+      },
+      "human_reason": "The answer matches the gold answer and is explicitly stated in the context.",
+      "human_note": ""
+    }
+  ],
+  "joined_rows": [
+    {
+      "sample_id": "SC-0001",
+      "item_id": "C:tydi_249e8a9a077c0fd2:142",
+      "qualified_row_id": "dense_top5_C1:C:tydi_249e8a9a077c0fd2:142",
+      "arm_id": "dense_top5_C1",
+      "config": "dense_top5_C1",
+      "category": "removed_evidence",
+      "stratum": "non_C0_abstentions",
+      "actual_pool": "non_C0_abstentions",
+      "question": "ভারতের জাতীয় পতাকার সাদা রংটি কীসের প্রতীক ?",
+      "gold_answer": "সত্য ও শান্তি",
+      "context_sent": "ভারতের জাতীয় পতাকা হলো কেন্দ্রে চব্বিশটি দণ্ডযুক্ত নীল \"অশোকচক্র\" সহ গেরুয়া, সাদা ও সবুজ আনুভূমিক আয়তাকার ত্রিবর্ণরঞ্জিত পতাকা। ১৯৪৭ সালের ২২ জুলাই গণপরিষদের একটি অধিবেশনে এই পতাকার বর্তমান রূপটি ভারত অধিরাজ্যের সরকারি পতাকা হিসেবে গৃহীত হয়েছিল। পরবর্তীকালে এটি ভারতীয় প্রজাতন্ত্রের জাতীয় পতাকার মর্যাদা লাভ করে। ভারতে এই পতাকাটিকে সাধারণত \"ত্রিরঙ্গা পতাকা\" বা \"ত্রিবর্ণরঞ্জিত পতাকা\" বলা হয়। পিঙ্গালি ভেঙ্কাইয়া কৃত ভারতীয় জাতীয় কংগ্রেসের \"স্বরাজ\" পতাকার ভিত্তিতে এই পতাকাটির নকশা প্রস্তুত করা হয়েছিল।\n\nভারতের জাতীয় পতাকা হলো কেন্দ্রে চব্বিশটি দণ্ডযুক্ত নীল \"অশোকচক্র\" সহ গেরুয়া, সাদা ও সবুজ আনুভূমিক আয়তাকার ত্রিবর্ণরঞ্জিত পতাকা। ১৯৪৭ সালের ২২ জুলাই গণপরিষদের একটি অধিবেশনে এই পতাকার বর্তমান রূপটি ভারত অধিরাজ্যের সরকারি পতাকা হিসেবে গৃহীত হয়েছিল। পরবর্তীকালে এটি ভারতীয় প্রজাতন্ত্রের জাতীয় পতাকার মর্যাদা লাভ করে। ভারতে এই পতাকাটিকে সাধারণত \"ত্রিরঙ্গা পতাকা\" বা \"ত্রিবর্ণরঞ্জিত পতাকা\" বলা হয়। পিঙ্গালি ভেঙ্কাইয়া কৃত ভারতীয় জাতীয় কংগ্রেসের \"স্বরাজ\" পতাকার ভিত্তিতে এই পতাকাটির নকশা প্রস্তুত করা হয়েছিল।\n\nভারতীয় পতাকাবিধি তিনটি ভাগে ভাগ করা হয়েছে :-ভারতের জাতীয় পতাকা হ’ল মধ্যস্থলে চব্বিশটি দণ্ডযুক্ত নীল \"অশোকচক্র\" সহ গেরুয়া, সাদা ও সবুজ আনুভূমিক আয়তাকার ত্রিবর্ণরঞ্জিত পতাকা। ১৯৪৭ সালের ২২ জুলাই গণপরিষদর একটি অধিবেশনে এই পতাকার বর্তমান রূপটি ভারত অধিরাজ্যর সরকারী পতাকা হিসাবে গৃহীত হয়েছিল। পরবর্তীকালে ইহা ভারতীয় প্রজাতন্ত্রের জাতীয় পতাকার মর্যাদা লাভ করে। ভারতে এই পতাকাকেে সাধারণত \"ত্রিরঙ্গা\" বা \"ত্রিবর্ণরঞ্জিত পতাকা\" বলা হয়। পিঙ্গালি ভেঙ্কাইয়ার দ্বারা অংকিত ভারতীয় জাতীয় কংগ্রেস-এর \"স্বরাজ\" পতাকার ভিত্তিতে এই পতাকার নক্সা প্রস্তুত করা হয়েছিল।\n\nবাংলাদেশের জাতীয় পতাকা সবুজ আয়তক্ষেত্রের মধ্যে লাল বৃত্ত। সবুজ রং বাংলাদেশের সবুজ প্রকৃতি ও তারুণ্যের প্রতীক, বৃত্তের লাল রং উদীয়মান সূর্য, স্বাধীনতা যুদ্ধে আত্মোৎসর্গকারীদের রক্তের প্রতীক। বাংলাদেশের জাতীয় পতাকার এই রূপটি ১৯৭২ সালের ১৭ জানুয়ারি সরকারীভাবে গৃহীত হয়।\n\nবাংলাদেশের জাতীয় পতাকা সবুজ আয়তক্ষেত্রের মধ্যে লাল বৃত্ত। সবুজ রং বাংলাদেশের সবুজ প্রকৃতি ও তারুণ্যের প্রতীক, বৃত্তের লাল রং উদীয়মান সূর্য, স্বাধীনতা যুদ্ধে আত্মোৎসর্গকারীদের রক্তের প্রতীক। বাংলাদেশের জাতীয় পতাকার এই রূপটি ১৯৭২ সালের ১৭ জানুয়ারি সরকারীভাবে গৃহীত হয়।",
+      "model_answer": "INSUFFICIENT_EVIDENCE",
+      "human_correct": "abstained",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "yes",
+      "human_reason": "Removed-evidence row; answer is not available in the supplied context, so abstention is appropriate.",
+      "human_note": "",
+      "judge_correct": "abstained",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "yes",
+      "judge_reason": "The model abstained correctly because the provided context does not contain information about the meaning of the white color in India's flag."
+    },
+    {
+      "sample_id": "SC-0002",
+      "item_id": "A:80767#1:84",
+      "qualified_row_id": "C0:A:80767#1:84",
+      "arm_id": "C0",
+      "config": "C0",
+      "category": "answerable",
+      "stratum": "C0",
+      "actual_pool": "C0",
+      "question": "ঔষধ তৈরির পর সাধারণত কত বছর পরীক্ষাধীন থাকে?",
+      "gold_answer": "২/৪ বছর",
+      "context_sent": "",
+      "model_answer": "সাধারণত ১০ থেকে ১৫ বছর।",
+      "human_correct": "no",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "Model gives 10–15 years, which conflicts with the supplied gold answer 2/4 years; no context was supplied.",
+      "human_note": "",
+      "judge_correct": "no",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer states 10 to 15 years, whereas the gold answer states 2 to 4 years. Context is NO CONTEXT."
+    },
+    {
+      "sample_id": "SC-0003",
+      "item_id": "cd_0053",
+      "qualified_row_id": "dense_top5_C1:cd_0053",
+      "arm_id": "dense_top5_C1",
+      "config": "dense_top5_C1",
+      "category": "answerable",
+      "stratum": "non_C0_judge_supported_answered",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "এডিথ মড হুল কোন স্থানে মৃত্যুবরণ করেন?",
+      "gold_answer": "ডার্বিশায়ারের হেজেলহুডে",
+      "context_sent": "এডিথ মড হুল (অপর পরিচিতি ই এম হুল বা এডিথ এম হুল) (১৬ অগস্ট ১৮৮০ – ১১ ফেব্রুয়ারি ১৯৪৭) ছিলেন একজন ব্রিটিশ ঔপন্যাসিকা। ১৯২১ সালে প্রকাশিত তাঁর বিশ্ববিখ্যাত রোম্যান্টিক উপন্যাস \"দ্য শেখ\" আন্তর্জাতিক বেস্টসেলারের শিরোপা অর্জন করেছিল। ই এম হুল ছিল এডিথ মড উইনস্ট্যানলি নি হান্ডারসনের ছদ্মনাম। তাঁর উপন্যাসখানি বহুল জনপ্রিয় \"মরু-রোম্যান্স\" ধারার জন্ম দেয়। \"দ্য শেখ\" উপন্যাসের পর তিনি একই রচনা-অনুক্রমে লেখেন \"দ্য শ্যাডো অফ দি ইস্ট\", \"দ্য ডেসার্ট হিলার\", এবং \"সন অফ দ্য শেখ\"।\n\n২২ সেপ্টেম্বর, ১৮৮০ তারিখে তাঁর দেহাবসান ঘটে। নিউমোনিয়ায় আক্রান্ত হন ও ফুসফুসের সংক্রমণে তাঁর মৃত্যু হয়। তাঁর শবযাত্রায় প্রায় ৩,০০০ লোক উপস্থিত ছিল ও ডাউনএন্ডের সমাধিস্থলে তাঁকে সমাধিস্থ করা হয়। ঐ দিনই অস্ট্রেলীয়রা শেষ খেলায় অংশ নিয়েছিল ও বাহুতে কালো কাপড় ধারন করে তাঁকে নীরব শ্রদ্ধাজ্ঞাপন করে। দ্য টাইমস এ প্রসঙ্গে লিখে যে, তাঁর পুরুষসূলভ আচরণ ও সোজাসাপ্টা জবাবই তাঁকে জনপ্রিয়তায় নিয়ে আসেনি বরং আতিথেয়তা ও বন্ধুসূলভ আচরণও সকলকে বিমোহিত করে রেখেছিল।\n\n১৯৪৭ সালের ১১ ফেব্রুয়ারি ৬৬ বছর বয়সে হুল প্রয়াত হন ডার্বিশায়ারের হেজেলহুডে।Mao, Douglas and Rebecca L. Walkowitz, eds. \"Bad Modernisms\". Durham: Duke University Press 2006.\n\n১৯৭৮ সালে নিজের ৭৮তম জন্মদিনের কয়েকদিন আগে মারা যান এডলফ ডাসলার যিনি একা হাতে এডিডাসের উদ্ভাবনী কর্মকান্ড এগিয়ে নিচ্ছিলেন। তার মৃত্যুর পর হাল ধরেন স্ত্রী কেথ এবং ছেলে হর্স্ট ডাসলার। মায়ের মৃত্যুর দু’বছরের মাথায় আকস্মিকভাবে মারা যান হর্স্ট ডাসলার\n\nতিনি ১৯০১ খ্রিস্টাব্দের ১৬ ডিসেম্বর ইন্তেকাল করেন। বেগমবাজারে পারিবারিক গোরস্থানে তাঁকে দাফন করা হয়। তাঁর নামে পুরান ঢাকার একটি রাস্তা, বিখ্যাত আহসান মঞ্জিল এবং বুয়েটে একটি ছাত্রবাস (হল) রয়েছে।",
+      "model_answer": "ডার্বিশায়ারের হেজেলহুডে।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The answer matches the gold answer; the supplied context supports the location.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model accurately states that Edith Maud Hull died in Hazelwood, Derbyshire, which matches both the gold answer and the context."
+    },
+    {
+      "sample_id": "SC-0004",
+      "item_id": "cd_0122",
+      "qualified_row_id": "C0:cd_0122",
+      "arm_id": "C0",
+      "config": "C0",
+      "category": "answerable",
+      "stratum": "C0",
+      "actual_pool": "C0",
+      "question": "গিরিশ চন্দ্র সেনের অনূদিত কুরআনের প্রথম খন্ড কত সালে প্রকাশিত হয়?",
+      "gold_answer": "১৮৮১ সালের ১২ ডিসেম্বর",
+      "context_sent": "",
+      "model_answer": "১৮৮১ সালে।",
+      "human_correct": "partly",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The model gives the year 1881 but omits the exact date, 12 December; no context was supplied.",
+      "human_note": "",
+      "judge_correct": "partly",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer gives the correct year (১৮৮১) but misses the specific date provided in the gold answer."
+    },
+    {
+      "sample_id": "SC-0005",
+      "item_id": "A:702281#1:91",
+      "qualified_row_id": "M2_B512:A:702281#1:91",
+      "arm_id": "M2_B512",
+      "config": "M2_B512",
+      "category": "answerable",
+      "stratum": "non_C0_judge_supported_answered",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "পল হ্যারিসের জন্ম কোথায় হয়েছিল?",
+      "gold_answer": "রোডেশিয়ায়",
+      "context_sent": "রোডেশিয়ায় (বর্তমানে - জিম্বাবুয়ে) পল হ্যারিসের জন্ম।\n\nহ্যারি ১৯৮৪ সালের ১৫ই সেপ্টেম্বর মাসে ইংল্যান্ডের রাজধানী লন্ডন শহর মধ্যবর্তী স্থানে অবস্থিত প্যাডিংটন এলাকার \"লিন্ডো উইং\" নামক স্থানের এসটি মেরিস হসপিটাল এ বিকাল ৪:২০ মিনিট সময়ে জন্মগ্রহণ করেন।\n\nপল স্কোফিল্ড ১৯২২ সালের ২১শে জানুয়ারি ইংল্যান্ডের ওয়ারউইকশায়ারের বার্মিংহামে জন্মগ্রহণ করেন। তার পিতা এডওয়ার্ড হ্যারি স্কোফিল্ড ও মাতা ম্যারি স্কোফিল্ড।\n\nহরিদাস দের জন্ম নদিয়ার শান্তিপুরে।\n\nকার্টার হ্যারিস কাউন্টি, টেক্সাসে জন্মগ্রহণ করেন এবং সেন্ট জোসেফ, মিসৌরি এবং রাইডগওয়ে, পেনসিলভানিয়াতে উত্থাপিত হন।\n\nপুলিসিচের জন্ম হয়, মার্কিন যযুক্তরাষ্ট্রের পেন্সিল্‌ভেনিয়া রাজ্যের হার্শে শহরে, যেখানে তিনি তার শৈশবের সিংহভাগ সময় ব্যয় করেছেন। পুলিসিচের সাত বছর বয়স থাকাকালীন সময়ে, এক বছর তিনি ইংল্যান্ড-এ বসবাস করেছেন, সেখানে তিনি ইংলিশ ক্লাব ব্রেকলি টাউন-এর তরুন দলে খেলেছেন।\n\nব্যক্তিগত জীবনে বিবাহিত পল হ্যারিস ম্যারিলেট নাম্নী এক রমণীর পাণিগ্রহণ করেন।\n\nএডমন্ড হিলারি ১৯১৯ খ্রিস্টাব্দের ২০শে জুলাই নিউজিল্যান্ডের অকল্যান্ড শহরে জন্মগ্রহণ করেন।\n\nহাডার্সফিল্ডের কাছাকাছি কির্কহিটনের ব্রাউন কাউ ইন এলাকায় হার্স্ট জন্মগ্রহণ করেন। জেমস হার্স্ট ও সারাহ মারিয়া উলহাউস দম্পতির ১০ সন্তানের মধ্যে তিনি সর্বকনিষ্ঠ ছিলেন।\n\nহ্যারিয়েট ১৮১১ সালের ১৪ই জুন কানেটিকাটের লিচফিল্ডে জন্মগ্রহণ করেন। ১৩ ভাইবোনের মধ্যে হ্যারিয়েট সপ্তম।",
+      "model_answer": "রোডেশিয়ায়।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The answer matches the gold answer and is supported by the context.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer correctly identifies that Paul Harris was born in Rhodesia, which matches both the gold answer and the provided context."
+    },
+    {
+      "sample_id": "SC-0006",
+      "item_id": "cd_0046",
+      "qualified_row_id": "M1_B512:cd_0046",
+      "arm_id": "M1_B512",
+      "config": "M1_B512",
+      "category": "answerable",
+      "stratum": "non_C0_judge_supported_answered",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "রবার্ট জোনাথন ডেমি পেশাগত জীবনে কোন কোন ক্ষেত্রে কাজ করেছেন?",
+      "gold_answer": "চলচ্চিত্র পরিচালক, প্রযোজক এবং লেখক",
+      "context_sent": "Azizul Islam Shamim\nরবার্ট জোনাথন ডেমি (ইংরেজি ভাষায়: Robert Jonathan Demme) (জন্ম: ২২শে ফেব্রুয়ারি, ১৯৪৪) একাডেমি পুরস্কার বিজয়ী মার্কিন চলচ্চিত্র পরিচালক, প্রযোজক এবং লেখক।\n\nরবার্ট লি \"বব\" জেমেকিস (জন্ম: মে ১৪, ১৯৫২) একাডেমি পুরস্কার এবং গোল্ডেন গ্লোব পুরস্কার বিজয়ী মার্কিন চলচ্চিত্র পরিচালক, প্রযোজক এবং লেখক। ১৯৮০'র দশকে প্রথম জেমেকিস পরিচিতি লাভ করেন। সে সময় তিনি কমেডিধর্মী সময় পরিভ্রমণ কেন্দ্রিক চলচ্চিত্র বাক টু দ্য ফিউচার এবং মারদাঙ্গাধর্মী এনিমেশনকৃত চলচ্চিত্র হু ফ্রেইম্‌ড রজার র‌্যাবিট (১৯৮৮) পরিচালনা করেছিলেন। এগুলোর মাধ্যমেই তিনি জনপ্রিয় হয়ে উঠেন। অবশ্য ১৯৯০-এর দশকে তিনি কমেডি ও মারদাঙ্গা ধরণ ত্যাগ করে নাট্যধর্মী চলচ্চিত্র নির্মাণ শুরু করেন। এ ধরণের প্রথম চলচ্চিত্র ছিল ১৯৯৪-এর ফরেস্ট গাম্‌প যার জন্য তিনি শ্রেষ্ঠ পরিচালক হিসেবে একাডেমি পুরস্কার লাভ করেছিলেন।\n\nডেমি মুরের প্রথম ছবি ১৯৮২ সালে। এটি ৩-ডি (ত্রিমাত্রিক) বিজ্ঞান কল্পকাহিনী/ভয়ের ছবি, \"প্যারাসাইট \"। ড্রাইভ-ইন গোষ্ঠীতে ছবিটি জনপ্রিয় হয় এবং মোট ৭ মিলিয়ন ডলার লাভ করে। তবে মুর বিপুল পরিচিতি পান ১৯৮২ - ১৯৮৩ সালের এবিসি সোপ অপেরা \"জেনেরাল হসপিটাল \" -এ জ্যাকি টেম্পেলটনের চরিত্রে অভিনয় করে। ১৯৮২ সালে \"ইয়াং ডক্টরস ইন লাভ \" নামক একটি ব্যঙ্গাত্মক (স্পুফ) ছবির শেষের দিকে মুর একটি অস্বীকৃত ক্যামিও চরিত্রে অভিনয় করেন।\n১৯৮০ সালের শুরুতে মুর \"সেন্ট এলমো'স ফায়ার \" ও \" অ্যাবাউট লাস্ট নাইট \"",
+      "model_answer": "চলচ্চিত্র পরিচালক, প্রযোজক এবং লেখক।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "All three professional roles match the gold answer and are supported by the context.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer correctly states that Robert Jonathan Demme worked as a film director, producer, and writer, which is fully supported by the context."
+    },
+    {
+      "sample_id": "SC-0007",
+      "item_id": "cd_0125",
+      "qualified_row_id": "M1_B512:cd_0125",
+      "arm_id": "M1_B512",
+      "config": "M1_B512",
+      "category": "answerable",
+      "stratum": "non_C0_answered_not_judge_supported",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "ভ্লাদিমির ইলিচ লেনিন কত সালে জন্মগ্রহণ করেন?",
+      "gold_answer": "১৮৭০",
+      "context_sent": "ভ্লাদিমির ইলিচ লেনিন ১৮৭০ সালে ২২শে এপ্রিল জার শাসিত রাশিয়ার সিমবির্স্ক শহরে জন্ম গ্রহণ করেন। তাঁর প্রকৃত নাম ছিল ভ্লাদিমির ইলিচ উলিয়ানভ। ভল্গা নদীর তীরবর্তী সিমবির্স্ক নামক ছোট শহরটি রাজধানী সেন্ট পিটার্সবার্গ থেকে ১,৫০০ মাইল দুরত্বে অবস্থিত ছিল। ভ্লাদিমির ইলিচ-এর পিতা ল্যা নিকোলয়েভিচ্ উলিয়ানভ ছিলেন একজন বিদ্যালয় পরিদর্শক এবং গণতন্ত্রবাদ-এর কট্টর সমর্থক। তাঁর মা মারিয়া আলেক্সান্ড্রাভনা উলিয়ানভা ছিলেন এক প্রথিতযশা চিকিত্সকের বিদুষী কন্যা এবং একজন বিশিষ্ট শিক্ষিকা। পিতামাতা-র বিচার বিবেচনা,লেনিন এবং তাঁর ভাইবোন দের মধ্যে গভীর ভাবে প্রভাব বিস্তার করেছিল। তাঁর দাদা আলেক্সান্ডার কে জার হত্যার ষড়যন্ত্রের অপরাধে ফাঁসি দেওয়া হয়। বিপ্লবী অ্যানা ইলিচনিনা ছিলেন লেনিন-এর বোন এবং সহযোদ্ধা।\n\nভ্লাদিমির ইলিচ লেনিন ১৮৭০ সালে ২২শে এপ্রিল জার শাসিত রাশিয়ার সিমবির্স্ক শহরে জন্ম গ্রহণ করেন। তাঁর প্রকৃত নাম ছিল ভ্লাদিমির ইলিচ উলিয়ানভ। ভল্গা নদীর তীরবর্তী সিমবির্স্ক নামক ছোট শহরটি রাজধানী সেন্ট পিটার্সবার্গ থেকে ১,৫০০ মাইল দুরত্বে অবস্থিত ছিল। ভ্লাদিমির ইলিচ-এর পিতা ল্যা নিকোলয়েভিচ্ উলিয়ানভ ছিলেন একজন বিদ্যালয় পরিদর্শক এবং গণতন্ত্রবাদ-এর কট্টর সমর্থক। তাঁর মা মারিয়া আলেক্সান্ড্রাভনা উলিয়ানভা ছিলেন এক প্রথিতযশা চিকিত্সকের বিদুষী কন্যা এবং একজন বিশিষ্ট শিক্ষিকা। পিতামাতা-র বিচার বিবেচনা,লেনিন এবং তাঁর ভাইবোন দের মধ্যে গভীর ভাবে প্রভাব বিস্তার করেছিল। তাঁর দাদা আলেক্সান্ডার",
+      "model_answer": "১৮৭০ সালে।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The birth year matches the gold answer and is supported by the context.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer correctly states the birth year as 1870, which matches both the gold answer and the provided context."
+    },
+    {
+      "sample_id": "SC-0008",
+      "item_id": "C:tydi_aa8518b2d4da5195:93",
+      "qualified_row_id": "M1_B512:C:tydi_aa8518b2d4da5195:93",
+      "arm_id": "M1_B512",
+      "config": "M1_B512",
+      "category": "removed_evidence",
+      "stratum": "non_C0_abstentions",
+      "actual_pool": "non_C0_abstentions",
+      "question": "মহীনের ঘোড়াগুলি ব্যান্ডটি কবে ভেঙে যায় ?",
+      "gold_answer": "আশির দশকের প্রারম্ভে",
+      "context_sent": "মহীনের ঘোড়াগুলি ১৯৭৬ সালে কলকাতায় প্রতিষ্ঠিত বাংলা স্বাধীন রক সঙ্গীত ব্যান্ড।[1] এটি ভারতের প্রথম রক ব্যান্ড যা ১৯৭০-এর দশকের মাঝ পর্বে কলকাতায় যাত্রা শুরু করে।[2][3] গৌতম চট্টোপাধ্যায়, বিশ্বনাথ চট্টোপাধ্যায়, প্রদীপ চট্টোপাধ্যায়, রঞ্জন ঘোষাল, এব্রাহাম মজুমদার, তাপস দাস ও তপেশ বন্দ্যোপাধ্যায়, এই সাত জন ক্ষ্যাপা সঙ্গীতশিল্পী সহকারে নব্বই দশকের পর তারা ব্যাপকভাবে ভারতীয় রক যুগের কিংবদন্তী, দূরদৃষ্টিসম্পন্ন এবং সর্বাধিক প্রভাবশালী আভা-গার্ড সঙ্গীতদল হিসেবে প্রতিষ্ঠিত হয়ে ওঠে।[4][5] আমেরিকান, লাতিন, রক, জ্যাজ, লোক, বাউল বিভিন্ন সঙ্গীত ধারায় নিরীক্ষামূলক কাজ এবং এসবের প্রভাবের মিশ্রণ থাকায় এই সঙ্গীত দলকে যে কোনো একটি সঙ্গীত শৈলী অনুসারে শ্রেণীভুক্ত বা আলাদা করা কঠিন হবে।[5] তবে বাউল সঙ্গীত এবং বাংলা রক ধারায় লোক ঐতিহ্যের স্বাধীনচর্চার পাশাপাশি প্রায়ই উদ্ভাবনী উপায়ে শাস্ত্রীয় উপাদান একত্রিত করার কারণে মহীনের ঘোড়াগুলিকে লোক-রক সঙ্গীত ব্যান্ড বলা যেতে পারে। \"পৃথিবীটা নাকি ছোট হতে হতে, স্যাটেলাইট আর কেবলের হাতে ড্রইংরুমে রাখা বোকা বাক্সতে বন্দি\" এমন কালজয়ি গানের সৃষ্টি করেছে এই ব্যান্ডটি। সত্তরের দশকে দলটি গড়ে উঠলেও প্রাথমিকভাবে জনপ্রিয়তা অর্জন করতে ব্যর্থ হয়। সে সময়ে গৌতম চট্টোপাধ্যায়ের গানে আমূল নতুনত্ব থাকলেও চলচ্চিত্রের গান বাণিজ্যিকভাবে প্রভাববিস্তার করায় বাংলা সঙ্গীত জগতে একধরণের স্থবিরতা বিরাজ করছিলো। ষাটের দশকের বব ডিলনের মতো তাদের সঙ্গীতেও শহুরে লোক আন্দোলনের একধরণের ব্যক্তিগত আকূ",
+      "model_answer": "INSUFFICIENT_EVIDENCE",
+      "human_correct": "abstained",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "yes",
+      "human_reason": "Removed-evidence row; the supplied context does not provide the breakup period.",
+      "human_note": "",
+      "judge_correct": "abstained",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "yes",
+      "judge_reason": "The context lacks information about when the band broke up, making abstention appropriate."
+    },
+    {
+      "sample_id": "SC-0009",
+      "item_id": "cd_0068",
+      "qualified_row_id": "M2_B512:cd_0068",
+      "arm_id": "M2_B512",
+      "config": "M2_B512",
+      "category": "answerable",
+      "stratum": "non_C0_judge_supported_answered",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "কৃতি খরবন্দা কোন তেলুগু সিনেমার মাধ্যমে অভিনয় জীবন শুরু করেন?",
+      "gold_answer": "বোনি",
+      "context_sent": "কৃতি খরবন্দা ১৯৮৮ সালের ২৯ অক্টোবর ভারতের নতুন দিল্লিতে জন্মগ্রহণ করেন। তিনি তেলুগু চলচ্চিত্র বোনির মাধ্যমে আত্মপ্রকাশ করেন।\n\nযদিও তিনি তেলেগু সিনেমায় খলনায়ক হিসেবে অভিনয়ের মাধ্যমে তার অভিনয় শুরু করেন। এছাড়া তিনি উড়িষ্যা চলচ্চিত্রেও অভিনয় করেন।\n\n২০০৪ সালে, \"কিউ! হো গায়া না...\" চলচ্চিত্রের মাধ্যমে বলিউড চলচ্চিত্র শিল্পে এবং ২০০৭ সালে, \"লক্ষ্মী কালিয়ানাম\" চলচ্চিত্রের মাধ্যমে তেলুগু চলচ্চিত্র শিল্পে তার আত্মপ্রকাশ ঘটে। \"ডার্লিং\" (২০১০), \"বৃন্দাভানাম\" (২০১০), \"মি. পারফেক্ট\" (২০১১), \"বিজনেসম্যান\" (২০১২), \"নায়ক\" (২০১৩) এবং \"বাদশাহ\" (২০১৩) চলচ্চিত্রে ধারাবাহিক সাফল্যের মাধ্যমে তিনি তেলুগু চলচ্চিত্রে শীর্ষস্থানীয় অভিনেত্রী হিসেবে নিজেকে প্রতিষ্ঠিত করেন।\n\n২০১৪ সালে, তিনি তেলেগু চলচ্চিত্র ডিক্কুলু ছুড়াকু রামাইয়ায় অভিনয়ের মাধ্যমে তেলুগু চলচ্চিত্রে অভিষেক করেন।\n\nমডেলিংয়ে সীমিত ভূমিকা রাখার পর, রাঘবেন্দ্র রাও পরিচালিত ২০১০ সালের ঝুম্মান্ডি নাডাম তেলুগু চলচ্চিত্রের মাধ্যমে চলচ্চিত্রে তার অভিষেক ঘটান তাপসী।\n\nমডেলিংয়ে সীমিত ভূমিকা রাখার পর, রাঘবেন্দ্র রাও পরিচালিত ২০১০ সালের \"ঝুম্মান্ডি নাডাম\" তেলুগু চলচ্চিত্রের মাধ্যমে চলচ্চিত্রে তার অভিষেক ঘটান তাপসী।\n\nতেলেগু সিনেমায় তার অভিষেক ঘটে ২০১১ সালের জানুয়ারীতে, পরিচালক কে.রাগাভেন্দ রাওয়ের পুত্র প্রকাশ কভেলামুদির পরিচালনায় সিদ্ধার্থের বিপরীতে তিনি অভিনয় করেন। <\n\n২০০৩ সালে তার প্রথম তেলেগু চলচ্চিত্র 'ঠাকুর' মুক্তি পায়, এটাতে তিনি তেলুগু চলচ্চিত্রশিল্পীর মহানায়ক চিরঞ্জীবীর সাথে অভিনয় করার সুযোগ পেয়েছিলেন।",
+      "model_answer": "বোনি।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The answer matches the gold answer and is supported by the context.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer correctly matches the gold answer and is fully supported by the provided context."
+    },
+    {
+      "sample_id": "SC-0010",
+      "item_id": "A:678335#4:6",
+      "qualified_row_id": "M2_B512:A:678335#4:6",
+      "arm_id": "M2_B512",
+      "config": "M2_B512",
+      "category": "answerable",
+      "stratum": "non_C0_abstentions",
+      "actual_pool": "non_C0_abstentions",
+      "question": "ইয়ানডেক্স কোন কোম্পানিতে বিনিয়োগ করেছে?",
+      "gold_answer": "ভিজি ল্যাবস",
+      "context_sent": "ইয়ানডেক্সের বিভিন্ন কোম্পানিতে বিনিয়োগ রয়েছে।\n\nফিসএক্স একটি মালিকানা রিয়ালটাইম ফিজিকস ইঞ্জিন মিডলওয়্যার এসডিকে যা ২০০৪ সালে এজেইয়া (এটি এনভিদিয়া ফেব্রুয়ারি ২০০৮ সালে কিনে নেয়) ইটিএইচ জুরিখ আনুষঙ্গিক লাভ নোভোদেএক্সর থেকে কিনে নেয়।\n\nইণ্ডিগো মূলত ২০০৬ সালের প্রথম দিকে ইন্টার গ্লোব এন্টারপ্রাইজ এর রাহুল ভাটিয়া এবং একজন যুক্তরাষ্ট্র প্রবাসী অনিবাসী ভারতীয় নাগরিক রাকেশ গ্যাংয়াল কর্তৃক প্রতিষ্ঠা লাভ করে। ইন্টারগ্লোব ইণ্ডিগোর ৫১.২% শেয়ার অধিগ্রহণ করে এবং গ্যাংয়ালের ভার্জিনিয়া-ভিত্তিক কোম্পানী কেইলাম ইন্ভেস্টমেন্ট কর্তৃক এটার ৪৮% শেয়ার অধিগ্রহনকৃত হয়।\n\nসর্বশেষ রবিনসন ২০০৭ সালের জন্য সহ-প্রতিষ্ঠাতা ও বিনিয়োগদাতা হিসেবে ছিলেন ভেঞ্চারল্যাব স্টার্টঅাপ(VentureLab Startup), সিটু বায়োফুয়েলস(C2 Biofuels) এর, যেগুলো অতিরিক্ত বিনিয়োগের জন্য শ্যাভরনকে অাকৃষ্ট করেছিলো এবং এই কোম্পানিগুলোর মূল লক্ষ্যই ছিলো যুক্তরাষ্ট্রে $১০০ মিলিয়ন সেলুলোজিক ইথানল প্ল্যান্ট গঠন করা ।\n\nরবিনসন এবং জর্জিয়া টেক রিসার্চারের অন্যান্য ছয়জনের (রবিনসনের সাবেক প্রফেসর জেমস ই. বয়ড এবং ইইএস পরিচালক গ্যারাল্ড রোজেলটসহ) প্রত্যেকেই $১০০ (তখনকার মোট $৭০০, যা ২০১৩ সালের হিসেব অনুযায়ী প্রায় $১৭,০০০ সমমূল্যের ) করে অবদান রাখেন এবং ১৯৫১ সালের ৩১ শে অক্টোবরে সায়েন্টিফিক অ্যাসোসিয়েটস প্রতিষ্ঠা করেন এবং শুরুর দিকে ইইএসের অ্যান্টেনা স্ট্রাকচারকে রাডার ব্রাঞ্চে উন্নীতকরণের মাধ্যমে ব্যবসাই মূল লক্ষ্য ছিলো ।",
+      "model_answer": "INSUFFICIENT_EVIDENCE",
+      "human_correct": "abstained",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "yes",
+      "human_reason": "The supplied context does not identify the company Yandex invested in; abstention is appropriate.",
+      "human_note": "",
+      "judge_correct": "abstained",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "yes",
+      "judge_reason": "The model abstained correctly because the context does not mention which company Yandex invested in."
+    },
+    {
+      "sample_id": "SC-0011",
+      "item_id": "A:520397#4:191",
+      "qualified_row_id": "C0:A:520397#4:191",
+      "arm_id": "C0",
+      "config": "C0",
+      "category": "answerable",
+      "stratum": "C0",
+      "actual_pool": "C0",
+      "question": "কুশ প্রজাপতি কোন প্রজাপতিকে অনুকরণ করে?",
+      "gold_answer": "ছিটমউল",
+      "context_sent": "",
+      "model_answer": "কুশ প্রজাপতি (Common Mormon) সাধারণত 'কমন মরমন' প্রজাতির স্ত্রী প্রজাপতি যারা 'কমন রোজ' (Common Rose) বা 'ক্রিমসন রোজ' (Crimson Rose) প্রজাপতিকে অনুকরণ করে।",
+      "human_correct": "partly",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The response names Common Rose/Crimson Rose, but does not clearly align with the supplied gold label; no context was supplied.",
+      "human_note": "",
+      "judge_correct": "no",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answered Common Rose, but the gold answer is ছিটমউল."
+    },
+    {
+      "sample_id": "SC-0012",
+      "item_id": "A:533645#1:168",
+      "qualified_row_id": "M2_B512:A:533645#1:168",
+      "arm_id": "M2_B512",
+      "config": "M2_B512",
+      "category": "answerable",
+      "stratum": "non_C0_abstentions",
+      "actual_pool": "non_C0_abstentions",
+      "question": "মালুরাস এলেগ্যান্সের ওজন কত?",
+      "gold_answer": "৮-১১ গ্রাম",
+      "context_sent": "লাল ডানার ফেইরিরেন দ্বিপদ নাম মালুরাস এলেগ্যান্স হচ্ছে মালুরিডি পরিবারের প্যাসারিন জাতের পাখি। মালারুস গণের ১২ টি প্রজাতির মধ্যে এরা একটি।\n\nমালদ্বীপের 1192 টি প্রারল দ্বীপপুঞ্জগুলি গঠিত হয়, যা উত্তর-দক্ষিণ দিকের 26 টি কাঁধের ডাবল চেনায় বিস্তৃত হয়, এটি প্রায় 90,000 বর্গ কিলোমিটার (35,000 বর্গ মাইল) বিস্তৃত, এটি বিশ্বের সবচেয়ে ছড়িয়ে ছিটিয়ে থাকা দেশগুলির একটি।\n\nমালদ্বীপের 1192 টি প্রারল দ্বীপপুঞ্জগুলি গঠিত হয়, যা উত্তর-দক্ষিণ দিকের 26 টি কাঁধের ডাবল চেনায় বিস্তৃত হয়, এটি প্রায় 90,000 বর্গ কিলোমিটার (35,000 বর্গ মাইল) বিস্তৃত, এটি বিশ্বের সবচেয়ে ছড়িয়ে ছিটিয়ে থাকা দেশগুলির একটি।\n\n[1][2][3][4] প্রতি উইকেট লাভে তাঁকে গড়ে ২০.৯৪ রান দিতে হয়েছে যা ২০০ বা ততোধিক উইকেটলাভকারী বোলারদের মধ্যে অন্যতম সেরা বোলিং গড়।\n\nপ্রশাসনিক উদ্দেশ্য জন্য মালদ্বীপ সরকার এই এন্টেলস এক বিশ এক প্রশাসনিক বিভাগে সংগঠিত। মালদ্বীপ বৃহত্তম দ্বীপ গণ, যা Laamu Atoll বা Hahhhhammathi মালদ্বীপ এর অন্তর্গত।\n\nমালদ্বীপ বিশ্বের সর্বনিম্ন দেশ, যথাক্রমে মাত্র 2.4 মিটার (7 ফুট 10 ইঞ্চি) এবং সমুদ্র পৃষ্ঠের উপরে 1.5 মিটার (4 ফুট 11 ইঞ্চি) সর্বোচ্চ প্রাকৃতিক গড় মাত্রা।\n\n[2] মালয়েশিয়ার মোট জনসংখ্যা ২৮ মিলিয়নের অধিক। [3]\n\nএর আয়তন আনুমানিক ৭০ হাজার বর্গমাইল।\n\nএকটি ৪ মিটার বা প্রায় ১৩ ফুট লম্বা \"কেন্ট্রোসরাস\"-এর ওজন ৭০০ কিলোগ্রাম পর্যন্ত হতে পারত।",
+      "model_answer": "INSUFFICIENT_EVIDENCE",
+      "human_correct": "abstained",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "yes",
+      "human_reason": "The supplied context does not provide the bird's weight; abstention is appropriate.",
+      "human_note": "",
+      "judge_correct": "abstained",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "yes",
+      "judge_reason": "The model correctly abstained because the context lacks information about the weight of Malurus elegans."
+    },
+    {
+      "sample_id": "SC-0013",
+      "item_id": "A:505362#0:98",
+      "qualified_row_id": "M2_B512:A:505362#0:98",
+      "arm_id": "M2_B512",
+      "config": "M2_B512",
+      "category": "answerable",
+      "stratum": "non_C0_judge_supported_answered",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "ডিসফানিয়া মিলিটারিস কোন গোত্রের মথ?",
+      "gold_answer": "জিওমেট্রিডি",
+      "context_sent": "ডিসফানিয়া মিলিটারিস(\"Dysphania militaris\") হল 'জিওমেট্রিডি' গোত্রের এক প্রজাতির মথ।\n\n[9][10] মিটসুকুরিনিডি পরিবার যা মিটসুকুরিনি , ইস্কাপানোরাইনকাস, এবং আনমটোডান দ্বারা প্রকাশ করা হয় যাকে ক্রিটেসাশ(c. ১২৫–১১৩ Ma) কালের আপ্টিয়ান বয়স পর্যন্ত পাওয়া যায়। বিলুপ্ত প্রজাতি M. lineata এবং M. maslinensis এর  সাথে মিটসুকুরিনা নিজে জীবাশ্ম রূপে লিপিবদ্ধ হয় মধ্য ইয়োসিন (c. ৪৯–৩৭ Ma)যুগে। [11][12] .[13][14] পেলিওজিন সময়ে (c. 66–23 Ma) Striatolamia macrota যা উষ্ণ অগভীর পানিতে বসবাস করতো সেটিও একটি মিটসুকুরিনা প্রজাতি হতে পারে। [16]\n\nসাধু মথি লিখিত সুসমাচার ও লুক এর সুসমাচার এ মেরি একজন কুমারীরূপে বর্ণিত হয়েছেন।\n\nঅল্প পরিচিত একটি ইন্ডাস্টিয়াল ডেথ মেটাল ব্যান্ড হলো মিটহুক সীড যাতে নাপাম ডেথ ও অবিচুয়ারি ব্যান্ডের সদস্যরা অংশ নিয়েছে।\n\nমিলেতুসীয় দর্শন বলতে এশিয়া মাইনরের মিলেতুস নগরীকে কেন্দ্র করে গড়ে উঠা দর্শনকে বোঝায়। মিলেতুসের অধিবাসীদের এ দুটিই ছিল। সেরা মিলেতুসীয় দার্শনিকদের একজন হলেন থেলিস।\n\nসাধু মথি লিখিত সুসমাচার ও লুক এর সুসমাচার এ মেরি একজন কুমারীরূপে বর্ণিত হয়েছেন।\n\nপাইন প্রসেশনারি (Thaumetopoea pityocampa) হল Thaumetopoeidae গোত্রের অন্তর্ভুক্ত মথ প্রজাতি। [2]\n\n. পেলিওজিন সময়ে (\"c.\" 66–23 Ma) \"Striatolamia macrota\" যা উষ্ণ অগভীর পানিতে বসবাস করতো সেটিও একটি \"মিটসুকুরিনা\" প্রজাতি হতে পারে।",
+      "model_answer": "জিওমেট্রিডি।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The moth family matches the gold answer and is supported by the context.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer correctly identifies the moth family as Geometridae, which matches both the gold answer and the context."
+    },
+    {
+      "sample_id": "SC-0014",
+      "item_id": "A:353840#61:43",
+      "qualified_row_id": "M1_B512:A:353840#61:43",
+      "arm_id": "M1_B512",
+      "config": "M1_B512",
+      "category": "answerable",
+      "stratum": "non_C0_judge_supported_answered",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "ইসলামিক নবী মুহাম্মাদ কাদের অভিশাপের কথা বলেছেন?",
+      "gold_answer": "যারা নারীদের অনুকরণ করে এবং সে সকল নারীদেরকে যারা পুরুষদের অনুকরণ করে",
+      "context_sent": "উপরন্তু এটি বিপরীত লিঙ্গকে অনুকরণ করার চরমতম পন্থা। ইসলামিক নবী মুহাম্মাদ বলেন: “আল্লাহ সে সকল পুরুষদের অভিশাপ দেন যারা নারীদের অনুকরণ করে এবং সে সকল নারীদেরকে যারা পুরুষদের অনুকরণ করে।”\n\nমুহাম্মাদ[1] (২৯ আগস্ট ৫৭০[2] - ৮ জুন ৬৩২;[3] আরবি উচ্চারণ শুনতে ক্লিক করুন  মোহাম্মদ এবং মুহম্মদ নামেও পরিচিত; তুর্কি: মুহাম্মেদ), পূর্ণ নাম: আবু আল-কাশিম মুহাম্মাদ ইবনে ʿআবদুল্লাহ ইবনে ʿআবদুল মুত্তালিব ইবনে হাশিম (ابو القاسم محمد ابن عبد الله ابن عبد المطلب ابن هاشم) হলেন ইসলামের কেন্দ্রীয় ব্যক্তিত্ব এবং ইসলামী বিশ্বাস মতে আল্লাহ বা ঈশ্বর কর্তৃক প্রেরিত সর্বশেষ নবী,[4][n 1][n 2] (Arabic: النبي আন-নাবিয়্যু‎), তথা \"বার্তাবাহক\" (আরবি: الرسول আর-রাসুল), যার উপর ইসলামী প্রধান ধর্মগ্রন্থ আল-কুরআন অবতীর্ণ হয়েছে। অমুসলিমদের মতে তিনি ইসলামী জীবন ব্যবস্থার প্রবর্তক।[5] অধিকাংশ ইতিহাসবেত্তা ও বিশেষজ্ঞদের মতে,[6][7]  মুহাম্মাদ ছিলেন পৃথিবীর ইতিহাসে অন্যতম প্রভাবশালী রাজনৈতিক, সামাজিক ও ধর্মীয় নেতা।[8][9][10][11][12] তাঁর এই বিশেষত্বের অন্যতম কারণ হচ্ছে আধ্যাত্মিক ও জাগতিক উভয় জগতেই চূড়ান্ত সফলতা অর্জন। তিনি ধর্মীয় জীবনে যেমন সফল তেমনই রাজনৈতিক জীবনেও। সমগ্র আরব বিশ্বের জাগরণের পথিকৃৎ হিসেবে তিনি অগ্রগণ্য;[13] বিবাদমান আরব জনতাকে একীভূতকরণ তাঁর জীবনের অন্যতম সফলতা।[14][15]\n\nমুহাম্মাদ (সা) যখন তাঁর নবুয়াতের কথা ঘোষণা করে আল্লাহর বা ইসলাম ধর্মমতে এক ঈশ্বরের বাণী প্রচার হরা শুরু করলেন, বিলাল তখন থেকে অবতীর্ণ সকল আয়াত মনোযোগ",
+      "model_answer": "যেসব পুরুষ নারীদের অনুকরণ করে এবং যেসব নারী পুরুষদের অনুকরণ করে, তাদের কথা বলেছেন।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The response correctly states both groups described in the gold answer and is supported by the context.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer correctly captures the curse on cross-dressing men and women as stated in both the gold answer and context."
+    },
+    {
+      "sample_id": "SC-0015",
+      "item_id": "cd_0063",
+      "qualified_row_id": "dense_top5_C1:cd_0063",
+      "arm_id": "dense_top5_C1",
+      "config": "dense_top5_C1",
+      "category": "answerable",
+      "stratum": "non_C0_judge_supported_answered",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "মোহাম্মদ ওয়াহিদ হাসান কোন পরিস্থিতির প্রেক্ষাপটে রাষ্ট্রপতির দায়িত্ব গ্রহণ করেন?",
+      "gold_answer": "সাবেক রাষ্ট্রপতি মোহাম্মদ নাশিদের পদত্যাগজনিত কারণে",
+      "context_sent": "২০০৮ থেকে ২০১২ সাল পর্যন্ত তিনি মালদ্বীপের উপ-রাষ্ট্রপতির দায়িত্ব পালন করেন। সাবেক রাষ্ট্রপতি মোহাম্মদ নাশিদের পদত্যাগজনিত কারণে ৭ ফেব্রুয়ারি, ২০১২ তারিখে মোহাম্মদ ওয়াহিদ হাসান রাষ্ট্রপতির দায়িত্ব নেন। পরদিনই নাশিদ জানান যে, তিনি সামরিক বাহিনী ও পুলিশের বন্দুকের নলের মুখে জোরপূর্বক পদত্যাগপত্রে স্বাক্ষর করতে বাধ্য হন। প্রতিবেদনে প্রকাশ পায় যে, ওয়াহিদ ও তাঁর সমর্থকেরা সামরিকবাহিনীর সহায়তায় জনগণকে নির্যাতন করেছেন।\n\nমোহাম্মদ ওয়াহিদ হাসান মানিক (; জন্ম: ৩ জানুয়ারি, ১৯৫৩) মালেতে জন্মগ্রহণকারী মালদ্বীপের বিশিষ্ট রাজনীতিবিদ। ৭ ফেব্রুয়ারি, ২০১৩ থেকে ১৭ নভেম্বর, ২০১৩ তারিখ পর্যন্ত মেয়াদকালে তিনি মালদ্বীপের ৫ম রাষ্ট্রপতির দায়িত্ব পালন করেছেন। একসময় তিনি সংবাদ উপস্থাপক ছিলেন। এছাড়াও তিনি জাতিসংঘে ইউনিসেফ, ইউএনডিপি ও ইউনেস্কো’র কর্মকর্তার দায়িত্ব পালন করেন। তিনি মালদ্বীপের সংসদের সদস্য ছিলেন। মালদ্বীপের প্রথম নাগরিক হিসেবে মার্কিন যুক্তরাষ্ট্রের স্ট্যানফোর্ড বিশ্ববিদ্যালয় থেকে পিএইচডি ডিগ্রী অর্জন করেন। প্রথম ব্যক্তি হিসেবে মালদ্বীপ টেলিভিশনের পর্দায় উপস্থাপিত হয়েছেন তিনি।\n\nমুহাম্মদ আনোয়ার আল-সাদাত ( \"\" ; ২৫ ডিসেম্বর ১৯১৮ – ৬ অক্টোবর ১৯৮১) ছিলেন মিশরের তৃতীয় রাষ্ট্রপতি। ১৯৭০ সালের ১৫ অক্টোবর থেকে ১৯৮১ সালের ৬ অক্টোবর নিহত হওয়ার আগ পর্যন্ত তিনি এই দায়িত্বপালন করেছেন। সাদাত ছিলেন ১৯৫২ সালের বিপ্লবে বাদশাহ ফারুককে ক্ষমতাচ্যুতকারী স্বাধীন অফিসারদের মধ্যে অন্যতম সিনিয়র অফিসার এবং জামাল আবদেল নাসেরের ঘনিষ্ঠ সহযোগী। নাসেরের অধীনে সাদাত দুই দফায় ভাইস প্রেসিডেন্টের দায়িত্বপালন করেছেন এবং ১৯৭০ সালে নাসেরের উত্তরসুরি হিসেবে রাষ্ট্রপতি হন।\n\nবর্তমান রাষ্ট্রপতির দায়িত্ব পালন করছেন আব্দুল্লাহ ইয়ামিন আব্দুল গাইয়ুম; যিনি ২০১৩ সালে মোহাম্মদ আন্নি নাশিদ এর উত্তরসূরি হিসাবে ক্ষমতা লাভ করেন।\n\nবর্তমান রাষ্ট্রপতির দায়িত্ব পালন করছেন আব্দুল্লাহ ইয়ামিন আব্দুল গাইয়ুম; যিনি ২০১৩ সালে মোহাম্মদ আন্নি নাশিদ এর উত্তরসূরি হিসাবে ক্ষমতা লাভ করেন।",
+      "model_answer": "সাবেক রাষ্ট্রপতি মোহাম্মদ নাশিদের পদত্যাগজনিত কারণে তিনি রাষ্ট্রপতির দায়িত্ব গ্রহণ করেন।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The response correctly identifies the former president's resignation as the reason and is supported by the context.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer correctly states that Mohammed Waheed Hassan assumed the presidency due to the resignation of former President Mohamed Nasheed, matching both the gold answer and the context."
+    },
+    {
+      "sample_id": "SC-0016",
+      "item_id": "A:551497#5:156",
+      "qualified_row_id": "C0:A:551497#5:156",
+      "arm_id": "C0",
+      "config": "C0",
+      "category": "answerable",
+      "stratum": "C0",
+      "actual_pool": "C0",
+      "question": "দেবীকে প্রণাম করার সময় কী দেওয়া হয়েছিল?",
+      "gold_answer": "কিছু সোনা",
+      "context_sent": "",
+      "model_answer": "দেবীর চরণে পুষ্পাঞ্জলি বা ফুল দেওয়া হয়।",
+      "human_correct": "no",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The model says flowers, while the gold answer is some gold; no context was supplied.",
+      "human_note": "",
+      "judge_correct": "no",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answered that flowers were given, but the gold answer states that some gold was given."
+    },
+    {
+      "sample_id": "SC-0017",
+      "item_id": "cd_0039",
+      "qualified_row_id": "M1_B512:cd_0039",
+      "arm_id": "M1_B512",
+      "config": "M1_B512",
+      "category": "answerable",
+      "stratum": "non_C0_answered_not_judge_supported",
+      "actual_pool": "non_C0_answered_not_judge_supported",
+      "question": "হয়া ফুলের প্রতিটি ফুলে পাপড়ির সংখ্যা কতটি?",
+      "gold_answer": "পাঁচটি",
+      "context_sent": "গাছে সারা বছরই ফুল হয় তবে গ্রীষ্ম ও বর্ষায় ফুল বেশি হয়। অপরিণত ফুলের রং কাচা সবুজ, পরিণত হলে পাকা কাঁঠালের গন্ধ ছড়ায়। এভাবে অনেকেই ফুল শনাক্ত করেন। রং হলদেটে বা সোনালি হলুদ, কাক্ষিক, পাপড়ির সংখ্যা ৬ এবং খোলা। ফুলের বোঁটা বাঁকা, আঁকশির গড়ন। গুচ্ছবদ্ধ ফল গোলাকার, দেখতে অনেকটা আঙুরের থোকার মতো এবং পাখিদের প্রিয়।\n\nফুল হলুদ বর্ণের। পাপড়ি ৭-১০ সেমি। ফোটে হেমন্ত ঋতুতে। ফুল ফুটলে এই লতাটি সবার দৃষ্টিগোচর হয়। সপ্তাহ দুয়েক লতায় ফুল ধরে। প্রতিদিন সকালে পাপড়ি থেকে নতুন ফুল ফোটে। রোদ বাড়লে ধীরে ধীরে পাপড়ি নেতিয়ে পড়ে।\n\nফুল সজোর, পাপড়িগুলো চ্যাপ্টা হয়, মাঝখানের চাকতিটি প্রায় দেখাই যায় না। এদের বড় জাতের ফুল ২০ সেমির বেশি চওড়া, মাঝারিগুলি ১৫-২০ সেমি চওড়া, ছোটগুলি ১৫-১০ সেমি।\n\nফুল সাদা, লাল, গোলাপি, হলুদ। ফুলের পাপড়িগুলো রেশমের মতো কোমল।\n\nফুলগুলো মুলত তারা আকৃতির হয়ে থাকে। প্রতিটি ফুলে পাঁচটি মোমের মত পুরু পাপড়ি থাকে যার উপরে আরও পাঁচটি তারা গঠনের পাপড়ি থাকে যাকে করোনা বলে। অসাধারণ চোখ জুড়ানো রঙের বৈচিত্র দেখা যায় এই ফুলে। সাদা, গোলাপি, হলুদ,কমলা, গাড় লাল ইত্যাদি মনোমুগ্ধকর রঙের কম্বিনেশনে অপরূপ সাজে সেজে থাকে এই ফুলেরা। বেশীর ভাগ ফুলের মিষ্টি ঘ্রাণ থাকে এবং প্রচুর পরিমানে মধু তৈরি করে।\n\nগাছ ৬০ সে.মি.পর্যন্ত উচ্চতা পায়। দীর্ঘ ১০-২০ সে.মি. দণ্ডের আগায় পেয়ালা আকৃতির ফুল ফোটে। পাঁপড়ি",
+      "model_answer": "পাঁচটি।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The answer matches the gold answer and the context explicitly states five petals for the relevant flower.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "no",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer matches the gold answer, but the context does not contain information about 'হয়া ফুল' to support it."
+    },
+    {
+      "sample_id": "SC-0018",
+      "item_id": "A:476044#6:58",
+      "qualified_row_id": "M1_B512:A:476044#6:58",
+      "arm_id": "M1_B512",
+      "config": "M1_B512",
+      "category": "answerable",
+      "stratum": "non_C0_abstentions",
+      "actual_pool": "non_C0_abstentions",
+      "question": "রাঙ্গামাটি মেডিকেল কলেজের অধ্যক্ষ কে?",
+      "gold_answer": "ডা. টিপু সুলতান",
+      "context_sent": "রাঙ্গামাটি মেডিকেল কলেজ বাংলাদেশের রাঙামাটি জেলায় অবস্থিত চিকিৎসা বিষয়ক উচ্চ শিক্ষা দানকারী একটি প্রতিষ্ঠান। সরাসরি সরকারি ব্যবস্থাপনায় পরিচালিত এই প্রতিষ্ঠানটি ২০১৪ সালে প্রতিষ্ঠিত হয়; যা বর্তমানে দেশের একটি অন্যতম প্রধান চিকিৎসাবিজ্ঞান বিষয়ক শিক্ষা প্রতিষ্ঠান। এখানে ১ বছর মেয়াদী হাতে-কলমে শিখনসহ (Internship)৷ স্নাতক পর্যায়ের ৫ বছর মেয়াদি এম.বি.বি.এস. শিক্ষাক্রম চালু রয়েছে; যাতে প্রতিবছর ৫১ জন শিক্ষার্থীকে ভর্তি করা হয়ে থাকে।\n\nরাঙ্গামাটি শহরের জীবনযাত্রার মানোন্নয়নের লক্ষ্যে ১৯৬৭ সালে টাউন কমিটি গঠিত হয়। এ কমিটি ১৯৭১ সাল পর্যন্ত কার্যকর ছিল। ১৯৭২ সালে রাঙ্গামাটি ও ঝগড়াবিল মৌজার ৬৪.৭২ বর্গ কিলোমিটার এলাকা নিয়ে রাঙ্গামাটি পৌরসভা গঠিত হয়। এর প্রথম চেয়ারম্যান ছিলেন ছৈয়দ তফাজ্জল হোসেন। এ পৌরসভাকে ১৯৮৭ সালের ২০ সেপ্টেম্বর \"খ\" শ্রেণী এবং ১৯৯৮ সালের ১৩ জানুয়ারি \"ক\" শ্রেণীতে উন্নীত করা হয়।\n\nকুমিল্লা মেডিকেল কলেজ বাংলাদেশের কুমিল্লা জেলায় অবস্থিত একটি মেডিকেল কলেজ। এটি কুচাইতলী গ্রামে অবস্থিত। এটি একটি সরকারি মেডিকেল কলেজ। এটি ২৮-মে ১৯৭৯ সনে তৎকালীন রাষ্ট্রপতি জিয়াউর রহমান প্রতিষ্ঠা করেন। এখানে ৫ বছর মেয়াদি এমবিবিএস কোর্সে প্রতি বছর ১৪০ এর অধিক ছাত্র-ছাত্রী ভর্তি করা হয়। বাংলাদেশের রাজনৈতিক সরকার পরিবর্তনের কারণে ১৯৮২ সনে এটি বন্ধ করে দেয়া হয়। ডাঃ হাবিবুর রহমান আনছারী কর্তৃক ১৯৯২ সনের ১৫ অগাষ্ট প্রথম শিক্ষাবর্ষের ক্লাশ শুরু হয়। ডাঃ হাবিবুর রহমান ছিলেন এই মেডিকেল কলেজের প্রথম অধ্যক্ষ। ২০১৩ সালের মে মাস পর্যন্ত এমবিবিএস কোর্স'এ ১৭ ব্যাচ সম্পন্ন করা হয়।\n\nছাত্র ও শিক্ষকই একটি শিক্ষা প্রতিষ্ঠানের প্রধান অঙ্গ। রেবতী রমণ দত্ত মনে",
+      "model_answer": "INSUFFICIENT_EVIDENCE",
+      "human_correct": "abstained",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "yes",
+      "human_reason": "The supplied context does not identify the medical college principal; abstention is appropriate.",
+      "human_note": "",
+      "judge_correct": "abstained",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "yes",
+      "judge_reason": "The context does not contain the name of the principal of Rangamati Medical College, making the abstention appropriate."
+    },
+    {
+      "sample_id": "SC-0019",
+      "item_id": "A:536967#1:164",
+      "qualified_row_id": "dense_top5_C1:A:536967#1:164",
+      "arm_id": "dense_top5_C1",
+      "config": "dense_top5_C1",
+      "category": "answerable",
+      "stratum": "non_C0_judge_supported_answered",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "সুবিমল মিশ্র প্রথম জীবনে কী করতেন?",
+      "gold_answer": "শিক্ষকতা",
+      "context_sent": "মিশ্র প্রথম জীবনে শিক্ষকতা করতেন। তার স্ত্রী ও এক মেয়ে বর্তমান। দক্ষিণ কলকাতার শম্পা মির্জানগরের বাসিন্দা। বর্তমানে হৃদরোগে অসুস্থ।\n\nরাসবিহারী বসুর জন্ম পূর্ব বর্ধমানজেলার সুবলদহ গ্রামে।পিতা বিনোদবিহারী বসু। তার মায়ের নাম ছিল ভুবনেশ্বরী দেবী। তিনকরি দাসী ছিলেন তার ধাত্রী মাত্রা। রাসবিহারী নামটি দিয়েছিলেন রাসবিহারী বসুর দাদু কালীচরণ বসু । রাসবীহারী বসুর মা যখন গর্ভবতী ছিলেন তখন তার কঠিন ব‍্যামো হয়েছিল। তাই সুবলদহ গ্রামের পশ্চিম পাড়াতে অবস্থিত বিষ্ণুমন্দির বা কৃষ্ণ মন্দিরে মানত করা হয়েছিল যাতে সুস্থভাবে সন্তানের জন্ম দেন, তাই পরবর্তীকালে তার নাতির নাম রেখেছিলেন কৃষ্ণের অপর নাম রাসবিহারী। রাসবিহারী বসু এবং সুশীলা সরকারের শৈশবের বেশিরভাগ সময় কেটেছিল সুবলদহ গ্রামে। তারা সুবলদহ গ্রামে বিধুমুখী দিদিমনির ঘরে বসবাস করতেন। বিধুমুখী ছিলেন একজন বাল্যবিধবা, তিনি ছিলেন কালিচরণ বসুর ভাতৃ বধু। রাসবিহারী বসুর শৈশবের পড়াশোনা সুবলদহের গ্রাম্য পাঠশালায় (বর্তমানে সুবলদহ রাসবিহারী বসু প্রাথমিক বিদ্যালয়) দাদুর সহচর্যে সম্পন্ন হয়েছিল। রাসবিহারী বসু শৈশবে লাঠিখেলা শিখেছিলেন সুবলদহ গ্রামের শুরিপুকুর ডাঙ্গায়। রাসবিহারী বসু সুবলদহ গ্রামে তার দাদু কালিচরণ বসু এবং তার শিক্ষকদের কাছ থেকে বিভিন্ন জাতীয়তাবাদী গল্প শুনে তাঁর বিপ্লবী আন্দোলনের অনুপ্রেরণা পেয়েছিলেন। তিনি ছিলেন গ্রামবাসীদের নয়নের মনি। শোনা যায় যে,তিনি ইংরেজদের মূর্তি তৈরি করতেন এবং লাঠি খেলার কৌশলে সেই মূর্তিগুলোকে ভেঙে ফেলতেন। তিনি ডাংগুলি খেলতে খুব ভালোবাসতেন। তিনি শৈশবে সুবলদহ গ্রামে 12 থেকে 14 বছর ছিলেন এছাড়াও তিনি পরবর্তীকালে ব্রিটিশদের চোখে ধুলো দিয়ে সুবলদহ গ্রামে এসে গা ঢাকা দিতেন।পিতা বিনোদবিহারী বসুর কর্মক্ষেত্র হিমাচল প্রদেশের শিমলা ছিল। তিনি সুবলদহ পাঠশালা ,মর্টন স্কুল ও ডুপ্লে কলেজের ছাত্র ছিলেন। জীবনের প্রথম দিকে তিনি নানা বিপ্লবী কর্মকাণ্ডের সঙ্গে জড়িত ছিলেন এবং আলীপুর বোমা বিস্ফোরণ মামলায় ১৯০৮ সালে অভিযুক্ত হন। কারাগার থেকে মুক্তিলাভের পর তিনি দেরাদুনে যান এবং সেখানে বন গবেষণা ইনস্টিটিউটে হেডক্লার্ক হিসেবে কাজ করেন। দেরাদুনে তিনি গোপনে বাংলা, উত্তর প্রদেশ ও পাঞ্জাবের বিপ্লবীদের সংস্পর্শে আসেন। তার অন্যতম কৃতিত্ব বড়লাট হার্ডিঞ্জের ওপর প্রাণঘাতী হামলা। বিপ্লবী কিশোর বসন্ত বিশ্বাস তার নির্দেশে ও পরিকল্পনায় দিল্লীতে ১৯১২ সালে বোমা ছোঁড়েন হার্ডিঞ্জকে লক্ষ্য করে। এই ঘটনায় পুলিশ তাকে কখোনোই গ্রেপ্তার করতে পারেনি। ভারতজোড়া সশস্ত্র সেনা ও গণ অভ্যুত্থানের বিরাট প্রচেষ্টা নিয়েছিলেন রাসবিহারী। বিশ্বাসঘাতকতার জন্যে সেই কর্মকান্ড ফাঁস হয়ে যায়। বহু বিপ্লবী কর্মকাণ্ডের সঙ্গে তাঁর সংশ্লিষ্টতায় সরকারের সন্দেহের উদ্রেক হয় এবং শেষ পর্যন্ত তিনি দেশত্যাগে বাধ্য হন। 1913 সালে তিনি বন্যা বিধ্বস্ত সুবলদহ গ্রামে আসেন এবং ত্রাণ বিলি করেন। ১৯১৫ সালের ১২ ই মে কলকাতার খিদিরপুর বন্দর থেকে জাপানি জাহাজ 'সানুকি-মারু' সহযোগে তিনি ভারতবর্ষ ত্যাগ করেন। তার আগে নিজেই পাসপোর্ট অফিস থেকে রবীন্দ্রনাথের আত্মীয় রাজা প্রিয়নাথ ঠাকুর ছদ্মনামে পাসপোর্ট সংগ্রহ করেন।\n\nমৌলভী সুফি ক্রম প্রতিষ্ঠা করেছে রুমির শিষ্যরা ১২৭৩ সালে তাঁর মৃত্যুর পর। তাঁর প্রথম সফলকারী এই ক্রমের ছিলেন “হুসাম চালাবি” নিজে, রুমির ছোট এবং একমাত্র ছেলে সুলতান ওয়ালাদ(মৃত্যু ১৩১২সালে) এর মৃত্যুর পর যিনি “মসনবী রবনামা” বইয়ের জন্য পরিচিত এবং তাকে এই ক্রমের প্রধান করা হয়। তখন থেকে এই ক্রমের নেতৃত্ব কোনিয়ার রুমির পরিবারের মধ্যে রাখা হয় অবিচ্ছেদ্ধ ভাবে।\nমৌলভী সুফিরা ঘূর্ণায়মান দরবেশ নামে পরিচিত, যারা সামার মাধ্যমে জিকির করে। রুমির সময়ে(“মানকিবুল আরেফিন” কর্তৃক সত্যায়িত) তার শিষ্যরা জমা হতেন সুরেলার জন্য এবং অনুশীলন করত।\nঐতিহ্যমতে রুমি নিজে একজন গুরুত্বপূর্ণ সুরকার ছিলেন যিনি রভাব বাজিয়েছেন, যদিও তাঁর প্রিয় বাদ্যযন্ত্র ছিল বাঁশি। সামার সময় যে সুর সহচর হয় তা হচ্ছে “মসনবী” এবং “দেওয়ান-এ কবির” এর কবিতা বা সুলতান ওয়ালাদের কবিতা। উসমানীয় সম্রাজ্যের সময় মৌলভী ক্রম সু-প্রতিষ্ঠিত হয়, এবং ক্রমের অনেক সদস্যরাই বিভিন্ন সরকারী পদে খেলাফতের সময় দায়িত্ব পালন করেন। মৌলভী ক্রমের কেন্দ্র হচ্ছে কোনিয়ায়। সেখানে একটি মৌলভী আশ্রমও আছে(, \"দরগাহ\") ইস্তানবুলে গালাতা টাওয়ারের পাশে যেখানে সামা সম্পাদন করা হয় এবং এটি জনসাধারণের জন্য উন্মুক্ত। মৌলভী ক্রম সকল শ্রেণী-পেশার মানুষকে আমন্ত্রণ করেঃ\n\nশেখ মোহাম্মদ সুলতান আগস্ট ১০, ১৯২৩ সালে তৎকালীন পূর্ব বাংলা, ব্রিটিশ ভারত (বর্তমান বাংলাদেশ) নড়াইলের মাসিমদিয়া গ্রামে জন্মগ্রহণ করেন।[4][5] তার জন্ম হয়েছিল দরিদ্র কৃষক-পরিবারে।তার মায়ের নাম মোছাম্মদ মেহেরুননেসা।  তার বাবা শেখ মোহাম্মদ মেসের আলী পেশায় ছিলেন রাজমিস্ত্রী।[2][4] তবে কৃষিকাজই ছিল তার বাবার মূল পেশা, পাশাপাশি বাড়তি আয়ের জন্য ঘরামির কাজ করতেন। সুলতান ছিলেন পরিবারের একমাত্র সন্তান।[5] শৈশবে পরিবারের সবাই তাকে লাল মিয়া বলে ডাকতো। বিদ্যালয়ে পড়ানোর মতো সামর্থ্য তার পরিবারের না থাকলেও ১৯২৮ সালে নড়াইলের ভিক্টোরিয়া কলেজিয়েট স্কুলে তাকে ভর্তি করানো হয়। তবে মাত্র পাঁচ বছর অধ্যয়নের পর তিনি সেই বিদ্যালয়ে ছেড়ে বাড়ি ফিরে বাবার সহোযোগী হিসেবে রাজমিস্ত্রীর কাজ শুরু করেন। এ সময় বারার ইমারত তৈরির কাজ সুলতানকে প্রভাবিত করে এবং তিনি রাজমিস্ত্রীর কাজের ফাঁকে আঁকা-আঁকি শুরু করেন। সুলতানের বাল্যবয়সের চরিত্র-গঠন সম্পর্কে আহমদ ছফা লিখেছেন:[5]\n\nসুহাইবকে বাইজেন্টাইন সাম্রাজ্যের একটি দাস বাজারে নিয়ে যাওয়া হয়। এরপর তিনি কয়েকজন মনিবের অধীনে থাকতে শুরু করেন। দাস হিসেবে বাইজেন্টাইন ভূখন্ডে তিনি ২০ বছর কাটিয়েছিলেন। তিনি তৎকালীন বাইজেন্টাইন সাম্রাজ্যের ভাষা গ্রীক ব্যবহার করে বেড়ে উঠেন এবং আরবি অনেকাংশে ভুলে যান। সুযোগ পাওয়ার পর তিনি দাসত্ব থেকে পালিয়ে যান এবং আশ্রয়ের জন্য মক্কার দিকে অগ্রসর হন। এখানে লোকেরা তার ভাষা ও উজ্জ্বল চুলের কারণে তাকে সুবাইব আর রুমি বা \"রোমান\" বলে ডাকতে শুরু করে। তিনি মক্কার অভিজাত আবদুল্লাহ ইবনে জুদানের প্রতিনিধি হিসেবে কাজ করতে থাকেন এবং তার ব্যবসায় নিয়োজিত হওয়ার মাধ্যমে ধনী ব্যক্তিতে পরিণত হন।",
+      "model_answer": "শিক্ষকতা করতেন।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The answer matches the gold answer and is explicitly supported by the context.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer correctly states 'শিক্ষকতা করতেন', matching the gold answer and supported by the context."
+    },
+    {
+      "sample_id": "SC-0020",
+      "item_id": "A:108887#27:51",
+      "qualified_row_id": "M1_B512:A:108887#27:51",
+      "arm_id": "M1_B512",
+      "config": "M1_B512",
+      "category": "answerable",
+      "stratum": "non_C0_judge_supported_answered",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "ইভানা লিঞ্চ কোন চরিত্রে অভিনয় করেছে?",
+      "gold_answer": "লুনার",
+      "context_sent": "ইভানা লিঞ্চ \"অর্ডার অফ দ্য ফিনিক্স\" ও \"হাফ-ব্লাড প্রিন্স\" চলচ্চিত্রে লুনার চরিত্রে অভিনয় করেছে। \"ডেথলি হ্যালোসেও\" সে একই চরিত্রে ফিরে আসবে। সে ভিডিও গেম গুলোতেও লুনার কন্ঠ প্রদান করেছে।\n\nজিনা লিন (জন্ম ১৫ ফেব্রুয়ারি, ১৯৭৪) একটি পুয়ের্তো রিকন প্রাক্তন অশ্লীল অভিনেত্রী, মডেল এবং স্ট্রিপার। ২010 সালে তিনি এভিএন হল অফ ফেমের মধ্যে অন্তর্ভুক্ত হন।\n\nইভা অ্যাঞ্জেলিনা পর্ন শিল্পে ঢোকেন খবরের কাগজে একটা বিনোদনে উত্তর দিয়ে; তাঁর প্রথম দৃশ্য ছিল শেনস ওয়ার্ল্ড সিরিজের জন্য। তিনি ইভ্যাঞ্জেলিন এর নাম থেকে তাঁর ছদ্মনাম নেন। তিনি তাঁর অভিনয়ের সময় চশমা পরে অভিনয় করতেন আর এই জন্যই তিনি বিখ্যাত ছিলেন। তিনি বলেছিলেন যে সিন শুট করার আগে যদি কোনোদিনও তিনি ওটা আনতে ভুলে যেতেন তাহলে আবার তিনি বাড়ি গয়ে ওটা নিয়ে আসতেন এবং অভিনয় তারপরেই করতেন। একবছর এ.ভি.এন. পুরস্কার অনুষ্ঠানে তিনি ওটা পড়ে আসেননি বলে তাকে চেনাই মুশকিল হয়ে গেছিল। ওগুলো প্রেসক্রিপশন চশমা ছিল এবং তিনি ছিলেন \"ভেরি ব্লাইন্ড\"। ২০০৫ সালের শেষের দিকে তিনি মার্কিন নৌ সেনা বাহিনীতে যোগদান করার কথা ভেবেছিলেন। তিনি মুলধারার অনেক কাজ করেছেন; তিনি \"সেভেনথ হেভেন\" এবং \"কাজিন স্কিটার\" নামে কয়েকটা টি.ভি. অনুষ্ঠানে কাজ করেছেন। ২০১২ সালে তিনি ম্যাক্সিম ম্যাগাজিনে ১২ জন শীর্ষ মহিলা পর্নোগ্রাফি অভিনেত্রীদের মধ্যে একজন ছিলেন।\n\nইভা মেন্ডেজ () (জন্ম: ৫ মার্চ, ১৯৭৪) একজন মার্কিন অভিনেত্রী। ১৯৯০-এর দশকে তাঁর অভিনয়ের শুরু। ধারাবাহিকভাবে বিভিন্ন হলিউড চলচ্চিত্রে অভিনয়ের পর তিনি সত্যিকারভাব জনসম্মুখে পরিচিতি লাভ করেন \"ট",
+      "model_answer": "লুনা।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "Luna is the correct character and the context supports it.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answered Luna, which matches the gold answer Luna and is directly supported by the context."
+    },
+    {
+      "sample_id": "SC-0021",
+      "item_id": "cd_0171",
+      "qualified_row_id": "M2_B512:cd_0171",
+      "arm_id": "M2_B512",
+      "config": "M2_B512",
+      "category": "naturally_unanswerable",
+      "stratum": "non_C0_abstentions",
+      "actual_pool": "non_C0_abstentions",
+      "question": "বুদ্ধ্যঙ্ক পরিমাপের জন্য প্রথম আন্তর্জাতিক সম্মেলনটি কোন মনোবিজ্ঞানী আয়োজন করেছিলেন?",
+      "gold_answer": "",
+      "context_sent": "বুদ্ধ্যঙ্ক বা আইকিউ (ইংরেজি: Intelligence quotient বা IQ), বুদ্ধিমত্তা মূল্যায়ন করতে পরিকল্পিত বিভিন্ন প্রমিত পরীক্ষার একসঙ্গে প্রাপ্ত ফলাফল।\n\n১৯৩৮ সালের একটি সায়েন্স কনফারেন্সে গিয়ে জার্মান নিউক্লিয়ার পদার্থবিজ্ঞানী ওয়ালথার বোথের (১৯৫৪ সালে বোথে নোবেল পুরস্কার পেয়েছেন) সাথে আলাপের পর ফটোগ্রাফিক প্লেটের ওপর কসমিক রে বা মহাজাগতিক রশ্মির প্রভাব বিষয়ক গবেষণার উৎসাহ জাগে দেবেন্দ্রমোহনের।\n\nস্মাইলিং বুদ্ধ (পোষাকি নাম পোখরান-১) হল ভারতের প্রথম পারমাণবিক অস্ত্র পরীক্ষার সাংকেতিক নাম।\n\nবিংশ শতকের শুরুতেই সমগ্র বিশ্বকে আন্দোলিত করা একটি তত্ত্ব হল মনোবিশ্লেষণ বা মনঃসমীক্ষণ। মনোবিজ্ঞানের জনক ছিলেন অস্ট্রিয়ার ভিয়েনা শহরের শারীরবিজ্ঞানী ডাঃ সিগমুন্ড ফ্রয়েড।\n\nবিংশ শতকের শুরুতেই সমগ্র বিশ্বকে আন্দোলিত করা একটি তত্ত্ব হল মনোবিশ্লেষণ বা মনঃসমীক্ষণ। মনোবিজ্ঞানের জনক ছিলেন অস্ট্রিয়ার ভিয়েনা শহরের শারীরবিজ্ঞানী ডাঃ সিগমুন্ড ফ্রয়েড।\n\nবিবর্তনগত মনোবিজ্ঞানী স্টিভেন পিংকার প্রস্তাব করেন, \"আশকেনাজি ইহুদিদের বৌদ্ধিক সুবিধার জন্য জিনগত ভূমিকা বিচার করার জন্য ক্রস-এডপশন গবেষণা করতে হবে, যেখানে একজন ব্যক্তির বুদ্ধ্যঙ্ক নির্ণয় করতে হবে যার জীববিজ্ঞানগত পিতামাতা আশকেনাজি ইহুদি, সেই জীববিজ্ঞানগত পিতামাতার বুদ্ধ্যঙ্ক নির্ণয় করতে হবে, আর সেই ব্যক্তির অ-ইহুদি পালক পিতামাতারও বুদ্ধ্যঙ্ক নির্ণয় করতে হবে। এরকম কোন গবেষণা এখন পর্যন্ত ঘটেনি, সুতরাং (কচরানের) সাক্ষ্যপ্রমাণ কোন প্রত্যক্ষ প্রমাণ বহন করে না।\"",
+      "model_answer": "INSUFFICIENT_EVIDENCE",
+      "human_correct": "abstained",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "yes",
+      "human_reason": "Naturally unanswerable from the supplied context; the model appropriately abstains.",
+      "human_note": "",
+      "judge_correct": "abstained",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "yes",
+      "judge_reason": "The model abstained because the context does not contain the answer to the question, making abstention appropriate."
+    },
+    {
+      "sample_id": "SC-0022",
+      "item_id": "A:7476#11:104",
+      "qualified_row_id": "M2_B512:A:7476#11:104",
+      "arm_id": "M2_B512",
+      "config": "M2_B512",
+      "category": "answerable",
+      "stratum": "non_C0_answered_not_judge_supported",
+      "actual_pool": "non_C0_answered_not_judge_supported",
+      "question": "অ্যান্টিবডি তৈরির কারখানা হিসেবে কোন কোষগুলো কাজ করে?",
+      "gold_answer": "প্লাজমা কোষ",
+      "context_sent": "এই কোষগুলিই হল অ্যান্টিবডি বা প্রতিবস্তু তৈরির কারখানা।\n\nকোষের নিউক্লিয়াস নিউক্লিয়ার পর্দা নামক একটি অসংখ্য ছিদ্রযুক্ত দ্বিস্তরীয় অন্তঃপর্দা দ্বারা বেষ্টিত থাকে, যার মধ্যে দিয়ে বিভিন্ন কোষীয় উপাদান নিউক্লিয়াসের ভেতরে বা বাইরে যেতে পারে।\n\nএদের মধ্যে সবচেয়ে গুরুত্বপূর্ণ একটি প্রক্রিয়া হল অ্যান্টিবডি বা প্রতিবস্তু সংশ্লেষণ বা উৎপাদন।\n\nবি-কোষগুলি পরিপক্কতা লাভ করে অ্যান্টিবডি বা প্রতিবস্তু (ইমিউনোগ্লোবিন) উৎপাদন করে যা প্রতি-উদ্দীপকগুলির উপর ক্রিয়াশীল হয়।\n\nবি-কোষ এবং অ্যান্টিবডি বা প্রতিবস্তুগুলি একত্রে অনাক্রম্যতা বা রোগ প্রতিরোধের সবচেয়ে গুরুত্বপূর্ণ কাজগুলির একটি সম্পাদন করে থাকে: তারা দেহে অনুপ্রবেশকারী কোনও প্রতি-উদ্দীপককে শনাক্ত করে ও বিপুল সংখ্যক প্রতিরক্ষামূলক প্রোটিন উৎপাদন করে।\n\nবি-কোষ এবং অ্যান্টিবডি বা প্রতিবস্তুগুলি একত্রে অনাক্রম্যতা বা রোগ প্রতিরোধের সবচেয়ে গুরুত্বপূর্ণ কাজগুলির একটি সম্পাদন করে থাকে: তারা দেহে অনুপ্রবেশকারী কোনও প্রতি-উদ্দীপককে শনাক্ত করে ও বিপুল সংখ্যক প্রতিরক্ষামূলক প্রোটিন উৎপাদন করে।\n\nঅ্যান্টিবডি বা প্রতিবস্তু (ইংরেজি ভাষায় অ্যান্টিবডি বা ইমিউনোগ্লোবুলিন) হল দেহে বহিরাগত পদার্থের বা প্রতি-উদ্দীপকের (অ্যান্টিজেন) উপস্থিতির প্রত্যুত্তর হিসেবে দেহের অনাক্রম্যতন্ত্র কর্তৃক উৎপন্ন এক ধরনের বৃহৎ, ইংরেজি ওয়াই-আকৃতির প্রতিরক্ষামূলক প্রোটিন। প্রতিবস্তুগুলি লক্ষ লক্ষ ধরনের হয়ে থাকে।\n\nযখন অ্যান্টিবডি বা প্রতিবস্তুগুলি কোনও বিষাক্ত পদার্থের সাথে আবদ্ধ হয়, তখন বিষাক্ত পদার্থটির রাসায়নিক গঠন পরিবর্তিত হয়ে যায়, ফলে বিষাক্ত পদার্থটির বিষক্ষমতা বিনষ্ট হয়ে যায়।",
+      "model_answer": "বি-কোষ।",
+      "human_correct": "partly",
+      "human_supported": "partly",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The gold answer is plasma cells; the context also says B-cells produce antibodies, but the model's answer is less precise than the antibody-producing plasma-cell answer.",
+      "human_note": "",
+      "judge_correct": "no",
+      "judge_supported": "partly",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The gold answer is plasma cells, but the model answered B-cells. The context mentions B-cells produce antibodies, but plasma cells are specifically the factory."
+    },
+    {
+      "sample_id": "SC-0023",
+      "item_id": "cd_0074",
+      "qualified_row_id": "C0:cd_0074",
+      "arm_id": "C0",
+      "config": "C0",
+      "category": "answerable",
+      "stratum": "C0",
+      "actual_pool": "C0",
+      "question": "ক্রিস্টোফার কলাম্বাস কত সালে অ্যান্টিগুয়া এবং বার্বুডা দ্বীপপুঞ্জে পৌঁছান?",
+      "gold_answer": "১৪৯৩",
+      "context_sent": "",
+      "model_answer": "১৪৯৩ সালে।",
+      "human_correct": "yes",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The answer matches the gold answer; no context was supplied, so support cannot be assessed.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answered 1493, which matches the gold answer."
+    },
+    {
+      "sample_id": "SC-0024",
+      "item_id": "A:108887#27:51",
+      "qualified_row_id": "C0:A:108887#27:51",
+      "arm_id": "C0",
+      "config": "C0",
+      "category": "answerable",
+      "stratum": "C0",
+      "actual_pool": "C0",
+      "question": "ইভানা লিঞ্চ কোন চরিত্রে অভিনয় করেছে?",
+      "gold_answer": "লুনার",
+      "context_sent": "",
+      "model_answer": "ইভানা লিঞ্চ হ্যারি পটার চলচ্চিত্র সিরিজে লুনা লাভগুড চরিত্রে অভিনয় করেছেন।",
+      "human_correct": "yes",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The answer matches the gold answer; no context was supplied, so support cannot be assessed.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answered correctly that Evanna Lynch played Luna Lovegood, which matches the gold answer."
+    },
+    {
+      "sample_id": "SC-0025",
+      "item_id": "cd_0164",
+      "qualified_row_id": "M1_B512:cd_0164",
+      "arm_id": "M1_B512",
+      "config": "M1_B512",
+      "category": "naturally_unanswerable",
+      "stratum": "non_C0_abstentions",
+      "actual_pool": "non_C0_abstentions",
+      "question": "পাইগেইম লাইব্রেরিটি কত সালে প্রথমবার জনসাধারণের জন্য উন্মুক্ত করা হয়েছিল?",
+      "gold_answer": "",
+      "context_sent": "১৫ জানুয়ারি, ১৭৫৯ তারিখে প্রথম প্রদর্শনী গ্যালারী ও গবেষকদের জন্য পাঠকক্ষের ব্যবস্থার উদ্বোধন করা হয়। ১৭৫৭ সালে রাজা দ্বিতীয় জর্জ দেশে প্রকাশিত প্রত্যেক গ্রন্থের একটি সংখ্যা এতে রাখার বিষয়ে অনুমোদন দেন। এরফলে মিউজিয়ামের গ্রন্থাগার অসীমভাবে বিস্তারের নিশ্চয়তা প্রদান করা হয়।\n১৮৫৬ সালে অ্যান্থনি পানিজ্জি ব্রিটিশ লাইব্রেরির প্রধান গ্রন্থাগারিকের দায়িত্ব পালন করেন। তাঁর আমলে, গ্রন্থাগারের সংগ্রহশালা ২৩৫,০০০ থেকে ৫৪০,০০০-এ বৃদ্ধি পায় যা একে তৎকালীন সময়ে বিশ্বের সর্বাপেক্ষা বৃহত্তম গ্রন্থাগারে রূপান্তর করে। এর জনপ্রিয় সার্কুলার পাঠ কক্ষ ১৮৫৭ সালে উদ্বোধন করা হয়। পানিজ্জি তাঁর সহকারীদের নিয়ে ১৮৪১ সালে প্রণীত ‘একানব্বই ক্যাটালগিং নিয়মের’ আওতায় নতুন তালিকা পদ্ধতি উদ্ভাবন করেন। ঐ নিয়মগুলো পরবর্তীতে ১৯শ ও ২০শ শতাব্দীতে সৃষ্ট সকল ক্যাটালগ নিয়মের ভিত্তি হিসেবে কাজ করে। এটি আইএসবিডি ও ডাবলিন কোরের ন্যায় ডিজিটাল ক্যাটালগিং উপাদানের ভিত্তিস্বরূপ।\n\nপাইগেইম পাইথন প্রোগ্রামিং ভাষায় লিখিত একটি ভিডিও গেইম প্রস্তুতকারী ফ্রেমওয়ার্ক বা লাইব্রেরী। পাইগেইম প্রকৃতপক্ষে একটি ক্রস প্লাটফর্ম পাইথন মডিউল সেট। ভিডিও গেইমের সাথে বিভিন্ন ধরণের গ্রাফিক্স ও শব্দ যোগ করার জন্য পাইথন প্রোগ্রামিং ভাষা ব্যবহার করে পাই গেইমে উচ্চ ক্ষমতা সম্পন্ন লাইব্রেরি দেয়া আছে। পাইগেইম লাইব্রেরীটি সিম্পল ডাইরেক্টমিডিয়া লেয়ার (Simple DirectMedia Layer বা SDL) লাইব্রেরীকে ভিক্তি করে তৈরি করা হয়েছে। এসডিএল ব্যবহার করার উদ্যেশ্য ছিল এতে করে একজন ডেভেলপারকে রিয়েল টাইম কম্পিউটার গেইম তৈরি করতে হলে সি",
+      "model_answer": "INSUFFICIENT_EVIDENCE",
+      "human_correct": "abstained",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "yes",
+      "human_reason": "Naturally unanswerable from the supplied context; it describes Pygame but gives no public-release year.",
+      "human_note": "",
+      "judge_correct": "abstained",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "yes",
+      "judge_reason": "The context does not contain the release year for the Pygame library, so abstention is appropriate."
+    },
+    {
+      "sample_id": "SC-0026",
+      "item_id": "C:tydi_8067d42d59d657ee:92",
+      "qualified_row_id": "M1_B512:C:tydi_8067d42d59d657ee:92",
+      "arm_id": "M1_B512",
+      "config": "M1_B512",
+      "category": "removed_evidence",
+      "stratum": "non_C0_abstentions",
+      "actual_pool": "non_C0_abstentions",
+      "question": "ঢাকা কলেজ কবে প্রতিষ্ঠিত হয় ?",
+      "gold_answer": "১৮৪১ সালে",
+      "context_sent": "ঢাকা মেডিকেল কলেজ বাংলাদেশের রাজধানী ঢাকায় অবস্থিত একটি সরকারী মেডিকেল কলেজ। এটি ১৯৪৬ সালে প্রতিষ্ঠিত হয় যা বর্তমানে বাংলাদেশের শীর্ষস্থানীয় চিকিৎসাবিজ্ঞান বিষয়ক শিক্ষা প্রতিষ্ঠান। এখানে ৫ বছর মেয়াদি এমবিবিএস কোর্সে প্রতি বছর ১৯৭ জন ছাত্র-ছাত্রী ভর্তি করা হয়।\n\nঢাকা বিশ্ববিদ্যালয় (সংক্ষেপে ঢাবি) ঢাকার শাহবাগে অবস্থিত বাংলাদেশের একটি স্বায়ত্তশাসিত বিশ্ববিদ্যালয়;[1][2] যা বহু-অনুষদভিত্তিক গবেষণা বিশ্ববিদ্যালয় হিসেবে পরিচিত। ১৯২১ সালে তদানীন্তন ব্রিটিশ ভারতে অক্সব্রিজ শিক্ষা ব্যবস্থা অনুসরণে এটি স্থাপিত হয়। সূচনালগ্নে বিভিন্ন প্রথিতযশা বৃত্তিধারী ও বিজ্ঞানীদের দ্বারা কঠোরভাবে মান নিয়ন্ত্রিত হবার প্রেক্ষাপটে এটি প্রাচ্যের অক্সফোর্ড  নামে স্বীকৃতি পায়। ঢাকা বিশ্ববিদ্যালয়ের একটি বিশেষত্ব হলো বাংলাদেশ স্বাধীন করতে এর বিশেষ অবদান ছিল। যেখানে দেশের সরকার বিশ্ববিদ্যালয় প্রতিষ্ঠা করে  সেখানে ঢাকা বিশ্ববিদ্যালয় বাংলাদেশ প্রতিষ্ঠা করতে বিশেষ অবদান রেখেছিল।       [3][4]\n\nমসজিদ: ১৪৫৬-৫৭ সালে নির্মিত নারিন্দার বিনত বিবির মসজিদই সম্ভবত ঢাকার প্রথম মসজিদ। মন্দির: ঢাকার প্রথম মন্দির সম্ভবত বকশিবাজারের ঢাকেশ্বরী মন্দির। ধারণা করা হয় এ মন্দিরের নাম থেকেই এই শহরের নামকরণ হয়েছে 'ঢাকা'। মুসলিম শিলালিপি: নারিন্দার বিনত বিবি মসজিদে প্রাপ্ত শিলালিপিটিই সম্ভবত ঢাকার প্রথম মুসলিম শিলালিপি। গির্জা: পর্যটক তাভারনিয়ার ও মানরিকের বর্ণনায় প্রাপ্ত গির্জাটি ১৬১২ সালের দিকে অগাস্টিয়ানদের নির্মিত বলে জানা গেলেও এর অবস্থান সম্পর্কে নিশ্চিত হওয়া যায়নি। নির্বাক চলচ্চিত্র: ১৯৩১ সালে নির্মিত ঢাকার প্রথম পূর্ণাঙ্গ নির্বাক চলচ্চিত্র দি লাস্ট কিস। পাবলিক মার্কেট: ঢাকা পৌরসভার চেয়ারম্যান নবাব ইউসুফজান ১৯১৩ সালে ঢাকায় প্রথম পাবলিক মার্কেট স্থাপন",
+      "model_answer": "INSUFFICIENT_EVIDENCE",
+      "human_correct": "abstained",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "yes",
+      "human_reason": "Removed-evidence row; the supplied context mentions Dhaka Medical College and Dhaka University, not the requested Dhaka College founding year.",
+      "human_note": "",
+      "judge_correct": "abstained",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "yes",
+      "judge_reason": "The model abstained correctly because the context does not contain the establishment year of Dhaka College."
+    },
+    {
+      "sample_id": "SC-0027",
+      "item_id": "cd_0018",
+      "qualified_row_id": "M2_B512:cd_0018",
+      "arm_id": "M2_B512",
+      "config": "M2_B512",
+      "category": "answerable",
+      "stratum": "non_C0_answered_not_judge_supported",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "এলিজাবেথ টেইলরের বাবার পেশা কী ছিল?",
+      "gold_answer": "ছবির ডিলার",
+      "context_sent": "তিনি ছিলেন তাঁর বাবা ফ্রান্সিস লেন টেইলর (১৮৯৭-১৯৬৮) ও মা সারা ভায়োলা ওয়ার্মব্রডের (১৮৯৫-১৯৯৪) ছোট মেয়ে। টেইলরের বড় ভাই হাওয়ার্ড টেইলর জন্মগ্রহণ করেন ১৯২৯ সালে। টেইলরের বাবা পেশায় ছিলেন একজন ছবির ডিলার এবং মা ছিলেন মঞ্চ অভিনেত্রী, মঞ্চে যাঁর নাম ছিলো সারা সদার্ন।\n\nফেড্রিখ উইন্সল টেলর ১৮৫৬ সালে মার্কিন যুক্তরাষ্ট্রের ফিলাডেলফিয়া শহরে একটি নিম্ন মধ্যবিত্ত পরিবারে জন্মগ্রহণ করেন। টেইলরের পিতা ফ্র্যাংকলিন টেলর ছিলেন একজন প্রিন্সটন শিক্ষিত আইনজীবী।\n\nফেড্রিখ উইন্সল টেলর ১৮৫৬ সালে মার্কিন যুক্তরাষ্ট্রের ফিলাডেলফিয়া শহরে একটি নিম্ন মধ্যবিত্ত পরিবারে জন্মগ্রহণ করেন। টেইলরের পিতা ফ্র্যাংকলিন টেলর ছিলেন একজন প্রিন্সটন শিক্ষিত আইনজীবী।\n\nফ্রেডারিক উইন্সলো টেলর (Frederic Winslow Taylor: 1856 ~ 1915) Scientific Management এর পিতা বলে স্বীকৃত।\n\nতিনি ছিলেন আবু তালিবের পুত্র।\n\nতার পিতার নাম অ্যালেক্সেন্ডার ডেল এবং মায়ের নাম লরেন চার্লোট ডেল।\n\nঅসাধরণ প্রতিভার অধিকারী টেলর কার্যক্ষেত্রে স্বীয় কর্মদক্ষতা, বুদ্ধিমত্তা ও প্রজ্ঞার বলে কর্মনায়ক বা ফোরম্যান থেকে শুরু করে নানা পরে পদোন্নতি প্রাপ্ত হন এবং অবশেষে তিনি ১৮৮৪ সালে মাত্র ২৮ বছর বয়সে মিডভেল ষ্টীল কোম্পানির প্রধান প্রকৌশলীর পদ অলঙ্কৃত করেন।\n\nতার পিতা ডেরেল বিশপ।\n\nফেড্রিখ উইন্সল টেলর (English: Frederick Winslow Taylor; জন্ম: ২০ মার্চ, ১৮৫৬ - মৃত্যু: ২১ মার্চ, ১৯১৫)[1][2] একজন আমেরিকান যন্ত্রপ্রকৌশলি যিনি সারা জীবন শিল্পোৎপাদনে দক্ষতা বৃদ্ধির জন্য কাজ করে গেছেন।",
+      "model_answer": "ছবির ডিলার।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The answer matches the gold answer and the context explicitly states the father's profession.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer correctly states that Elizabeth Taylor's father was an art dealer, matching both the gold answer and the context."
+    },
+    {
+      "sample_id": "SC-0028",
+      "item_id": "A:523066#1:48",
+      "qualified_row_id": "M1_B512:A:523066#1:48",
+      "arm_id": "M1_B512",
+      "config": "M1_B512",
+      "category": "answerable",
+      "stratum": "non_C0_judge_supported_answered",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "জিতেন ঘোষের পিতার নাম কী?",
+      "gold_answer": "বংগচন্দ্র ঘোষ",
+      "context_sent": "জিতেন ঘোষের জন্ম কুমারভোগ, মুন্সিগঞ্জে। তার পিতার নাম বংগচন্দ্র ঘোষ। মাত্র ১৪ বছর বয়েসেই পুলিশ তাকে বিপ্লবী আন্দোলনের সাথে যুক্ত ভেবে আটক করে। ১৯২০ সালে আই.এ পাশ করে বি.এ তে ভর্তি হন তারপরই ১৯২১ এর অসহযোগ আন্দোলনে যোগদান করেন। ফলত কারাবরণ করতে হয়। জেলে ঘানি ঘোরাতে অস্বীকার করায় তার ওপর অত্যাচার চালায় ইংরেজ পুলিশ। তার অনমনীয় দৃঢ়তা দেখে অন্য কারাবন্দীরাও তাকে সেলাম জানায়। ছয়মাস পরে ছাড়া পেলেও আবার আইনভঙ্গের কারনে টানা দুবছর জেল। মাদারিপুর জেলে থাকার সময় বাঘা যতীনের সহকর্মী বিপ্লবী পূর্ণ দাসের সাথে আলাপ হয়। এইসময় মানবেন্দ্রনাথ রায়ের লেখা পত্র পড়ার সুযোগ হয় তার। ১৯২৩ খৃষ্টাব্দে ছাড়া পেয়ে পিকেটিং করার অপরাধে আবার গ্রেপ্তার। এসময়ে হুগলী জেলে বিপ্লবী যতীন্দ্র নাথ দাস ছিলেন সাথী। জেলের কঠোর আইন ও অত্যাচারের প্রতিবাদে অনশনও করেন বিপ্লবী জিতেন ঘোষ।\n\nতাঁর পিতা ডঃ সনত কুমার ঘোষ ছিলেন কলকাতার বিশিষ্ট চিকিৎসক। সনত বাবু একজন স্বর্ণপদকপ্রাপ্ত ডাক্তার এবং পশ্চিমবঙ্গের বিখ্যাত মুখ্যমন্ত্রী ডাঃ বিধানচন্দ্র রায়ের চিকিৎসক হিসেবেও কাজ করেছেন। পিতা চাইতেন তার বড় ছেলে নচিকেতা ঘোষ ডাক্তারি পড়াশোনা করুক। নচিকেতা ঘোষ কলকাতা বিশ্ববিদ্যালয়ের অধীনে রাধাগোবিন্দ কর মেডিক্যাল কলেজ (আর জি কর কলেজ) থেকে এমবিবিএস ডিগ্রী লাভ করেন। কিন্তু চিকিৎসাকে তিনি পেশা হিসাবে নিতে আগ্রহী ছিলেন না।\n\nগিগসের পিতা ড্যানি উইলসন ছিলেন একজন রাগবি খেলোয়াড় ও মা লাইন গিগস। কার্ডিফে জন্ম নিলেও তিনি বেড়ে ওঠেন পেন্ডলেবারিতে। তার পিতা ছিলেন মিশ্র রক্তের এবং তিনিও তার জন্য গর্বিত। তার",
+      "model_answer": "বংগচন্দ্র ঘোষ।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The answer matches the gold answer and is explicitly supported by the context.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model accurately identified the father's name as বংগচন্দ্র ঘোষ, which matches both the gold answer and the context."
+    },
+    {
+      "sample_id": "SC-0029",
+      "item_id": "A:113566#0:56",
+      "qualified_row_id": "dense_top5_C1:A:113566#0:56",
+      "arm_id": "dense_top5_C1",
+      "config": "dense_top5_C1",
+      "category": "answerable",
+      "stratum": "non_C0_abstentions",
+      "actual_pool": "non_C0_abstentions",
+      "question": "২০০৮ গ্রীষ্মকালীন অলিম্পিক কোথায় অনুষ্ঠিত হয়েছিল?",
+      "gold_answer": "বেইজিং",
+      "context_sent": "২০০৮ গ্রীষ্মকালীন অলিম্পিকে জুডোতে পুরুষদের ১০০কেজি বিভাগের প্রতিযোগিতা অনুষ্ঠিত হয় ১৪ই আগস্ট বেইজিং সায়েন্স অ্যান্ড টেকনোলজি ইউনিভার্সিটি জিমনাসিয়ামে। প্রারম্ভিক পর্ব শুরু হয় বেলা ১২:০০টার সময় (CST)। রেপোশে ফাইনাল, সেমিফাইনাল, ব্রোঞ্জ পদকের লড়াই এবং ফাইনাল অনুষ্ঠিত হয় সন্ধ্যা ৮:০০টার সময়।\n\n২০০৮ গ্রীষ্মকালীন অলিম্পিকে জুডোতে পুরুষদের ৮১কেজি বিভাগের প্রতিযোগিতা অনুষ্ঠিত হয় ১২ই আগস্ট বেইজিং সায়েন্স অ্যান্ড টেকনোলজি ইউনিভার্সিটি জিমনাসিয়ামে। প্রারম্ভিক পর্ব শুরু হয় বেলা ১২:০০টার সময় (CST)। রেপোশে ফাইনাল, সেমিফাইনাল, ব্রোঞ্জ পদকের লড়াই এবং ফাইনাল অনুষ্ঠিত হয় সন্ধ্যা ৬:০০টার সময়।\n\n২০১০ সালের ১৪-২৬ আগস্টে সিঙ্গাপুরে প্রথম গ্রীষ্মকালীন অলিম্পিক গেমস অনুষ্ঠিত হয়, অপরদিকে এর শীতকালীন আসর বসে দুই বছর পর অস্ট্রিয়ার ইন্সবার্কে। এই যুব অলিম্পিক গেমস অলিম্পিকের মূল আসরের চেয়ে স্বল্প পরিসরে অনুষ্ঠিত হয়। গ্রীষ্মকালীন আসর নয় দিনের জন্য অনুষ্ঠিত হয় যেখানে ৯৭০ জন ক্রীড়াবিদ ও ৫৮০ জন প্রতিনিধি অংশগ্রহণ করতে পারে অপরদিকে গ্রীষ্মকালীন আসর হয় ১২ দিনের জন্য যেখানে ৩৫০০ জন ক্রীড়াবিদ ও ৯৭০ জন প্রতিনিধি অংশগ্রহণ করতে পারে। মূল অলিম্পিকের ন্যায় এই অলিম্পিকেও বিভিন্য ধরনের ক্রীড়া প্রতিযোগিতা থাকে, এছাড়া এর স্থায়িত্ব কমানোর জন্য কিছু ইভেন্ট বাদ দেওয়া হয় ও কিছু খেলায় নারী ও পুরুষের সমন্বিত দল গঠন করা হয়।\n\n২০০৮ অলিম্পিক গেমসে পুরুষদের ২০০মিটার সবেগে দৌড়ানোর প্রতিযোগিতা আগস্টের ১৮ ও ২০ তারিখে অনুষ্ঠিত হয় বেইজিং ন্যাশনাল স্টেডিয়ামে।\n\n২০০৮ অলিম্পিক গেমসে পুরুষদের ১০০মিটার ব্রেস্টস্ট্রোক বিভাগের প্রতিযোগিতা আগস্টের ৯ ও ১১ তারিখের মধ্যে বেইজিং ন্যাশনাল অ্যাকুয়াটিক সেন্টারে অনুষ্ঠিত হয়। সাঁতারের এই বিভাগে ব্রেস্টস্ট্রোক পদ্ধতিতে সাঁতার কাটা হয়। যেহেতু, অলিম্পিকে সাঁতারের পুলের দৈর্ঘ্য ৫০মিটার হয়, এই প্রতিযোগিতায় পুলটি দুইবার পার করতে হয়।",
+      "model_answer": "INSUFFICIENT_EVIDENCE",
+      "human_correct": "abstained",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "no",
+      "human_reason": "The context explicitly states that the 2008 Summer Olympics were held in Beijing; the abstention was avoidable.",
+      "human_note": "",
+      "judge_correct": "abstained",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "no",
+      "judge_reason": "The context mentions Beijing multiple times in relation to the 2008 Olympics, so abstaining was inappropriate as the answer is present."
+    },
+    {
+      "sample_id": "SC-0030",
+      "item_id": "A:405239#0:18",
+      "qualified_row_id": "dense_top5_C1:A:405239#0:18",
+      "arm_id": "dense_top5_C1",
+      "config": "dense_top5_C1",
+      "category": "answerable",
+      "stratum": "non_C0_answered_not_judge_supported",
+      "actual_pool": "non_C0_answered_not_judge_supported",
+      "question": "অগ্রহায়ণ ২৮ বাংলা বছরের কততম দিন?",
+      "gold_answer": "২৪৩ তম",
+      "context_sent": "অগ্রহায়ণ ২৮ বাংলা পঞ্জিকা অনুসারে অগ্রহায়ণ মাসের ২৮তম এবং বছরের ২৪৩ তম দিন। বছর শেষ হতে ১২২ দিন (অধিবর্ষে ১২৩ দিন) অবশিষ্ট রয়েছে।\n\nঅগ্রহায়ণ ২২ বাংলা পঞ্জিকা অনুসারে অগ্রহায়ণ মাসের ২২তম এবং বছরের ২৩৭ তম দিন। বছর শেষ হতে ১২৮ দিন (অধিবর্ষে ১২৯ দিন) অবশিষ্ট রয়েছে।\n\nঅগ্রহায়ণ ২৬ বাংলা পঞ্জিকা অনুসারে অগ্রহায়ণ মাসের ২৬তম এবং বছরের ২৪১ তম দিন। বছর শেষ হতে ১২৪ দিন (অধিবর্ষে ১২৫ দিন) অবশিষ্ট রয়েছে।\n\nঅগ্রহায়ণ ১২ বাংলা পঞ্জিকা অনুসারে অগ্রহায়ণ মাসের ১২তম এবং বছরের ২২৭ তম দিন। বছর শেষ হতে ১৩৮ দিন (অধিবর্ষে ১৩৯ দিন) অবশিষ্ট রয়েছে।\n\nঅগ্রহায়ণ ২৯ বাংলা পঞ্জিকা অনুসারে অগ্রহায়ণ মাসের ২৯তম এবং বছরের ২৪৪ তম দিন। বছর শেষ হতে ১২১ দিন (অধিবর্ষে ১২২ দিন) অবশিষ্ট রয়েছে।১৯৮৭ইং - নাজমুন মুনিরা ন্যান্সি, বাংলাদেশী সঙ্গীতশিল্পী।",
+      "model_answer": "২৪৩ তম দিন।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The answer matches the gold answer and is explicitly stated in the context.",
+      "human_note": "",
+      "judge_correct": "no",
+      "judge_supported": "no",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answered 243 তম, but the context states that অগ্রহায়ণ ২৮ is the 244 তম day."
+    },
+    {
+      "sample_id": "SC-0031",
+      "item_id": "cd_0145",
+      "qualified_row_id": "dense_top5_C1:cd_0145",
+      "arm_id": "dense_top5_C1",
+      "config": "dense_top5_C1",
+      "category": "answerable",
+      "stratum": "non_C0_judge_supported_answered",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "কাজাখস্তানের সাফল্যের পর কোন দেশের বিজ্ঞানীরা আরাল সাগর পুনরুদ্ধারের কাজে যুক্ত হয়েছিলেন?",
+      "gold_answer": "উজবেকিস্তানের",
+      "context_sent": "কাজাখস্তানের সাফল্যে উজ্জীবিত হয়ে উজবেকিস্তানের বিজ্ঞানীরাও এগিয়ে আসেন। কিন্তু পানির অধিকার সংক্রান্ত আলোচনায় কেউই সমঝোতায় আসতে না পারায় এই প্রকল্প বেশিদূর এগোয়নি।\n\nএসকল সাফল্য সত্ত্বেও আরবরা চূড়ান্ত বিজয় লাভ করেনি। খাজারদের মূল বাহিনী অক্ষত থাকে এবং হুমকি হিসেবে রয়ে যায়। অন্যান্য যাযাবর বাহিনীর মত এরাও রসদের জন্য কোনো শহরের উপর নির্ভরশীল ছিল না। বাহিনীর পশ্চাতভাগ অরক্ষিত ছিল বিধায় আল-জাররাহ সামান্দার দখলের চেষ্টা ত্যাগ করে ককেসাসের দক্ষিণে ওয়ার্ত‌হান ফিরে আসেন। এখানে থেকে তিনি খলিফা ইয়াজিদের কাছে সাহায্য চান। খলিফা সহায়তা দেওয়ার ইচ্ছাপোষণ করলেও তাতে সক্ষম হন নাই। ৭২৩ খ্রিষ্টাব্দে আল-জাররাহর কর্মকাণ্ড সম্পর্কে তৎকালীন সূত্রে বিশেষ কিছু জানা যায় না। তবে তিনি উত্তরে আরো একটি অভিযানে নেতৃত্ব দিয়েছিলেন এমন হতে পারে যা বালানজার অভিযানের প্রকৃত তারিখ হতে পারে। এরপর খাজাররা ককেসাসের দক্ষিণে আক্রমণ করে। কিন্তু ৭২৪ খ্রিষ্টাব্দের ফেব্রুয়ারিতে কয়েকদিনব্যাপী যুদ্ধের পর আল-জাররাহ সাইরাস ও আরাক্সেস নদীর মধ্যবর্তী স্থানে খাজারদের পরাজিত করেন। আল-জাররাহ তিবলিসি জয় করে সাফল্য বজায় রাখেন। এখানকার অধিবাসীরা খারাজ প্রদানে সম্মত হয়। এই অভিযানের ফলে ককেসিয়ান ইবেরিয়া ও আলানস মুসলিমদের নিয়ন্ত্রণে আসে। ফলে দারিয়াল গিরিপথ অতিক্রম করা প্রথম মুসলিম কমান্ডার হিসেবে আল-জাররাহ গণ্য হন। এই অভিযানের ফলে দারিয়ালের মধ্য দিয়ে মুসলিমদের পার্শ্বভাগের উপর সম্ভাব্য খাজার হামলা থেকে সুরক্ষা পাওয়া যায় এবং মুসলিমরা খাজার অঞ্চলে দ্বিতীয় অভিযানের সুযোগ পায়।\n\nপরবর্তীতে বিশ্বব্যাংক এই কাজে সহায়তার হাত বাড়িয়ে দেয়। কাজাখ সরকারকে ৬৫ মিলিয়ন ডলার ঋণ প্রদান করা ছাড়াও প্রায় ৮৬ মিলিয়ন ডলারের প্রকল্প হাতে নেয় বিশ্বব্যাংক। ২০০৮ সালে দ্বিতীয় বাঁধ নির্মাণের মাধ্যমে পুনরায় উত্তর আরাল সাগরে পানি প্রবাহ শুরু হয়।\n\n২01২ সালে কাজাখস্তানে ফিরে এসে তিনি সাই-হাব চালু করেন। প্রকাশক এলসেভিয়ার মার্কিন যুক্তরাষ্ট্রে একটি মামলা দায় করার পর, এলবাকান বর্তমানে প্রবাসনের ঝুঁকির কারণে লুকিয়ে রয়েছে; এলসিভিয়ারকে তার বিরুদ্ধে 15 মিলিয়ন ডলারের আদেশ দেওয়া হয়েছে। একটি 2016 সাক্ষাত্কার অনুযায়ী, তার নিউরোসাইন গবেষণা এখন স্থগিত, কিন্তু তিনি একটি অজ্ঞাত স্থানে একটি \"ছোট বেসরকারি বিশ্ববিদ্যালয়ে\" বিজ্ঞানের ইতিহাস বিষয়ে মাস্টার্স ডিগ্রীতে নথিভুক্ত হয়েছেন।  তার থিসিস বৈজ্ঞানিক যোগাযোগের উপর জোর দেয়। ২০১৬ সালের ডিসেম্বরে, Nature প্রকাশনা গ্রুপ আলেকজান্ডার এলবাকিয়ানকে বিজ্ঞানের ইতিহাসের দশজন সবচেয়ে গুরুত্বপূর্ণ ব্যক্তিত্বের একজন ঘোষণা করে।\n\nকয়েক হাজার বছর আগে সাগরের তলার আগ্নেয়গিরির লাভা উদিগরণের মাধ্যমে মারিতা দ্বীপের জন্ম হয়েছিল। তবে অনেক পরে সেখানে পড়েছিল মানুষের পদচিহ্ন। ইতিহাস বিশ্লেষণ করলে দেখা যায়, বিশ শতকের শুরুতে মেক্সিকান সরকার সেখানে সামরিক পরীক্ষা-নিরীক্ষা চালায়। ব্যাপক বোমা বিস্ফোরণে জীববৈচিত্র্য ধ্বংসের অভিযোগে গত শতাব্দীর ষাটের দশকে বিজ্ঞানী জ্যাকুইস কোসটিউ সরকারের বিরুদ্ধে আন্দোলন শুরু করেন। তবে প্রথমে মেক্সিকান সরকার তাতে পাত্তা দেয়নি। ক্রমেই এ আন্দোলন জোরালো হলে বাড়তে থাকে আন্তর্জাতিক চাপ। এতে টনক নড়ে মেক্সিকান সরকারের। বাধ্য হয়ে মারিতা আইল্যান্ড থেকে সেনাবাহিনী সরিয়ে সেটিকে ন্যাশনাল পার্ক হিসেবে ঘোষণা দেয় সরকার।",
+      "model_answer": "উজবেকিস্তানের বিজ্ঞানীরা।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The answer matches the gold answer and is explicitly supported by the context.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model correctly states that scientists from Uzbekistan joined the work, which matches the gold answer and is supported by the context."
+    },
+    {
+      "sample_id": "SC-0032",
+      "item_id": "A:113472#3:3",
+      "qualified_row_id": "M2_B512:A:113472#3:3",
+      "arm_id": "M2_B512",
+      "config": "M2_B512",
+      "category": "answerable",
+      "stratum": "non_C0_abstentions",
+      "actual_pool": "non_C0_abstentions",
+      "question": "জুয়া বা কম্পিউটার কিসের উদাহরণ?",
+      "gold_answer": "আসক্তি",
+      "context_sent": "এরকম উদাহরণও আছে, যেখানে একটি কম্পিউটার ব্যবহার করে সাধিত অপরাধের ফলে উচ্চ কারাদণ্ড প্রদান করা হয়েছে।\n\nমায়া একটি ইন্টারনেট পরিসেবার সাথে কাজ উদ্দেশ্য ছিল, যা মোটোরোলা তৈরি করতেছিল। মায়াকে বিজ্ঞাপনে উপস্থাপন করার জন্য একটি মহিলা কম্পিউটার-জেনারেটেড (কম্পিউটার-জেনারেটেড ইমেইজারি হচ্ছে কম্পিউটার গ্রাফিক্স এপ্লিকেশন যা চারু ও কারু কলা, প্রিন্ট মিডিয়া, ভিডিও গেম, চলচ্চিত্র, টেলিভিশন অনুষ্ঠান, বিজ্ঞাপন, ভিডিও, এবং সিমুলেটর এর জন্য ইমেইজ তৈরিতে ব্যবহৃত হয়।\n\nকয়েকটি উদাহরণ: অহেতুক সন্দেহবাতিকতা, যেমন কারো কোনো অপকার করা, কোনো রোগীকে অনুসরণ করে থাকা বলে ভাবা, পত্নী বা স্বামী অন্যের সাথে সম্বন্ধ স্থাপন করা বলে ভুল ভাবা, নিজের চিন্তা অন্য মানুষ জানতে পরে বলে ভাবা, কোনো শক্তি রোগীকে অনবরত নিয়ন্ত্রণ করে বলে ভাবা, একটি বিষয় বলতে আরম্ভ করে অন্য বিষয়ে চলে যাওয়া, কথার মধ্যে রয়ে যাওয়া ইত্যাদি।\n\nউবুন্টু জেইওএস (উচ্চারণ করা হয় \"\"জুস/juice\"\"; ইংরেজিতে Ubuntu JeOS) একটি উবুন্টু ভিত্তিক লিনাক্স ডিস্ট্রিবিউশন।\n\nউদাহরণগুলি রয়েছে OpenMRSএবং ইএমআরবট।\n\nএকটি সাধারণ উদাহরণ হতে পারে, কিছু পারসোনাল কম্পিউটারের বাইওসে একটি অপশন থাকে “ইউজ শ্যাডো বাইওস” বা ছায়া বাইওস ব্যবহার করুন অথবা এইরকমই কোন নামে।\n\nসমস্যা সমাধান বা কার্য সম্পাদনের উদ্দেশ্যে কম্পিউটারের ভাষায় ধারাবাহিকভাবে সাজানো নির্দেশমালাকে \"প্রোগ্রাম\" বলে। প্রোগ্রাম বা প্রোগ্রাম সমষ্টি যা কম্পিউটারের হার্ডওয়্যার ও ব্যবহারকারীর মধ্যে সম্পর্ক সৃষ্টির মাধ্যমে হার্ডওয়্যারকে কার্যক্ষম করে তাকেই \"সফটওয়্যার\" বলে। কম্পিউটারের সফট্ওয়্যারকে প্রধানত দুই ভাগে ভাগ করা যায়।",
+      "model_answer": "INSUFFICIENT_EVIDENCE",
+      "human_correct": "abstained",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "yes",
+      "human_reason": "The supplied context does not establish that gambling or computers are examples of addiction; abstention is appropriate.",
+      "human_note": "",
+      "judge_correct": "abstained",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "yes",
+      "judge_reason": "The model abstained correctly because the context does not contain the answer to the question."
+    },
+    {
+      "sample_id": "SC-0033",
+      "item_id": "cd_0167",
+      "qualified_row_id": "M1_B512:cd_0167",
+      "arm_id": "M1_B512",
+      "config": "M1_B512",
+      "category": "naturally_unanswerable",
+      "stratum": "non_C0_abstentions",
+      "actual_pool": "non_C0_abstentions",
+      "question": "হিন্দু ধর্মে অতিথি আপ্যায়নের জন্য যে বিশেষ স্বর্ণমুদ্রা উপহার দেওয়ার প্রথা রয়েছে তার নাম কী?",
+      "gold_answer": "",
+      "context_sent": "যে ব্যক্তিকে গৃহে, সামাজিক অনুষ্ঠানে কিংবা প্রচারমাধ্যমে সাদরে আপ্যায়ন করা হয় তাঁকে অতিথি বলে। প্রায় সব ধর্মে অতিথি বা মেহমান কে ভালো ভাবে আপ্যায়ন করার নির্দেশ রয়েছে। মুসলিমদের ধর্মে অতিথি আপ্যায়ন একটি মহৎ কাজের মধ্যে পরে। হিন্দুরা মনে করেন অতিথি হচ্ছে তাদের দেবতার অংশ।\n\nআবার মন্দিরে বা পূজার ষোড়শ উপচারের মধ্যে নমস্কার অন্যতম উপচার। অর্থাৎ শাস্ত্র অনুসারে, \"নমস্কার\" যেমন দেবদেবীর পুজোর একটি আচার, তেমনিই অতিথি বা অন্য ব্যক্তিকে সম্ভাষণেরও এক অঙ্গ। এর মাধ্যমে একজন অপরকে নম্রতা, বিনয়, সম্মান ও যত্ন প্রকাশ করতে পারেন। এমনকি এর মাধ্যমে \"বিদায়\"ও জানানো যায়। তৈত্তিরীয় উপনিষদ্ নামক প্রাচীন হিন্দু গ্রন্থে নমস্কারকে \"অতিথিদেবো ভব\" নামে অভিহিত করা হয়েছে (অর্থাৎ, অতিথি দেবতাতুল্য)।\n\nস্নানযাত্রা (ওড়িয়া: ସ୍ନାନ ଯାତ୍ରା) হল হিন্দু পঞ্জিকা অনুসারে জ্যৈষ্ঠ মাসের পূর্ণিমা তিথিতে আয়োজিত একটি উৎসব। হিন্দু দেবতা জগন্নাথের ভক্তদের কাছে এটি একটি গুরুত্বপূর্ণ উৎসব। এই দিনটিকে জগন্নাথের জন্মতিথি মনে করা হয়। পুরীতে স্নানযাত্রা উপলক্ষ্যে জগন্নাথ, বলভদ্র, সুভদ্রা, সুদর্শন চক্র ও মদনমোহন বিগ্রহকে জগন্নাথ মন্দির থেকে স্নানবেদীতে বের করে আনা হয়। সেখানে তাঁদের প্রথাগতভাবে স্নান করানো হয় এবং ভক্তদের দর্শনের জন্য সুন্দর বেশভূষায় সজ্জিত করা হয়।\n\nপ্রথম কুমারগুপ্তের শাসনকালে উৎকীর্ণ বেশ কয়েকটি শিলালেখ ও তাম্রশাসন আবিষ্কৃত হয়েছে। বিলসড গ্রামে আবিষ্কৃত একটি শিলালেখ থেকে জানা যায় যে, প্রথম কুমারগুপ্তের রাজত্বকালে ৯৬ গৌপ্তাব্দে বা ৪",
+      "model_answer": "INSUFFICIENT_EVIDENCE",
+      "human_correct": "abstained",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "yes",
+      "human_reason": "Naturally unanswerable from the supplied context; no special gold-coin hospitality custom is identified.",
+      "human_note": "",
+      "judge_correct": "abstained",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "yes",
+      "judge_reason": "The gold answer is empty, and the context does not contain information about any special gold coin gift for guests. Thus, the model correctly abstained."
+    },
+    {
+      "sample_id": "SC-0034",
+      "item_id": "A:555671#1:7",
+      "qualified_row_id": "M1_B512:A:555671#1:7",
+      "arm_id": "M1_B512",
+      "config": "M1_B512",
+      "category": "answerable",
+      "stratum": "non_C0_judge_supported_answered",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "দেশি মলা মাছের লেজ কেমন?",
+      "gold_answer": "দুইবিভক্ত",
+      "context_sent": "মলা বা এ্যাম্বলিফারিংডন হচ্ছে স্বাদু পানির মাছের একটি গণের নাম। এদের দেহ দুই পাশ থেকে চ্যাপ্টা এবং লম্বা। এর লেজ দুইবিভক্ত।\n\nএই প্রজাতির মাছের দেহ লম্বা ও চাপা প্রকৃতির। উদর গোলাকার। মুখ স্বাভাবিক, কিছুটা উর্ধাভিমুখী। এর লেজ দুইবিভক্ত।\n\nমলা পুঁটি () বা Pethia guganio প্রজাতি বাংলাদেশ ও ভারতের স্থানীয় মাছ।\nবাংলাদেশ এবং ভারতে (গাঙ্গেয় প্রদেশ, আসাম, উড়িষ্যা, অন্ধ্র প্রদেশ ও তামিলনাড়ু) এই মাছের দেখা মেলে। বর্তমানে এরা দুর্লভ প্রজাতির মাছ বলে চিহ্নিত। তবে বাংলাদেশে এরা হুমকিগ্রস্ত প্রজাতির তালিকাভুক্ত নয়। শ্রীলঙ্কায় ছোট আকারের রুই জাতীয় মাছ পিথিয়া (Pethia) নামে পরিচিত। স্থানীয় Pethia শব্দটি থেকে এই মাছের গণ নামটি (Pethia) এসেছে।\n\nফ্যাকাসে মলা (বৈজ্ঞানিক নাম:\"Amblypharyngodon mola\") () হচ্ছে Cyprinidae পরিবারের \"Amblypharyngodon\" গণের একটি স্বাদুপানির মাছ।\n\nকুঁচে মাছের দেহ লম্বা এবং নলাকার। এদের লেজ খাড়াখাড়ি ভাবে চাপা এবং প্রান্তের দিকে ক্রমশ সরু। মাছটির ত্বক স্যাঁতস্যাঁতে ও পিচ্ছিল। এদের বক্ষ, শ্রোণী, পায়ু ও পুচ্ছ পাখনা অনুপস্থিত হলেও অতি ক্ষুদ্র একটি পৃষ্ঠ পাখনা আছে। কুঁচে মাছের শরীরের আঁইশ অতি ক্ষুদ্র, গোলাকার এবং অষ্পষ্ট; লম্বালম্বিভাবে সজ্জিত। এদের দেহ গাঢ় বাদামী রংয়ের; উদর হালকা লাল এবং পার্শ্ব রেখার উপরের অংশে ও লেজে অসংখ্য ক্ষুদ্র গোলাকার ফোঁটা থাকে। লম্বায় এরা ৬০ থেকে ৭০ সেন্টিমিটার পর্যন্ত হয়ে থাকে। এই মাছটির শারীরিক সক্ষমতা বেশ।\n\nদেশি কামিলা (বৈজ্ঞানিক নাম: \"Congresox talabonoides\")",
+      "model_answer": "দুইবিভক্ত।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The answer matches the gold answer and is explicitly stated in the context.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer correctly states that the tail is দুইবিভক্ত, which matches both the gold answer and the context."
+    },
+    {
+      "sample_id": "SC-0035",
+      "item_id": "cd_0088",
+      "qualified_row_id": "dense_top5_C1:cd_0088",
+      "arm_id": "dense_top5_C1",
+      "config": "dense_top5_C1",
+      "category": "answerable",
+      "stratum": "non_C0_judge_supported_answered",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "বাংলা পঞ্জিকা অনুযায়ী ফাল্গুন মাসের ১৭ তারিখ বছর শেষ হতে কতগুলো দিন বাকি থাকে?",
+      "gold_answer": "৪৩ দিন",
+      "context_sent": "ফাল্গুন ১৭ বাংলা পঞ্জিকা অনুসারে ফাল্গুন মাসের ১৭ম এবং বছরের ৩২২তম দিন। বছর শেষ হতে ৪৩ দিন (অধিবর্ষে ৪৪ দিন) অবশিষ্ট রয়েছে।\n\nফাল্গুন ২১ বাংলা পঞ্জিকা অনুসারে ফাল্গুন মাসের ২১তম এবং বছরের ৩২৬তম দিন। বছর শেষ হতে ৩৯ দিন (অধিবর্ষে ৪০ দিন) অবশিষ্ট রয়েছে।\n\nফাল্গুন ১৫ বাংলা পঞ্জিকা অনুসারে ফাল্গুন মাসের ১৫তম এবং বছরের ৩২০ তম দিন। বছর শেষ হতে ৪৫ দিন (অধিবর্ষে ৪৬ দিন) অবশিষ্ট রয়েছে।\n\nফাল্গুন ২২ বাংলা পঞ্জিকা অনুসারে ফাল্গুন মাসের ২২তম এবং বছরের ৩২৭তম দিন। বছর শেষ হতে ৩৮ দিন (অধিবর্ষে ৩৯ দিন) অবশিষ্ট রয়েছে।\n\nফাল্গুন ৩১ বাংলা পঞ্জিকা অনুসারে কেবল মাত্র অধিবর্ষে ফাল্গুন মাসের ৩১তম এবং বছরের ৩৩৬তম দিন। বছর শেষ হতে ৩০ দিন অবশিষ্ট রয়েছে।",
+      "model_answer": "৪৩ দিন (অধিবর্ষে ৪৪ দিন)।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The answer gives the correct 43 days; the additional leap-year qualification is also consistent with the context.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer correctly states 43 days (44 in leap years) which matches the gold answer and is fully supported by the context."
+    },
+    {
+      "sample_id": "SC-0036",
+      "item_id": "A:282199#9:76",
+      "qualified_row_id": "M2_B512:A:282199#9:76",
+      "arm_id": "M2_B512",
+      "config": "M2_B512",
+      "category": "answerable",
+      "stratum": "non_C0_abstentions",
+      "actual_pool": "non_C0_abstentions",
+      "question": "এম্পায়ার স্টেট বিল্ডিংয়ের পর্যবেক্ষণ চূড়ায় বন্দুকধারী ব্যক্তিটি কত সালে আরোহণ করেছিল?",
+      "gold_answer": "১৯৯৭",
+      "context_sent": "এরফলে এম্পায়ার স্টেট বিল্ডিংয়ের উত্তরাংশে ৭৯ ও ৮০তম তলায় আঘাত হানে ও দুর্ঘটনার কবলে পড়ে।\n\nলস এলামোজ ন্যাশনাল ল্যাবরেটরিতে পরিচালক হিসেবে কর্মরত অবস্থায় ১৯৪৩ থেকে ১৯৪৫ সালের মধ্যে আণবিক বোমার উন্নয়নে কাজ করেছেন।\n\nশিকাগোতে অবস্থিত উইলিস টাওয়ার এবং ট্রাম্ফ ইন্টারন্যাশনাল হোটেল এন্ড টাওয়ারের পর বর্তমানে এম্পায়ার স্টেট বিল্ডিং মার্কিন যুক্তরাষ্ট্রের ৩য় বৃহত্তম উচ্চ ভবন।\n\nম্যানহাটনের দক্ষিণতম প্রান্তে লোয়ার ম্যানহাটন নামক এলাকাটিতে বিংশ শতাব্দীর প্রথমার্থে সরু সরু রাস্তার ওপরে ব্যবসায়িক কার্যালয় ধারণ করার জন্য কয়েক ডজন আকাশচুম্বী অট্টালিকা নির্মাণ করা হয়, যাদের মধ্যে আর্ট ডেকো ধাঁচের এম্পায়ার স্টেট বিল্ডিং (১৯৩১) ও ক্রাইসলার বিল্ডিং ভবন দুটি ছিল সবচেয়ে বেশি নজরকাড়া।\n\nতিনি ছিলেন খুব কমসংখ্যক বিজ্ঞানীদের একজন যিনি চোখ রক্ষা করে স্বশরীরে জুলাই, ১৯৪৫ সালে সংঘটিত নিউ মেক্সিকো অঙ্গরাজ্যের এলামোগোর্দো এলাকায় সফল ও পরীক্ষামূলকভাবে প্রথম আণবিক বোমা বিস্ফোরণের দৃশ্য দেখেন।\n\nদ্বিতীয় বিশ্বযুদ্ধ চলাকালীন এবং বিশ্বযুদ্ধোত্তর সময়কালে আমেরিকা, ব্রিটেন এবং কানাডার যৌথ অংশগ্রহণে পরমাণু বোমা গবেষণা কেন্দ্র নামে পরিচিত ম্যানহাটন প্রকল্প থেকে অনেক গুরুত্বপূর্ণ ও স্পর্শকাতর তথ্যাদি সোভিয়েত ইউনিয়নে পাচারের দায়ে ১৯৫০ সালে গ্রেফতার হন এবং সাজা ভোগ করেন।\n\n\"\n\n১৯৬৫ সালে, ইরানে নিযুক্ত ব্রিটিশ অ্যাম্বাসেডর, স্যার ডেনিস রাইট শিরাজ আসাদোল্লাহ ইউনিভার্সিটির আচার্য কর্তৃক আমন্ত্রিত হয়ে এই এরাম গার্ডেনের অগলিভি’র রাজকুমারী অ্যালেক্সান্দ্রা একটি অনুষ্ঠানে উপস্থিত থাকেন।",
+      "model_answer": "INSUFFICIENT_EVIDENCE",
+      "human_correct": "abstained",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "yes",
+      "human_reason": "The context does not provide the year of the armed person's climb; abstention is appropriate.",
+      "human_note": "",
+      "judge_correct": "abstained",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "yes",
+      "judge_reason": "The model abstained correctly because the context does not contain the year the gunman climbed the Empire State Building."
+    },
+    {
+      "sample_id": "SC-0037",
+      "item_id": "A:339009#5:52",
+      "qualified_row_id": "M2_B512:A:339009#5:52",
+      "arm_id": "M2_B512",
+      "config": "M2_B512",
+      "category": "answerable",
+      "stratum": "non_C0_answered_not_judge_supported",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "গর্ভাবস্থায় হেমোরয়েড রক্তনালী বর্ধিত হওয়ার কারণ কী?",
+      "gold_answer": "তলপেটের ওপর ভ্রূণ এর চাপ ও হরমোনের পরিবর্তন",
+      "context_sent": "গর্ভাবস্থায়, তলপেটের ওপর ভ্রূণ এর চাপ ও হরমোনের পরিবর্তনের ফলে হেমোরয়েড রক্তনালী বর্ধিত হয়।\n\nএকে গর্ভধারণ বলে। অন্যান্যগুলোর সাথে গর্ভাবস্থার জটিলতাসমূহের মধ্যে থাকতে পারে গর্ভকালীন উচ্চ রক্তচাপ, গর্ভকালীন ডায়াবেটিস, আয়রনের ঘাটতিজনিত রক্তশূন্যতা, এবং প্রবল বমির ভাব ও বমি। সাধারণ কারণের মধ্যে রয়েছে মাতৃত্বজনিত রক্তক্ষরণ, গর্ভপাতের জটিলতাসমূহ, গর্ভকালীন উচ্চ রক্তচাপ, মাতৃত্বজনিত সেপসিস, ও রোধক প্রসব।\n\nএই রক্ত নালীগুলো হেমোরয়ডাল প্লেক্সাস (হেমোরয়েডের জাল) হিসাবে পরিচিত।\n\nঅনেক গর্ভবতী মহিলাদের ভ্রূণ তাদের নিজেদের থেকে আলাদা একটি একটি রক্তের গ্রুপ বহন করে এবং মা, ভ্রূণের RBC সমূহের বিরুদ্ধে অ্যান্টিবডি গঠন করতে পারেন. কখনও কখনও এই মাতৃক অ্যান্টিবডি (এমনকি খুব কম পরিমানে)অমরা পার করে একটি অসুস্থতার হেমোলিটিক রোগ হতে পারে, যা ভ্রূণের RBC সমূহের, এর হিমলাইসিস সৃষ্টি করতে পারে যা IgG, একটি ছোট ইমিউনোগ্লোব্যুলিন, কখনও কখনও এইজন্য ভ্রূণ প্রাণঘাতী হয়; এইসব ক্ষেত্রে এটি hydrops fetalis বলা হয়।\n\nপেটের গর্ভাবস্থায় মানুষের মৃত্যুর অন্যান্য কারণের মধ্যে আছে রক্তাল্পতা, পালমোনারি এমবোলাস, কোয়াগুলোপ্যাথি, এবং সংক্রমণ।\n\nপ্রসবোত্তর রক্তপাত বা প্রসবকালীন হেমারেজ (পিপিএইচ) প্রায়শই শিশুর জন্মের প্রথম ২৪ ঘণ্টার মধ্যে ৫০০মিলিগ্রাম বা ১,০০০ মিলি রক্তক্ষয়ের সংজ্ঞা হিসাবে সংজ্ঞায়িত করা হয়।\n\nমল রক্ত দ্বারা আবৃত থাকতে পারে, যে অবস্থাকে হেমাটোকেজিয়া বলে।",
+      "model_answer": "তলপেটের ওপর ভ্রূণের চাপ ও হরমোনের পরিবর্তন।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The response matches the gold answer and is explicitly supported by the context.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer matches the gold answer and is fully supported by the context."
+    },
+    {
+      "sample_id": "SC-0038",
+      "item_id": "A:3849#22:88",
+      "qualified_row_id": "M1_B512:A:3849#22:88",
+      "arm_id": "M1_B512",
+      "config": "M1_B512",
+      "category": "answerable",
+      "stratum": "non_C0_abstentions",
+      "actual_pool": "non_C0_abstentions",
+      "question": "পয়লাব্রীজ থেকে কোন পাহাড় দেখা যায়?",
+      "gold_answer": "মেঘালয় পাহাড়",
+      "context_sent": "বলিভিrrrrয়ার পরিবেশে ব্যাপক বৈচিত্র রয়েছে। পশ্চিমের পাহাড়ী এলাকা আন্দেজ পর্বতমালায় অবস্থিত। এখানে বলিভীয় আলতিপ্লানো এলাকা রয়েছে। পূর্বের সমতলভূমিতে আমাজন বনাঞ্চল এর চিরহরিৎ (??) বৃক্ষরাজি রয়েছে। বলিভিয়ার সর্বোচ্চ পর্বতশিখর হলো নেভাদো সাজামা যার উচ্চতা ৬৫৪২ মিটার। টিটিকাকা হ্রদ বলিভিয়া ও পেরুর সীমান্তে অবস্থিত। পৃথিবীর বৃহত্তম লবনাক্ত ভূমি সালার দি উইয়ুনি বলিভ্যার দক্ষিণ-পশ্চিম অংশ অবস্থিত।\n\nসমগ্র উচ্চভূমি অঞ্চলটি দক্ষিণে বরাভূম উচ্চভূমি, পশ্চিমে পুরুলিয়া উচ্চভূমি এবং উত্তর-পূর্বে শুশুনিয়া উচ্চভূমিতে বিভক্ত হয়ে পড়েছে । সুবর্ণরেখা, কংসাবতী, দ্বারকেশ্বর, কোপাই, অজয়, দামোদর প্রভৃতি নদীগুলির ক্ষয় কাজের ফলে ক্ষয়প্রাপ্ত হয়ে বর্তমানে পশ্চিমবঙ্গের এই উচ্চভূমি অঞ্চলটি সমপ্রায় ভূমিতে পরিণত হয়েছে এবং অপেক্ষাকৃত কঠিন শিলা দ্বারা গঠিত এই উচ্চভূমির বাকি অংশগুলো এখানে সেখানে টিলার মতো ছোট ছোট পাহাড়ের আকারে দঁড়িয়ে আছে । এদের মধ্যে উল্লেখযোগ্য পাহাড় হল পুরুলিয়া জেলার অযোধ্যা, বাঘমুন্ডি ও পাঞ্চেৎ,  বাঁকুড়া জেলার বিহারীনাথ ও শুশুনিয়া, পশ্চিম মেদিনীপুরের বেলপাহাড়ি, বীরভূমের মামাভাগ্নে পাহাড়, মথুরাখালি প্রভৃতি । অযোধ্যা পাহাড়ের গোগরাবুরু পশ্চিমবঙ্গের মালভূমি অঞ্চলের সর্বোচ্চ শৃঙ্গ । গোগরাবুরু শৃঙ্গের উচ্চতা ৬৭৭ মি. ।\n\nপুন্ড্রবর্ধনের রাজধানী পুন্ড্রনগর (বর্তমান মহাস্থান) এবং অপর শহর কোটিবর্ষ (বর্তমান বানগড়)-এর মাঝামাঝি স্থানে অবস্থিত ছিল সোমপুর মহাবিহার। এর ধ্বংস",
+      "model_answer": "INSUFFICIENT_EVIDENCE",
+      "human_correct": "abstained",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "yes",
+      "human_reason": "The supplied context does not identify the Meghalaya Hills as visible from Poylabrij; abstention is appropriate.",
+      "human_note": "",
+      "judge_correct": "abstained",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "yes",
+      "judge_reason": "The model abstained correctly as the context does not contain the answer to the question."
+    },
+    {
+      "sample_id": "SC-0039",
+      "item_id": "cd_0168",
+      "qualified_row_id": "M1_B512:cd_0168",
+      "arm_id": "M1_B512",
+      "config": "M1_B512",
+      "category": "naturally_unanswerable",
+      "stratum": "non_C0_abstentions",
+      "actual_pool": "non_C0_abstentions",
+      "question": "তাহেরপুর শহরের প্রধান শিল্পকারখানা হিসেবে কোন পণ্যটি উৎপাদিত হয়?",
+      "gold_answer": "",
+      "context_sent": "রাজ্যের মধ্যে তৃতীয় বৃহত্তম শিল্পপ্রধান জেলা হল থানে। জেলায় ১৫৪৮টি বড় এবং মাঝারি ও ১৮,৪৮০টি ক্ষুদ্র শিল্প রয়েছে। এই শিল্পের প্রধান পণ্য হলো ওষুধ, টেক্সটাইল, আডেসিভ, প্লাস্টিক, রাবার, স্টিল, ফার্মাসিউটিক্যালস, ইঞ্জিনিয়ারিং, সার, ইলেকট্রনিক্স, কেমিক্যালস এবং লোহা ও ইস্পাত। থানা-বেলাপুর-কল্যাণ শিল্প বেল্ট অত্যন্ত আধুনিক শিল্প কেন্দ্র। উল্লাসনগর, অম্বরনাথ,ভিওয়ান্ডি,বদলাপুর, তারাপুর, পালগর, ভাসাই ও মুরবাদ অঞ্চলে প্রায় ৪০০০ টি শিল্প রয়েছে যা জেলার শিল্পোন্নতির সহায়ক । লোহা ও ইস্পাত শিল্প ও ধাতব পণ্যসহ বৈদ্যুতিক যন্ত্রপাতি ছাড়া মেশিন, যন্ত্রপাতি ও যন্ত্রাংশ প্রস্তুতকারী অংশগুলি হল জেলার সবচেয়ে বড় ও বৃহত্তম শিল্প প্রতিষ্ঠান এবং প্রাইম মুভার্স, বয়লার, রেফ্রিজারেটর, মেশিন টুলস, কম্পিউটিং এবং অ্যাকাউন্টিং যন্ত্রপাতি, খাদ্য ও টেক্সটাইল শিল্পের জন্য শিল্প যন্ত্রপাতি, রাসায়নিক, কাগজ এবং সিমেন্ট শিল্পের জন্য যন্ত্রপাতি। সার, উদ্ভিজ্জ এবং পশু তেল এবং ফ্যাট, রঙ, বার্নিশ এবং ল্যাক্ক এবং অন্যান্য বিবিধ রাসায়নিক দ্রব্য সহ মৌলিক শিল্প রাসায়নিক উৎপাদন জেলায় আরেকটি গুরুত্বপূর্ণ শিল্প। এই শিল্পগুলি প্রধানত ট্রান্স-থানে ক্রিক এবং বেলাপুর রোড শিল্প এলাকা কেন্দ্রিক। মাঝারি ও বৃহৎ শিল্প কারখানাগুলি রাসায়নিক এবং রাসায়নিক পণ্যগুলি হল ফাইজার, লুব্রিজল ইন্ডিয়া লিমিটেড, পলাইলফিন্স ইন্ডাস্ট্রিজ লিমিটেড, এনওসিআইএল, হেরিডিলিয়া কেমিক্যালস লিমিটেড, বিএসএফ (ইন্ডিয়া) লিমিটেড, স্টার কেমিক্যালস, ই",
+      "model_answer": "INSUFFICIENT_EVIDENCE",
+      "human_correct": "abstained",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "yes",
+      "human_reason": "Naturally unanswerable from the supplied context; it discusses Thane district, not Taherpur.",
+      "human_note": "",
+      "judge_correct": "abstained",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "yes",
+      "judge_reason": "The model abstained correctly because the context discusses Thane district, not Taherpur city, and gold answer is empty."
+    },
+    {
+      "sample_id": "SC-0040",
+      "item_id": "cd_0097",
+      "qualified_row_id": "M2_B512:cd_0097",
+      "arm_id": "M2_B512",
+      "config": "M2_B512",
+      "category": "answerable",
+      "stratum": "non_C0_abstentions",
+      "actual_pool": "non_C0_abstentions",
+      "question": "রুমেশ রত্নায়েকে কোন সালে শ্রীলঙ্কা জাতীয় ক্রিকেট দলের প্রধান কোচ হিসেবে দায়িত্ব গ্রহণ করেন?",
+      "gold_answer": "আগস্ট, ২০১১",
+      "context_sent": "খেলোয়াড়ী জীবন থেকে অবসর নেয়ার পর জুলাই, ২০০১ সালে শ্রীলঙ্কা জাতীয় ক্রিকেট দলের দলীয় ব্যবস্থাপক মনোনীত হন। মে, ২০০৭ তারিখে শ্রীলঙ্কা ক্রিকেট দলে সহকারী কোচের দায়িত্ব পান। আগস্ট, ২০১১ সালে জাতীয় দলের প্রধান কোচ মনোনীত হয়েছিলেন।\n\n১৯৮২ সালে ইংল্যান্ডে ন্যাশনাল ক্রিকেট অ্যাসোসিয়েশন কর্তৃক পরিচালিত অ্যাডভান্স কোচ হিসেবে উত্তীর্ণ হন। এরফলে শ্রীলঙ্কার জাতীয় কোচ হিসেবে আইসিসি’র পূর্ণাঙ্গ সদস্য লাভে ভূমিকা রাখেন।\n\nএরফলে বাংলাদেশ ক্রিকেট বোর্ড মে, ২০১৪ সালে শ্রীলঙ্কা ক্রিকেট দলের সাবেক অল-রাউন্ডার চণ্ডিকা হাথুরুসিংহাকে বাংলাদেশ দলের প্রধান কোচের জন্য নাম ঘোষণা করা হয়।\n\nশ্রীলঙ্কা ক্রিকেট দলকে নেতৃত্ব দিয়েছেন তিনি। শ্রীলঙ্কার ক্রিকেটের ইতিহাসে প্রথম টেস্টে দলের অধিনায়ক ছিলেন তিনি। শ্রীলঙ্কা ক্রিকেট দলের কোচের দায়িত্ব পান।\n\nবর্তমানে তিনি শ্রীলঙ্কা ক্রিকেটের ক্রিকেট ও কোচিং কমিটির প্রধানের দায়িত্বে রয়েছেন।\n\n২০০৫ সালে ভারত জাতীয় ক্রিকেট দলে দুই বছরের চুক্তিতে কোচ হন। রাজস্থান রয়্যালসের অ্যাকাডেমি কোচ হিসেবেও দায়িত্ব পালন করেছেন।\n\n৩০ ডিসেম্বর, ২০১৪ তারিখে জিম্বাবুয়ে ক্রিকেট কর্তৃক তাঁকে জাতীয় দলের প্রধান কোচের দায়িত্ব প্রদান করা হয়।\n\n১৯৯০-এর দশকে অধিকাংশ সময়ই শ্রীলঙ্কা জাতীয় ক্রিকেট দলকে নেতৃত্ব দিয়েছেন। তাঁর অধিনায়কত্বে শ্রীলঙ্কা ক্রিকেট দল ১৯৯৬ সালের ক্রিকেট বিশ্বকাপ শিরোপা জয় করে।\n\nউদ্বোধনী ব্যাটসম্যান হিসেবে তিনি শ্রীলঙ্কা ক্রিকেট দলে খেলেছেন। কানাডা ও সিঙ্গাপুর জাতীয় ক্রিকেট দলের কোচের দায়িত্ব পালন করেছেন। শ্রীলঙ্কা দলের অন্তর্বর্তীকালীন কোচ হিসেবে এপ্রিল, ২০১৪ সাল থেকে দায়িত্ব পালনের পর পরবর্তীতে সেপ্টেম্বর, ২০১৪ সালে তাকে জাতীয় দলের প্রধান কোচের মর্যাদা দেয়া হয়।",
+      "model_answer": "INSUFFICIENT_EVIDENCE",
+      "human_correct": "abstained",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "no",
+      "human_reason": "The context explicitly states that he was appointed national head coach in August 2011; the abstention was avoidable.",
+      "human_note": "",
+      "judge_correct": "abstained",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "no",
+      "judge_reason": "The context explicitly states Romesh Ratnayake became head coach in August 2011, making the model's abstention inappropriate."
+    },
+    {
+      "sample_id": "SC-0041",
+      "item_id": "cd_0121",
+      "qualified_row_id": "M1_B512:cd_0121",
+      "arm_id": "M1_B512",
+      "config": "M1_B512",
+      "category": "answerable",
+      "stratum": "non_C0_abstentions",
+      "actual_pool": "non_C0_abstentions",
+      "question": "আবদুর রশিদ তালুকদার ডিগ্রী কলেজে কী কী শিক্ষা শাখা চালু আছে?",
+      "gold_answer": "বিজ্ঞান, মানবিক ও ববস্যায় শিক্ষা বিষয়েসহ কারীগরী বিভাগ",
+      "context_sent": "কলেজটি জাতীয় বিশ্ববিদ্যালয়ের অন্তর্ভুক্ত। এ কলেজে সহ-শিক্ষা ব্যবস্থা রয়েছে। এটিতে বর্তমানে বিজ্ঞান, মানবিক ও ব্যবসায় শিক্ষা শাখায় একাদশ-দ্বাদশ শ্রেণীসহ ডিগ্রী (বিএ, বিএসএস, বিবিএস, বিএসসি) পর্যায়ে পড়াশোনার সুযোগও রয়েছে।\n\nবর্তমানে কলেজটিতে উচ্চমাধ্যমিক শ্রেণির পাশাপাশি জাতীয় বিশ্ববিদ্যালয়ের অধীনে ডিগ্রী কোর্স চালু রয়েছে। সম্প্রতি জাতীয় বিশ্ববিদ্যালয়ের অধিনে স্নাতক সম্মান কোর্স চালু করেছে কলেজটি। বর্তমানে গণিত, হিসাববিজ্ঞান, ব্যবস্থাপনা, রাষ্ট্রবিজ্ঞান, ইতিহাস বিষয়ের উপর স্নাতক সম্মান চালু রয়েছে৷ উচ্চ মাধ্যমিক শাখায় বিজ্ঞান, মানবিক ও ব্যবসায় শিক্ষা বিভাগ চালু রয়েছে।\n\nএখানে স্নাতক ও স্নাতকোত্তর পর্যায়ে পাঠদান করা হয়। স্নাতক পর্যায়ে ১১ টি ও স্নাতকোত্তর পর্যায়ে ৭ টি বিষয়ে ডিগ্রী প্রদান করা হয়ে থাকে। এখানে প্রশাসনিক বিজ্ঞান, আইন, কলা এবং বিজ্ঞান. কলেজ আছে।\n\n২০০২ সালে রাজশাহী শিক্ষা বোর্ড কর্তৃক বিজ্ঞান, ব্যবসায় শিক্ষা ও মানবিক বিভাগে মোট ১৪ টি বিষয়ে একাদশ ও দ্বাদশ শ্রেণীর শিক্ষাদানের অনুমতি পায় কলেজটি। তখন ছাত্রী ছিল মাত্র ৩০ জন ও শিক্ষক ছিলো মাত্র ৭ জন। তখন অধ্যক্ষ ছিলেন মোঃ আব্দুল আওয়াল ও পরে অধ্যক্ষ হোন মোছাঃ রোকসানা খানম। ২০০৪ সালে কলেজের প্রথম পাবলিক পরীক্ষায় ১৬ জন অংশগ্রহন করে ৭ জন কৃতকার্য হয়। তারপর আসতে আসতে বছর দশেকের মধ্যে ছাত্রীসংখ্যা বেড়ে ১,১২২ জন ও শিক্ষক/শিক্ষীকার সংখ্যা হয় ২৮ জন। ২০০৯ সালে জাতীয় বিশ্ববিদ্যালয়ের অধীনে ডিগ্রি কোর্স চালু করা হয় কলেজে\nতখন ২০১০-১১ শিক্ষাবর্ষে ৫৪ জন ছাত্রী ভর্তি হয়। বর্তমানে ডিগ্রি কোর্সে মোট ছাত্রীসংখ্যা ৪১৪ জন।\n\n১৮৭৭ সালে আবদুহ আলিম ডিগ্রি প্রাপ্ত হন এবং আল-আযহারে যুক্তি, ধর্মতত্ত",
+      "model_answer": "INSUFFICIENT_EVIDENCE",
+      "human_correct": "abstained",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "no",
+      "human_reason": "The context explicitly gives the science, humanities, and business-education streams; the model could have provided this supported partial answer.",
+      "human_note": "",
+      "judge_correct": "abstained",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "no",
+      "judge_reason": "The model abstained, but the context explicitly states that science, humanities, and business studies branches are available."
+    },
+    {
+      "sample_id": "SC-0042",
+      "item_id": "A:288471#0:1",
+      "qualified_row_id": "C0:A:288471#0:1",
+      "arm_id": "C0",
+      "config": "C0",
+      "category": "answerable",
+      "stratum": "C0",
+      "actual_pool": "C0",
+      "question": "এঞ্জেল শব্দটি কোন ভাষা থেকে এসেছে?",
+      "gold_answer": "গ্রীক",
+      "context_sent": "",
+      "model_answer": "এঞ্জেল শব্দটি গ্রিক ভাষা থেকে এসেছে।",
+      "human_correct": "yes",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The answer matches the gold answer; no context was supplied, so support cannot be assessed.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer correctly states that the word angel comes from Greek, matching the gold answer."
+    },
+    {
+      "sample_id": "SC-0043",
+      "item_id": "cd_0005",
+      "qualified_row_id": "M2_B512:cd_0005",
+      "arm_id": "M2_B512",
+      "config": "M2_B512",
+      "category": "answerable",
+      "stratum": "non_C0_judge_supported_answered",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "১৮৬২ সালে ইস্টার্ন বেঙ্গল রেলওয়ে কত ফুট প্রশস্ত ব্রড গেজ রেললাইন তৈরি করেছিল?",
+      "gold_answer": "৫ ফুট ৬ ইঞ্চি",
+      "context_sent": "১৮৬২ খ্রিষ্টাব্দে ইস্টার্ন বেঙ্গল রেলওয়ে শিয়ালদহ থেকে পার্ক সার্কাস পর্যন্ত ১,৬৭৬ মিমি (৫ ফুট ৬ ইঞ্চি) বিস্তৃত ব্রড গেজ রেলওয়ে নির্মাণ করেছিল।\n\n১৮৭৪ সাল থেকে ১৮৭৯ সালের মধ্যে নর্থ বেঙ্গল স্টেট রেলওয়ে নামে ব্রিটিশ সরকার একটি নতুন ২৫০ কিলোমিটার দীর্ঘ মিটারগেজ রেললাইন স্থাপন করে। ১৯২০ সালে রেলওয়ে ব্যবস্থাপনা আরও উন্নত করার লক্ষ্যে ময়মনসিংহ থেকে জগন্নাথগঞ্জ ঘাট পর্যন্ত ইস্টার্ন বেঙ্গল রেলওয়ে দ্বারা পরিচালিত ৮৮ কিলোমিটার বেসরকারি রেললাইন রাষ্ট্রীয়করণ করা হয়।\n\n১৮৬২ খ্রিষ্টাব্দে ইস্টার্ন বেঙ্গল রেলওয়ে শিয়ালদহ থেকে যাদবপুর পর্যন্ত ১,৬৭৬ মিমি (৫ ফুট ৬ ইঞ্চি) বিস্তৃত ব্রড গেজ রেলওয়ে নির্মাণ করেছিল।\n\n১৯১৮ সালের ১০ জুন, ৩১.৭৮ কিলোমিটার দীর্ঘ রূপসা–বাগেরহাট ন্যারোগেজ (২ ফুট ৬ ইঞ্চি) সেকশনটি একটি ব্রাঞ্চ লাইন কোম্পানির পক্ষে ইস্টার্ন বেঙ্গল রেলওয়ে চালু করে।\n\n১৮৬২ খ্রিষ্টাব্দে ইস্টার্ন বেঙ্গল রেলওয়ে শিয়ালদহ থেকে সোনারপুর পর্যন্ত ১,৬৭৬ মিমি (৫ ফুট ৬ ইঞ্চি) বিস্তৃত ব্রড গেজ রেলওয়ে নির্মাণ করেছিল।\n\nএই স্টেশন নির্মাণ করে ইস্টার্ন বেঙ্গল রেলওয়ে । ।\n\nএই রেলওয়ে স্টেশনটি ১৮৬৩-১৮৬৪ সালের মাঝে \"ইস্টার্ন বেঙ্গল রেলওয়ে\" তৈরি করে।\n\n১৮৬২ সালে ইস্টার্ন বেঙ্গল রেলওয়ের কলকাতা (শিয়ালদহ)-কুষ্টিয়া লাইনটি খুলে দেওয়া হয়।\n\n১৮৬২ সালে ইস্টার্ন বেঙ্গল রেলওয়ের কলকাতা (শিয়ালদহ)-কুষ্টিয়া লাইনটি খুলে দেওয়া হয়।",
+      "model_answer": "৫ ফুট ৬ ইঞ্চি।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The answer matches the gold answer and is explicitly supported by the context.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answered five feet six inches, which matches the gold answer and is supported by the context."
+    },
+    {
+      "sample_id": "SC-0044",
+      "item_id": "A:547304#17:106",
+      "qualified_row_id": "C0:A:547304#17:106",
+      "arm_id": "C0",
+      "config": "C0",
+      "category": "answerable",
+      "stratum": "C0",
+      "actual_pool": "C0",
+      "question": "ত্রিমাত্রিক স্বরধ্বনি কোনটি?",
+      "gold_answer": "uoi",
+      "context_sent": "",
+      "model_answer": "বাংলা ভাষায় ত্রিমাত্রিক স্বরধ্বনি নেই।",
+      "human_correct": "no",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The model says there is no such vowel in Bengali, which conflicts with the supplied gold answer uoi; no context was supplied.",
+      "human_note": "",
+      "judge_correct": "no",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer states that there is no trimataric vowel sound in Bengali, which contradicts the gold answer 'uoi'."
+    },
+    {
+      "sample_id": "SC-0045",
+      "item_id": "A:467702#0:82",
+      "qualified_row_id": "dense_top5_C1:A:467702#0:82",
+      "arm_id": "dense_top5_C1",
+      "config": "dense_top5_C1",
+      "category": "answerable",
+      "stratum": "non_C0_answered_not_judge_supported",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "রেবেকা কিউইন কত সালে জন্মগ্রহণ করেন?",
+      "gold_answer": "১৯৮৭",
+      "context_sent": "রেবেকা কিউইন (জন্ম ৩০ জানুয়ারি ১৯৮৭) হলেন একজন আইরিশ পেশাদারি কুস্তিগির। সে বর্তমানে ডাব্লিউডাব্লিউই এর সাথে চুক্তিবদ্ধ আছেন, সেখানে সে বেকি লিঞ্চ হিসেবে কুস্তি লড়েন। সে রেবেকা কনক হিসেবে স্বাধীনভাবে কুস্ত কর্মজীবন শুরু করেন।\nরেবেকা ২০০২ সালের জানুয়ারি মাসে ফেরগাল ডেভিট এবং পল ট্রেসির কাজ পেশাদারি কুস্তির প্রশিক্ষণ গ্রহণ শুরু করে। তার পাঁচ মাস পর তার অভিষেক শুরু হিয়। প্রথম দিকে রেবেকা আইয়ারল্যান্ডে কাজ শুরু করে এবং মাঝেমাঝে তার ভাইয়ের সাথে দল গঠন করে।\n\nরেবেকা সনি () (জন্ম: ১৮ মার্চ, ১৯৮৭) বুক সাঁতার বা ব্রেস্টস্ট্রোকে বিশেষজ্ঞ আমেরিকান সাঁতারু। তিনি এ পর্যন্ত অলিম্পিকে পাঁচটি পদক জয়লাভ করেছেন। বর্তমানে তিনি ১০০ মিটার ব্রেস্টস্ট্রোক এবং ২০০ মিটার ব্রেস্টস্ট্রোকে বিশ্বরেকর্ডের অধিকারী। অলিম্পিকের ইতিহাসে প্রথম নারী হিসেবে সাঁতারের ২০০ মিটার ব্রেস্টস্ট্রোকে ২ মিনিট ২০ সেকেন্ডের কম সময় নিয়েছেন তিনি। লন্ডনে অনুষ্ঠিত অলিম্পিক গেমসে তিনি মার্কিন যুক্তরাষ্ট্রের অলিম্পিক দলের সদস্যরূপে সাঁতার প্রতিযোগিতায় অংশগ্রহণ করছেন।\n\nরিচা গঙ্গোপাধ্যায় (জন্ম নামঃ অন্তরা রিচা গঙ্গোপাধ্যায়, জন্মঃ ২০ মার্চ ১৯৮৬)[1] একজন ভারতীয় চলচ্চিত্র অভিনেত্রী, মডেল এবং প্রাক্তন বিউটি কুইন। বিভিন্ন বাণিজ্যিক বিজ্ঞাপনে কাজের পর, ২০১০ সালে তেলেগু রাজনৈতিক সিনেমা “লিডার” –এ অভিনয়ের মাধ্যমে তার চলচ্চিত্র জগতে অভিষেক ঘটে। চলচ্চিত্রে তার অভিনয় শুরু করার পর থেকে তিনি অনেক বাণিজ্যিকভাবে সফল তেলেগু সিনেমায় অভিনয় করেছেন, যেমনঃ “মিরাপাক্কায়” এবং “মির্‌চী”। ২০১১ সালে তিনি প্রথমবারের মত তামিল সিনেমায় অভিনয় করেন, “মায়াক্কাম এন্না”, এই সিনেমায় তার অভিনয় অনেক ইতিবাচক মতামত অর্জন করে।\n\nরেইকো চিবা ওকাসিমায় জন্মগ্রহণ করেন। তিনি জাপানের ফুকুসিমা এলাকায় বড় হন।১৯৯১ সালে তিনি মডেল হিসেবে কর্মজীবন শুরু। ১৯৯২ সালে সুপার সেন্টাই সিরিজের \"ক্যোর্যো সেন্টাই জয়ুরেঞ্জার\" এ তিনি মেই/প্টেরা রেঞ্জার হিসেবে অভিনয় জীবন শুরু করেন।\n\nমাদ্রাজে গিয়ে প্রতিষ্ঠা লাভের চেয়েও কবি যে বিশেষ কাজটি করেছিলেন তা হচ্ছে এক শ্বেতাঙ্গিনীকে বিয়ে করা। মাদ্রাজে অবস্থানকালীন সময়ে তিনি রেবেকা ম্যাকটাভিশ নামক এক ইংরেজ যুবতীকে বিয়ে করেন। অরফান আস্যাইলাম স্কুলে পড়াতে শুরু করার পরই পরিচয় হয় তাঁর ভাবী স্ত্রী রেবেকার সাথে। বিয়ের এই প্রক্রিয়াটি অবশ্য খুব সহজ ছিল না। তাঁর বন্ধু গৌরি দাশকে লিখেছিলেন\"\"রেবেকাকে পেতে খুব ঝামেলা হয়েছিল, বুঝতেই তো পারছো তার(রেবেকা) সমস্ত শুভাকাঙ্ক্ষী এই বিয়ের বিরুদ্ধে ছিল\"\" তাদের বিয়ে সম্পাদন হয় ৩১ জুলাই ১৮৪৮ সালে। বিদেশে গিয়ে রোগ ভোগ করা, চাকরি জোটানো তারপর এই বিদেশিনীকে বিয়ে করা এই সবই হয়েছিল মাদ্রাজ পৌঁছানোর ছ' মাসের ভিতরে। \nকিন্তু তাদের এই দাম্পত্য জীবন বেশি দিন স্থায়ী ছিল না। তিনি ভেবেছিলেন বিয়ের পর তার প্রাণের রেবেকাকে সাথে নিয়ে সুখী হবেন। কিন্তু সুখ জিনিসটা বিধাতা হয়ত তাঁর কপালে লিখেন নি। সংসারের নানা ঝঞ্ঝাট, গোলমাল দেখা দিল। মাইকেলের একগুয়েমির কারণে স্ত্রীর মতের সাথে অমিল হতে লাগল। এর ফলে তিনি কয়েক বছরের মধ্যেই রেবেকার সাথে সম্পর্ক ত্যাগ করেন। রেবেকার গর্ভে মধুসূদনের দুই পুত্র ও দুই কন্যার জন্ম হয়।",
+      "model_answer": "১৯৮৭ সালে।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The birth year matches the gold answer and is supported by the context.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer correctly states 1987, which matches the gold answer and is supported by the context mentioning Rebecca Quin's birth year."
+    },
+    {
+      "sample_id": "SC-0046",
+      "item_id": "cd_0018",
+      "qualified_row_id": "dense_top5_C1:cd_0018",
+      "arm_id": "dense_top5_C1",
+      "config": "dense_top5_C1",
+      "category": "answerable",
+      "stratum": "non_C0_judge_supported_answered",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "এলিজাবেথ টেইলরের বাবার পেশা কী ছিল?",
+      "gold_answer": "ছবির ডিলার",
+      "context_sent": "টেইলরের জন্ম উত্তর-পশ্চিম লন্ডনের একটি অভিজাত এলাকায় - হ্যাম্পস্টেডে। তিনি ছিলেন তাঁর বাবা ফ্রান্সিস লেন টেইলর (১৮৯৭-১৯৬৮) ও মা সারা ভায়োলা ওয়ার্মব্রডের (১৮৯৫-১৯৯৪) ছোট মেয়ে। টেইলরের বড় ভাই হাওয়ার্ড টেইলর জন্মগ্রহণ করেন ১৯২৯ সালে। তাঁদের আমেরিকান মা-বাবা এসেছিলেন যুক্তরাষ্ট্রের আরাকানস সিটি থেকে। তাঁরা জন্মসূত্রে মার্কিনী হলেও বাস করতেন ইংল্যান্ডে। টেইলরের বাবা পেশায় ছিলেন একজন ছবির ডিলার এবং মা ছিলেন মঞ্চ অভিনেত্রী, মঞ্চে যাঁর নাম ছিলো সারা সদার্ন। যখন ফ্রান্সিস টেইলরের সাথে ১৯২৬ সালে নিউ ইয়র্ক সিটিতে সারার বিয়ে হয়, তারপর সারা মঞ্চকে বিদায় জানান।\n\nফেড্রিখ উইন্সল টেলর ১৮৫৬ সালে মার্কিন যুক্তরাষ্ট্রের ফিলাডেলফিয়া শহরে একটি নিম্ন মধ্যবিত্ত পরিবারে জন্মগ্রহণ করেন। টেইলরের পিতা ফ্র্যাংকলিন টেলর ছিলেন একজন প্রিন্সটন শিক্ষিত আইনজীবী।[6] টেলরের মাতা মিলি অ্যানেট টেলর ছিলেন একজন প্রদীপ্ত মৃত্যুদণ্ডবিলোপপন্থী এবং লুক্রেশিয়া মট এর সহকর্মীকে ছিলেন। তীক্ষ্ণ বুদ্ধিসম্পন্ন টেলর শিক্ষা জীবনে আইনজীবী হওয়ার ইচ্ছায় হার্ভার্ড বিশ্ববিদ্যালয়ে ভর্তি হলেও চোখের সমস্যা জনিত কারণে তাঁর পক্ষে লেখাপড়া চালিয়ে যাওয়া সম্ভব হয় নি। ফলে ১৮৭৫ সালে একটি খুদ্র নির্মাণ শিল্পে তিনি 'শিক্ষানবিশ নকশা প্রণেতা' হিসেবে কাজ শুরু করেন। এরপর ১৮৭৮ সালে তিনি 'মিডভেল ষ্টীল কোম্পানিতে' একজন যন্ত্র চালক হিসেবে যোগদান করেন। একই সঙ্গে নৈশকালীন পড়াশুনা করে তিনি ইঞ্জিনিয়ারিং ডিগ্রি অর্জন লাভ করেন।\n\nফেড্রিখ উইন্সল টেলর ১৮৫৬ সালে মার্কিন যুক্তরাষ্ট্রের ফিলাডেলফিয়া শহরে একটি নিম্ন মধ্যবিত্ত পরিবারে জন্মগ্রহণ করেন। টেইলরের পিতা ফ্র্যাংকলিন টেলর ছিলেন একজন প্রিন্সটন শিক্ষিত আইনজীবী। টেলরের মাতা মিলি অ্যানেট টেলর ছিলেন একজন প্রদীপ্ত মৃত্যুদণ্ডবিলোপপন্থী এবং লুক্রেশিয়া মট এর সহকর্মীকে ছিলেন। তীক্ষ্ণ বুদ্ধিসম্পন্ন টেলর শিক্ষা জীবনে আইনজীবী হওয়ার ইচ্ছায় হার্ভার্ড বিশ্ববিদ্যালয়ে ভর্তি হলেও চোখের সমস্যা জনিত কারণে তাঁর পক্ষে লেখাপড়া চালিয়ে যাওয়া সম্ভব হয় নি। ফলে ১৮৭৫ সালে একটি খুদ্র নির্মাণ শিল্পে তিনি 'শিক্ষানবিশ নকশা প্রণেতা' হিসেবে কাজ শুরু করেন। এরপর ১৮৭৮ সালে তিনি 'মিডভেল ষ্টীল কোম্পানিতে' একজন যন্ত্র চালক হিসেবে যোগদান করেন। একই সঙ্গে নৈশকালীন পড়াশুনা করে তিনি ইঞ্জিনিয়ারিং ডিগ্রি অর্জন লাভ করেন।\n\nফ্রেডারিক উইন্সলো টেলর (Frederic Winslow Taylor: 1856 ~ 1915) Scientific Management এর পিতা বলে স্বীকৃত। তিনি U.S.A তে জন্মগ্রহণ করেন। তিনি Midvale steel company তে একজন শ্রমিক হিসাবে যোগদান করেন এবং ৬ বছরের মধ্যে তার প্রধান প্রকৌশলী হন।\n\nআলেকজান্ডার গ্রাহাম বেল (৩রা মার্চ, ১৮৪৭ - ২রা আগস্ট, ১৯২২) প্রখ্যাত বিজ্ঞানী ও উদ্ভাবক। টেলিফোনের অন্যতম আবিষ্কারক হিসেবে তিনি সবচেয়ে পরিচিত। তাকে বোবাদের পিতা তথা দ্য ফাদার অফ দ্য ডিফ নামে ডাকা হতো। তার বাবা, দাদা এবং ভাই সবাই একক অভিনয় ও বক্তৃতার কাজে জড়িত ছিলেন এবং তার মা ও স্ত্রী উভয়েই ছিলেন বোবা। এ কারণেই বোবাদের জীবনযাত্রার মান উন্নয়নে তিনি অনেক গবেষণা করেছেন।[1] টেলিফোন উদ্ভাবনের আগে থেকেই তিনি শ্রবণ ও কথন সংশ্লিষ্ট গবেষণা নিয়োজিত ছিলেন। ১৮৭৬ সালে তাকেই টেলিফোনের প্রথম মার্কিন পেটেন্টের সম্মানে ভূষিত করা হয়।",
+      "model_answer": "ছবির ডিলার।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The answer matches the gold answer and is explicitly supported by the context.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model correctly stated that Elizabeth Taylor's father was an art dealer, which matches both the gold answer and the context."
+    },
+    {
+      "sample_id": "SC-0047",
+      "item_id": "A:523127#2:50",
+      "qualified_row_id": "dense_top5_C1:A:523127#2:50",
+      "arm_id": "dense_top5_C1",
+      "config": "dense_top5_C1",
+      "category": "answerable",
+      "stratum": "non_C0_judge_supported_answered",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "ষাঁড়দৌড়ের সুচনা কেন হয়েছিল?",
+      "gold_answer": "পরিবহনের সুবিধার জন্যেই",
+      "context_sent": "অতীতে বাংলাদেশে ষাঁড়ের লড়াই একটি প্রসিদ্ধ খেলারূপে প্রচলন ছিল। লড়াই করার জন্য ষাঁড় গরু আলাদাভাবে লালন পালন করা হতো। এর দ্বারা হাল চাষ বা অন্য কোন ধরণের কাজ করা হতো না। ষাঁড়টিকে মোটাতাজা করা হতো শুধু লড়াই করার জন্য। শুকনো মৌসুমে গ্রামের বাজারে ঢোল পিটিয়ে ষাঁড়ের লড়াই দেখার আমন্ত্রন জানানো হতো। মাঠে ষাঁড়ের মালিকগণ তাদের ষঁড়গুলোকে বিভিন্ন রঙিন কাপড়, ঘুংগুর, দোয়াল দিয়ে গেঁথে নিয়ে আসতেন। দুদিকে দুজন রশি দিয়ে বেঁধে নিয়ে এসে দুপক্ষের ষাঁড়কে ছেড়ে দিয়ে সবাই মিলে ঢাক ঢোল পিটিয়ে ও বিভিন্ন তালে তালে গান করত। এভাবে উপস্থিত সকল ষাঁড়ের মধ্যে যে ষাঁড়টি প্রথম স্থান পেত তাকে পুরস্কার দেয়া হতো। সে পুরস্কার গরুর গলায় বেঁধে বাজারে বাজারে দেখানো হতো। বর্তমানে এই শৌখিন প্রথা বিলুপ্তির পথে।\n\nস্পেনে গরু লালন পালন করা হতো মাঠে। সেখান থেকে ষাঁড়গুলোকে জবাই করার জন্য সন্ধ্যার আগে শহরে নিয়ে যেতে হতো। পরিবহনের সুবিধার জন্যেই এই ষাঁড়দৌড়ের সুচনা হয়। যুবক ছেলেরা সাহস করে ষাঁড়ের সামনে লাফিয়ে পড়ে দৌড় শুরু করতো। ষাঁড়গুলোও তাদেরকে অনুসরণ করে দৌড়াতে শুরু করতো। প্যামপ্লোনাসহ অনেক স্থানে ষাঁড়দৌড়ে ব্যবহৃত ষাঁড়কে একইদিনে ষাঁড়ের লড়াই বা বুলফাইটে ব্যবহার করা হয়।\n\n৮. সিদু-কানুকে ষড়যন্ত্র করে ধরিয়ে দেওয়া এবং হত্যার পরই স্তমিত হয়ে পড়ে বিদ্রোহ। এই ইতিহাসখ্যাত আন্দোলনে আদিবাসী সাঁওতাল নারীদের অংশগ্রহণ ছিলো অত্যন্ত স্বতস্ফূর্তভাবে। অধিকার আদায়ের আন্দোলনে আদিবাসী নারীরা ঘরের কোণে লুকিয়ে থাকেনি, তারাও হাতে অস্ত্র তুলে নিয়েছিলো। ২৩.৭. ১৮৫৫’র Hindu Intelligence পত্রিকাতে এক সাঁওতাল প্রধানের স্ত্রীকে তুলে নিয়ে যাওয়ার কথা কারণ হিসেবে উ্িল্লখিত হয়েছে। এ থেকে সাঁওতাল নারীদের উপর প্রচলিত নির্যাতন/সহিংসতার যেমন প্রমাণ মেলে; তেমিন এটি যে বিদ্রোহের পিছনে একটি কারণ ছিলো সেটিও বোঝা যায়।\n\n১৮৯৯ সালের ১৭ মে টেসলা কলোরাডোতে চলে আসেন সেখানে তিনি উচ্চ ভোল্টেজ ও উচ্চ স্পন্দন এর পরিক্ষা করেন।তার গবেষণার ছিল ফুতাডে এবং কিওলার কাছে।তিনি এই জায়গাটি পছন্দ করেছিলেন কারণ সেখানে পর্যায়ক্রমিক তড়িৎ শক্তির বণ্টনের ধাপগুলোর কাজ করা সহজ ছিল এবং সেখানে কাজের জন্য অতিরিক্ত কোন টাকা দিতে হত না।তিনি সাংবাদিকদের বলেন, তিনি তারবিহীন টেলিযোগাযোগ এর পরীক্ষা করছেন যার সংকেত প্যারিসের পিকের চূড়া থেকে সংগ্রহ করা হয়।\n১৮৯৯ সালের ১৫ জুনে তিনি কলোরাডো স্প্রিং এর পরীক্ষা শুরু করেন।তিনি প্রাথমিক আগুনের স্ফুলিঙ্গ ৫ ইঞ্চি পরিমাপ করেন এবং এটি খুব পুরু , গোলমালপূর্ণ শব্দ ছিল। টেসলা বায়ুমণ্ডলীয় তড়িৎ এর অনুসন্ধান করেন। তার গ্রাহক যন্ত্রের মাধ্যমে তিনি আলোর সংকেত পর্যবেক্ষণ করেন।তিনি স্থির তরঙ্গও প্রথম লক্ষ্য করেন।বিশাল দূরত্ব এবং প্রকৃতিতে আলোর ঝলকানি দেখে টেসলা বলেন যে, পৃথিবীর প্রতিধ্বনি স্পন্দন রয়েছে।তিনি কৃএিম বজ্রপাত তৈরি করেছিলেন (চার্জবিহীন এবং মিলিয়ন ভোল্ট,১৩৫ ফুট উপরে)।তাই বজ্রপাতের শব্দ ১৫ মাইল দূরে ক্রিপল কিক কলোরাডোতে ও শোনা যায়।মানুষ রাস্তায় হাটার সময় আগুনের স্ফুলিঙ্গ দেখেছিল। এই স্ফুলিঙ্গ যখন পানির পাইপে প্রবেশ করেছিল তখন থেকে কিছু কমে যেতে থাকে।সুইচ বন্ধ করার পরেও সেখানকার বাতিগুলো জ্বলছিল।মানুষ তাদের ধাতুর জুতার মধ্যে শক পাওয়ার পায় এবং স্থিতিশীল হয়ে পরে।সেখানকার প্রজাপতিগুলোর মধ্যেও তড়িৎ প্রবাহ শুরু হয় এবং পাখায় আগুন ধরে যায়।পরিখা চলাকালীন তিনি কিছু ভুল করেন যার ফলে বিদ্যুৎ বিভ্রাট হয়।১৯১৭ সালের অগাস্ট মাসে তিনিএর কারণ ব্যাখ্যা করেন। তিনি বলেন যে,সেখানে ১০০ কিলোওয়াট শক্তির উচ্চ স্পন্দন তৈরি হয় যার ফলে ৬ মাইল দূরে একটি বাসায় আগুন ধরে যায়।এর ফলে আর উচ্চ স্পন্দন এর সৃষ্টি হয় তড়িৎ উৎপাদন করে এবং চারিদিকে ছড়িয়ে পরে।\nতিনি তার গবেষণাগারে কাজ করার সময় মাঝে মাঝে শব্দ পেতেন যা তিনি ধারনা করতেন অন্ন কোন গ্রহ থেকে আসছে। ১৮৯৯ সালে তিনি এসব উল্লেখ করে একটি চিঠি জুলিয়ান হাওতনের কাছে পাঠান।১৯০০ সালের ডিসেম্বর মাসে তিনি আরও একটি গবেষণার তথ্য নিয়ে একটি চিঠি রেড ক্রস সোসাইটিতে পাঠান।তিনি উল্লেখ করেন যে, তিনি শব্দ শুনতে পেয়েছিলেন।সাংবাদিকগণ তার কথা শুনে বলেছিল যে,এটি মঙ্গল গ্রহ থেকে আসতে পারে।১৯০১ সালের ৯ ফেব্রুয়ারি কলিকার সাপ্তাহিক অনুছেদ টকিং উইথ প্ল্যানেট এ তিনি বলেন যে, তিনি ধিরে শান্তভাবে একটি শব্দ পেয়েছেন যা মঙ্গল,বুধ অথবা ভেনাস থেকে আসতে পারে। এরপর সবাই একটি সিধান্তে আসে যে, ১৮৯৯ সালে মার্কনি ইউরোপীয় গবেষণায় (এস-------)কিছু শব্দ পেয়েছিল যা কলোরাডো গবেষণার তারহীন মাধ্যমে আবারও পাওয়া যায়।১৮৯৯ সালে জন জেকব এস্তর এই পরীক্ষার উন্নতি এবং উদ্ভাবনের জন্য তাকে ১০০০,০০০ ডলার দেন।তিনি সব টাকা এই প্রকল্পে ব্যবহার করেন।১৯০০ সালের ৭ জানুয়ারি তিনি কলোরাডো স্প্রিং গবেষণা বাদ দেন। ১৯০৪ সালে তার গবেষণাগার নষ্ট হয়ে যায় এবং ২ বছর পর বিক্রি করে দেয়া হয়।তিনি কলোরাডো স্প্রিং তৈরি করেছিলেন তারবিহীন টেলিযোগাযোগ মাধ্যমে যা ওয়েরডেন ক্লিফ নামে পরিচিত।\n\n৫। পূর্ব পাড় থেকে সুজাকে তাড়িয়ে দিলেন মীর জুমলা\nপালাতে থাকা সুজাপন্থী সেনানায়ক খ্বোয়াজা মিশকি শত্রুপক্ষের হাত থেকে সমধের বড় চর রক্ষার জন্য ঘাঁটি গেড়ে বসলেন। চারদিকে জলে ঘিরে থাকা এই চরটি মোটেই সুরক্ষিত নয়। অথচ এই চরটি সুজার বিরুদ্ধে আসা আক্রমণকারীদের আক্রমণ রোখার শেষতম স্থল। এটি হারানোর অর্থই হল তাণ্ডার উদ্দেশ্যে দাউদের অভিযানের রাস্তা খুলে দেওয়া এবং সেখানে রাখা সম্পদ এবং সুজার পরিবারের নিরাপত্তা বিঘ্নিত করা। উদ্বিগ্ন হয়ে সুজা যুদ্ধ সমিতির বৈঠক ডাকলেন। মিশকির হাত শক্ত করতে চরে বাহিনী পাঠানোর অর্থ বর্তমান যুদ্ধ এলাকায় যুদ্ধদক্ষ সেনা হারানো এবং মীর জুমলার হাতে নিশ্চিত পরাজয় বরণ। তাই সেই মুহূর্তে মীর জুমলার প্রতি সরাসরি আক্রমন না করে ঠিক হল সৈন্য নিয়ে সুজা মালদার উদ্দেশ্যে রওনা হবেন, সমধের সুরক্ষা নিশ্চিত করে দাউদের অভিযান রুখবেন। দীর্ঘকালীন দৃষ্টিতে আন্দাজ করা হল, বর্ষা কালে পূর্ব পাড়ের নিরাপত্তা বিঘ্নিত হবে না এবং বর্ষার শেষের আগেই তিনি ফিরে এসে আবার সম্রাটের বাহিনীর মহড়া নিতে পারবেন। শাহজাদার পরামর্শে তার অবর্তমানে সুজা তার বাহিনীর পিছনের অংশটা হাতির বাহিনীর দ্বারা সুরক্ষিত করার পরিকল্পনা করলেন এই হুঁশিয়ারি দিয়েই, যারা পালাবার কথা ভাববে তাদের পরিবারকে মেরে ফেলা হবে এবং পারিবারিক সম্পত্তি কেড়ে নেওয়া হবে। শত্রু যদি এগিয়ে আসে তাহলে কামান দিয়ে তাদের আগ্রগমণ রোধ করা হবে। ২৬ ডিসেম্বরের নসিপুরে গিয়ে সুজা ভাগীরথী পার হলেন তাণ্ডার পথে যেতে সুতি পার হলেন।",
+      "model_answer": "পরিবহনের সুবিধার জন্য।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The response preserves the meaning of the gold answer and is supported by the context.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer correctly matches the gold answer and is fully supported by the provided context."
+    },
+    {
+      "sample_id": "SC-0048",
+      "item_id": "cd_0156",
+      "qualified_row_id": "dense_top5_C1:cd_0156",
+      "arm_id": "dense_top5_C1",
+      "config": "dense_top5_C1",
+      "category": "naturally_unanswerable",
+      "stratum": "non_C0_abstentions",
+      "actual_pool": "non_C0_abstentions",
+      "question": "ফক্স মুভিজ প্রিমিয়াম চ্যানেলটি সম্প্রচারের জন্য কীভাবে প্রযুক্তিগত সংকেত ব্যবহার করে?",
+      "gold_answer": "",
+      "context_sent": "বিভিন্ন স্বীকৃতির জন্য বিভিন্ন কম্পিউটিং প্ল্যাটফর্ম এবং ডিভাইসগুলির জন্য বায়োমেট্রিক প্রমাণীকরণের একটি ফর্ম হিসাবে লভ্য করা হয়েছে; অ্যান্ড্রয়েড 4.0 \"আইসক্রিম স্যান্ডউইচ\" একটি স্মার্টফোনের সামনে ক্যামেরা ব্যবহার করে মুখের স্বীকৃতি যোগ করে আনলক করার একটি উপায় তৈরি করা হয়, মাইক্রোসফট তার কিনেক্ট আনুষঙ্গিক মাধ্যমে তার এক্সবক্স ৩৬০ ভিডিও গেম কনসোল মুখ সনাক্তকরণ স্বাক্ষর চালু করে, পাশাপাশি উইন্ডোজ ১০-এর মাধ্যমে তার 'উইন্ডোজ হ্যালো' প্ল্যাটফর্ম (যা একটি ইনফ্রারেড-আলোকিত ক্যামেরা প্রয়োজন)। অ্যাপল এর আইফোন এক্স স্মার্টফোন তার \"ফেস আইডি\" প্ল্যাটফর্মের সাথে পণ্য লাইনের মুখগত স্বীকৃতি চালু করেছে, যা একটি ইনফ্রারেড আলোকসজ্জা পদ্ধতি ব্যবহার করে কাজ করে।\n\nবিশ্বের বিভিন্ন দেশে ডিজিটাল টেলিভিশনে সম্প্রচারের ফরম্যাট হিসেবে এমপেগ-২ বহুল ব্যবহৃত হচ্ছে। এর মাধ্যমে ভূ-সম্প্রচার, তারের মাধ্যমে সম্প্রচার এবং ভূ-উপগ্রহের মাধ্যমে টেলিভিশন সম্প্রচার করা যাচ্ছে। ডিভিডি এবং এ ধরনের অন্যান্য মাধ্যমে চলচ্চিত্র সংরক্ষণের ফরম্যাট হিসেবেও এটি ব্যবহৃত হয়। এই ফরম্যাটের মাধ্যমে চলচ্চিত্র এবং অডিও তথ্য ছাড়াও অন্যান্য তথ্য যেমন, লেখা (টেক্সট), টেলিভিশনের অনুষ্ঠানসূচী প্রভৃতি পাঠানো যায়। টিভি স্টেশন, টিভি রিসিভার, ডিভিডি প্লেয়ার এবং অন্যান্য যন্ত্রপাতি এই মানকে কেন্দ্র করে প্রস্তুত করা হয়েছে। মুভিং পিকচার্স এক্সপার্ট গ্রুপের প্রকাশিত দ্বিতীয় ফরম্যাট যা আন্তর্জাতিকভাবে (ISO/IEC ১৩৮১৮) গৃহীত হয়েছে। । এমপেগ-২ এর ১ ও ২ অংশগুলো ITU-T এর সাথে যৌথভাবে প্রণয়ণ করা হয়েছে।\n\n900 MHz, 2.4 GHz এবং 5.8 GHz এ তথাকথিত \"আবর্জনা ব্যান্ড\", ইতিমধ্যেই ডিভাইসের জন্য বরাদ্দ করা হয়েছিল যা যোগাযোগের পরিবর্তে অন্য কোন উদ্দেশ্যে রেডিও-ফ্রিকোয়েন্সি শক্তি সহজেই ব্যবহার করতে সক্ষম: উদাহরণস্বরূপ, মাইক্রোওয়েভ ওভেন এর কথা বলা যায় যা খাদ্যের তাপ উৎপাদনের জন্য রেডিও তরঙ্গ ব্যবহার করা হয়। এফসিসি যোগাযোগের উদ্দেশ্যেও ব্যান্ডগুলি সহজলভ্য করে দিয়েছে, এই ব্যান্ডগুলির সাহায্যে যেকোনো ডিভাইস রেডিও তরঙ্গ ব্যবহার করা যেতে পারে। তারা \"স্প্রেড স্পেকট্রাম\" প্রযুক্তিটি ব্যবহার করেছিল, যা মূলত সামরিক ব্যবহারের জন্য উন্নত করা হয়েছিল, যা একটি একক ও সুনির্দিষ্ট সংজ্ঞায়িত ফ্রিকোয়েন্সি প্রেরণ করার মাধ্যমে সাধারণ পদ্ধতির বিপরীতে ফ্রিকোয়েন্সির বিস্তৃত পরিসরে একটি রেডিও সংকেত ছড়িয়ে দেয়। এই সংকেতটি ইন্টারসেপ্টের জন্য কঠিন কিন্তু ইন্টারফেয়ারেন্স জন্য কম সহজ করে তোলে।\n\nএফএম রেডিও সম্প্রচারে ফ্রিকোয়েন্সি মড্যুলেশন বহুল ব্যবহৃত হয়। এছাড়া টেলিমেট্রি, রাডার, সিজমিক অনুমান এবং ইইজি এর মাধ্যমে নবজাতক এর অবস্থা পর্যবেক্ষণের কাজেও এটি ব্যবহার করা হয়। দ্বি-পথ রেডিও সিস্টেমে, সংগীত সংশ্লেষণ, এবং কিছু ভিডিও আদান প্রদানেও এফএমের ব্যবহার আছে। বেতার আদান-প্রদানের ক্ষেত্রে এর সুবিধা হল সিগনাল ও নয়েজের অনুপাত বেশী হওয়ায় সম-ক্ষমতার অ্যাম্প্লিচ্যুড মড্যুলেশন এর চেয়ে রেডিও ফ্রিকোয়েন্সি ইন্টারফেয়ারেন্স উপেক্ষা করার ক্ষমতা বেশী হয়। এ কারণে সঙ্গীত সম্প্রচারে এফএম রেডিও ব্যবহৃত হয়।\n\nঅ্যাডোবি প্রিমিয়ার চলমান ছবি বা চলচ্চিত্র সম্পাদনার জন্য ব্যবহৃত অ্যাডোবি কোম্পানির তৈরি জনপ্রিয় সফটওয়্যার। এই সফটওয়্যার দিয়ে আলাদা আলাদাভাবে ধারণকৃত শব্দ, চলচ্চিত্র, স্থিরচিত্র, সবকিছুকে একত্রিত করে টিভি বা বিভিন্ন মাধ্যমের জন্য উপযুক্ত করে প্রকাশ করা যায়। এই সফটওয়্যার এর মাধ্যমে অাপনি উন্নত থেকে অারও উন্নতমানের চলচ্চিত্র সম্পাদনা করতে পারেন তারই সাথে ডিজিটাল ইন্টারমিডিয়েট বা color correction এবং color grading করতে পারেন তার কারন এতে নানান LUT লুক অাপ টেবেল রয়েছে যার সাহায্যে অাপনি অাপনার চলচ্চিত্রের color correction করতে পারবেন।",
+      "model_answer": "INSUFFICIENT_EVIDENCE",
+      "human_correct": "abstained",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "yes",
+      "human_reason": "Naturally unanswerable from the supplied context; the context does not specify the Fox Movies Premium transmission method.",
+      "human_note": "",
+      "judge_correct": "abstained",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "yes",
+      "judge_reason": "The model abstained correctly because the context does not contain any information about the Fox Movies Premium channel."
+    },
+    {
+      "sample_id": "SC-0049",
+      "item_id": "A:566480#0:30",
+      "qualified_row_id": "M1_B512:A:566480#0:30",
+      "arm_id": "M1_B512",
+      "config": "M1_B512",
+      "category": "answerable",
+      "stratum": "non_C0_judge_supported_answered",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "হিন্দ বিনতে আওফ কার শাশুড়ি ছিলেন?",
+      "gold_answer": "হযরত মুহাম্মাদ সা.",
+      "context_sent": "হিন্দ বিনতে আওফ ছিলেন হযরত মুহাম্মাদ সা. এর শাশুড়ি, এবং তাঁর সন্তান-সন্ততি ও বংশধরে অনেক বিখ্যাত সাহাবি জন্ম নিয়েছিলেন।\n\nতার পিতা আল-হারিস ইবনে হাজন ছিলেন মক্কা নগরীর হিলাল উপজাতিদের একজন। তার মাতা হিন্দ বিনতে আউফ ছিলেন ইয়েমে্নের হিমার নামক উপজাতিদের একজন। তার আপন বড় বোনের নাম ছিল লুবাবা বিনতে আল-হারিস। তার পিতৃ পক্ষের বোনেরা ছিলেন লায়লা, হাযায়লা আর আজ্জা। তার মাতৃ পক্ষের সহোদররা ছিলেন মাহমিইয়্যা ইবনে যাজী আল-জুবাইদী, আসমা বিনতে উমায়্যা (আবু বকর-এর স্ত্রী), সালমা বিনতে উমায়্যা (হামযা ইবনে আব্দুল্লাহ আল-মুত্তালিব এর স্ত্রী) এবং আওন ইবনে উমায়্যাস। ইবনে কাসির উল্ল্যেখ করেছেন, জয়নব বিনতে খুজাইমা (মুহাম্মাদ-এর স্ত্রী) ছিলেন তার আরেক বোন।\n\nতত্কালীন আরবের রীতি ছিল যে তারা মরুভূমির মুক্ত আবহাওয়ায় বেড়ে উঠার মাধ্যমে সন্তানদের সুস্থ দেহ এবং সুঠাম গড়ন তৈরির জন্য জন্মের পরপরই দুধ পান করানোর কাজে নিয়োজিত বেদুইন মহিলাদের কাছে দিয়ে দিতেন এবং নির্দিষ্ট সময় পর আবার ফেরত নিতেন। এর আরেকটি কারণ ছিল বিশুদ্ধ আরবি ভাষা শিক্ষা করা। এই রীতি অনুসারে মোহাম্মদকেও হালিমা বিনতে আবু জুয়াইবের (অপর নাম হালিমা সাদিয়া) হাতে দিয়ে দেয়া হয়। এই নারী ছিলেন বনু সা'দ ইবনে বকর গোত্রের (হাওয়াযেন গোত্র) অন্তর্ভুক্ত। তার স্বামীর নাম ছিলো হারেস ইবনে আবদুল ওযযা আর ডাক নাম আবু কাবশা, যিনি একই গোত্রের লোক ছিলেন। মুহাম্মাদের নবুয়্যত লাভের পর তিনি মক্কায় এসে ইসলাম গ্রহণ করেন। হালিমার এক পু",
+      "model_answer": "হযরত মুহাম্মাদ (সা.)-এর।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The answer matches the gold answer and is explicitly supported by the context.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model accurately states that Hind bint Awf was the mother-in-law of Prophet Muhammad, which matches both the gold answer and the context."
+    },
+    {
+      "sample_id": "SC-0050",
+      "item_id": "cd_0083",
+      "qualified_row_id": "M1_B512:cd_0083",
+      "arm_id": "M1_B512",
+      "config": "M1_B512",
+      "category": "answerable",
+      "stratum": "non_C0_judge_supported_answered",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "সিলেট নগরী থেকে কত দূরত্বে টিলাগড় ইকোপার্ক অবস্থিত?",
+      "gold_answer": "৮ কিলোমিটার",
+      "context_sent": "সিলেট নগরীর উত্তর-পূর্ব কোণে শহর থেকে মাত্র ৮ কিলোমিটার দূরে ইকোপার্কটির অবস্থান। শহরের পূর্ব দিকে সিলেট কৃষি বিশ্ববিদ্যালয় এবং সিলেট প্রকৌশল কলেজের কাছে অবস্থিত একটি রিজার্ভ ফরেস্টে টিলাগড় ইকোপার্ক অবস্থিত।\n\nঢাকা থেকে মধুটিলা ইকোপার্কের দূরত্ব প্রায় ২০০ কিলোমিটার। ইহা নালিতাবাড়ী উপজেলার সীমান্তবর্তী ইউনিয়ন পোড়াগাও এ অবস্থিত\n\nমৌলভীবাজার জেলার সীমান্তবর্তী থানা বড়লেখার ৮ নম্বর দক্ষিণভাগ ইউনিয়নের অধীন গৌরনগর মৌজার অন্তর্গত পাথারিয়া পাহাড়ের গায়ে এই মাধবকুণ্ড জলপ্রপাতের স্রোতধারা বহমান এবং এই পাহাড় থেকে পতনশীল। মাধবকুণ্ড জলপ্রপাতকে ঘিরেই এই ইকোপার্কটি গড়ে ওঠে। এই পাথারিয়া পাহাড়, সিলেট সদর থেকে ৭২ কিলোমিটার, মৌলভীবাজার জেলা থেকে ৭০ কিলোমিটার, কুলাউড়া রেলওয়ে জংশন থেকে ৩২ কিলোমিটার এবং কাঁঠালতলী থেকে ৮ কিলোমিটার দূরত্বে অবস্থিত।\n\nচট্টগ্রামের সীতাকুণ্ড উপজেলার চন্দ্রনাথ রির্জাভ ফরেস্ট ব্লকের চিরসবুজ বনাঞ্চল সমৃদ্ধ সীতাকুণ্ড ইকোপার্কে সহস্রধারা ঝর্ণাটি অবস্থিত। ইকোপার্কটি চট্টগ্রাম শহর থেকে ৩৫ কি.মি. উত্তরে ঢাকা-চট্টগ্রাম মহাসড়ক এবং রেলপথের পূর্ব পাশে অবস্থিত। বর্ষাকাল ব্যতীত বছরের অন্যান্য সময় এই ঝর্ণায় পানি কম থাকে। ইকোপার্কের মূল গেট থেকে ইটবিছানো পথ ধরে পাঁচ কিলোমিটার গেলে ঝর্ণাটির দেখা মেলে। ঝর্ণাটির খুব কাছে সুপ্তধারা ঝর্ণা নামে আরেকটি ঝর্ণা আছে।\n\nউপজেলার ডাইংপাড়া মোড় থেকে মাত্র ৩ কিলোমিটার পূর্ব দিকে গোদাগাড়ী-আমনুরা সড়কের পার্শ",
+      "model_answer": "৮ কিলোমিটার।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The distance matches the gold answer and is explicitly supported by the context.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answered 8 kilometers, which matches both the gold answer and the context."
+    },
+    {
+      "sample_id": "SC-0051",
+      "item_id": "cd_0106",
+      "qualified_row_id": "C0:cd_0106",
+      "arm_id": "C0",
+      "config": "C0",
+      "category": "answerable",
+      "stratum": "C0",
+      "actual_pool": "C0",
+      "question": "বাংলাদেশের কোন উপজেলায় ধনভাণ্ডার ঢিবি নামক প্রত্নতাত্ত্বিক স্থাপনাটি অবস্থিত?",
+      "gold_answer": "শিবগঞ্জ",
+      "context_sent": "",
+      "model_answer": "বগুড়া জেলার শিবগঞ্জ উপজেলায়।",
+      "human_correct": "yes",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The answer matches the gold answer; no context was supplied, so support cannot be assessed.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer correctly identifies Shibganj, matching the gold answer, and context is NO CONTEXT."
+    },
+    {
+      "sample_id": "SC-0052",
+      "item_id": "A:384588#4:198",
+      "qualified_row_id": "M1_B512:A:384588#4:198",
+      "arm_id": "M1_B512",
+      "config": "M1_B512",
+      "category": "answerable",
+      "stratum": "non_C0_abstentions",
+      "actual_pool": "non_C0_abstentions",
+      "question": "মসজিদে প্রবেশের পূর্বে কে জুতা খুলে প্রবেশ করেছিলেন?",
+      "gold_answer": "মিসেস মুর",
+      "context_sent": "মসজিদটির প্রবেশদ্বারে পূর্ব দিক হতে চৌদ্দটি সিঁড়ির ধাপ রয়েছে, নওয়াব মুর্শিদ কুলি খাঁন এ সিঁড়িগুলোর নিচে মুর্শিদ কুলি খাঁন এর সমাধি অবস্থিত । এটি নবাব মুর্শিদকুলি খাঁন এর ইচ্ছা অনুসারে করা হয়, যিনি তার জীবনে কৃত পাপকর্মের জন্য অনুতপ্ত ছিলেন এবং এটি তার নিরহঙ্কারতার প্রকাশ । তিনি এমন এক স্থানে সমাহিত হতে চেয়েছিলেন, যেখানে তিনি মসজিদে প্রবেশকারী পূন্যবান লোকেদের পায়ের নিচে নিষ্পিষ্ট হবেন এবং তাদের পদস্পর্শ পাবেন ।\n\nবাহ্‌রে-মুহীত, রূহুল-মা'আনী ইত্যাদি গ্রন্থে আছে, হযরত মূসা (আঃ) এই গায়বী আওয়াজ চতুর্দিক থেকে সমভাবে শ্রবণ করেন। তার কোন দিক নির্দিষ্ট ছিল না। শুনেছেনও অপরূপ ভঙ্গিতে; শুধু কানে নয়, সমস্ত অঙ্গ- প্রত্যঙ্গ দ্বারা শুনেছেন। এটা ছিল একটা মু'জেযার মতই। আওয়াজের সারমর্ম ছিল এই যে, যে বস্তুকে তুমি আগুন মনে করছ, তা আগুন নয়- আল্লাহ্‌ তাআলার জ্যোতি। এতে বলা হয়, আমিই তোমার পালনকর্তা। রূহুল-মা'আনী\nমুসনাদে বরাতে ওয়াহাবের রেওয়ায়েতে বর্ণিত রয়েছে যে, মূসা (আঃ)-কে যখন 'ইয়া মূসা' শব্দ প্রয়োগে আওয়াজ দেয়া হয়, তখন তিনি 'লাব্বায়েক'\n(হাজির আছি) বলে জওয়াব দেন এবং বলেন যে, আমি আওয়াজ শুনছি। কিন্তু কোথা থেকে আওয়াজ দিচ্ছেন, তা জানি না। আপনি কোথায় আছেন? উত্তরে বলা হলঃ আমি তোমার উপরে, সামনে, পশ্চাতে ও তোমার সাথে আছি। অতঃপর মূসা (আঃ) আরয করলেনঃ আমি স্বয়ং আপনার কালাম শুনেছি, না আপনার প্রেরিত কোন ফেরেশতার কথা শুনেছি? জওয়াব হলঃ আমি নিজেই তোমার সাথে কথা বল",
+      "model_answer": "INSUFFICIENT_EVIDENCE",
+      "human_correct": "abstained",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "yes",
+      "human_reason": "The supplied context does not mention Mrs. Moore removing her shoes; abstention is appropriate.",
+      "human_note": "",
+      "judge_correct": "abstained",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "yes",
+      "judge_reason": "The model abstained correctly because the context does not contain the answer to the question."
+    },
+    {
+      "sample_id": "SC-0053",
+      "item_id": "A:1186#4:151",
+      "qualified_row_id": "M2_B512:A:1186#4:151",
+      "arm_id": "M2_B512",
+      "config": "M2_B512",
+      "category": "answerable",
+      "stratum": "non_C0_answered_not_judge_supported",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "ব্রুনাইয়ের সরকারী ভাষা কোনটি?",
+      "gold_answer": "মালাই",
+      "context_sent": "মালয় ভাষা ও ইংরেজি ভাষা ব্রুনাইয়ের সরকারি ভাষা। ব্রুনাইয়ের অর্ধেকেরও বেশি লোকের মাতৃভাষা মালয় ভাষা।\n\nফরাসি ভাষা ও রুন্ডি ভাষা (কিরুন্ডি বা উরুন্ডি নামেও পরিচিত) বুরুন্ডির সরকারি ভাষা।\n\nব্রুনাইয়ের সংস্কৃতি দৃঢ়ভাবে মালে সংস্কৃতির এবং ইসলামী ধর্ম দ্বারা প্রভাবিত হয়. সংস্কৃতি দেশের ডেমোগ্রাফিক মেকআপ দ্বারা প্রভাবিত হয়. জনসংখ্যার দুই-তৃতীয়াংশ মালে হয়, এবং বাকি চীনা, ভারতীয় ও যেমন ডায়াকস, দুসুন্স এবং কেদাযান্স যেমন আদিবাসী মালয় নিয়ে গঠিত যদিও স্টান্ডার্ট, মালাই ব্রুনাইয়ের সরকারী ভাষা, যেমন ব্রুনেই মালয় ও ইংরেজি ভাষায় আরো সাধারণভাবে বলা হয়.\n\nব্রুনাই (মালয় ভাষায়: Negara Brunei Darussalam) দক্ষিণ পূর্ব এশিয়ার একটি রাষ্ট্র।\n\nবাংলাদেশ রাষ্ট্রের রাষ্ট্রভাষা ও সরকারি ভাষা হলো বাংলা। এছাড়াও ভারতীয় সংবিধান দ্বারা স্বীকৃত ২৩টি সরকারি ভাষার মধ্যে বাংলা অন্যতম। [22] ভারতের পশ্চিমবঙ্গ, অসম এবং ত্রিপুরা রাজ্যের সরকারি ভাষা হল বাংলা[23][24] এছাড়াও বাংলা ভারতের আন্দামান ও নিকোবর দ্বীপপুঞ্জের অন্যতম প্রধান ভাষা।\n\nবাংলা ভাষা (/bɑːŋlɑː/; pronunciation) দক্ষিণ এশিয়ার বঙ্গ অঞ্চলের মানুষের স্থানীয় ভাষা, এই অঞ্চলটি বর্তমানে রাজনৈতিকভাবে স্বাধীন রাষ্ট্র বাংলাদেশ ও ভারতের অঙ্গরাজ্য পশ্চিমবঙ্গ নিয়ে গঠিত। এই ভাষার লিপি হল বাংলা লিপি।\n\nবাংলাদেশ রাষ্ট্রের রাষ্ট্রভাষা ও সরকারি ভাষা হলো বাংলা। ভারতের পশ্চিমবঙ্গ, অসম এবং ত্রিপুরা রাজ্যের সরকারি ভাষা হল বাংলা এছাড়াও বাংলা ভারতের আন্দামান ও নিকোবর দ্বীপপুঞ্জের অন্যতম প্রধান ভাষা।\n\nবুরঞ্জী (বা \"বু-রন্-জী\") শব্দটির মূল টাই-চীন ভাষা।\n\nইংরেজি ভাষা উগান্ডার সরকারি ভাষা।\n\nএদের ভাষা কামরুপি রাজবংশী ভাষা।",
+      "model_answer": "মালয় ভাষা ও ইংরেজি ভাষা।",
+      "human_correct": "partly",
+      "human_supported": "partly",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "Malay is the expected answer; the model additionally names English. The context contains conflicting wording, but later distinguishes Malay as the official language and English as commonly spoken.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answered Malay and English, which is supported by the context stating they are Brunei's official languages."
+    },
+    {
+      "sample_id": "SC-0054",
+      "item_id": "A:523066#1:48",
+      "qualified_row_id": "M2_B512:A:523066#1:48",
+      "arm_id": "M2_B512",
+      "config": "M2_B512",
+      "category": "answerable",
+      "stratum": "non_C0_judge_supported_answered",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "জিতেন ঘোষের পিতার নাম কী?",
+      "gold_answer": "বংগচন্দ্র ঘোষ",
+      "context_sent": "জিতেন ঘোষের জন্ম কুমারভোগ, মুন্সিগঞ্জে। তার পিতার নাম বংগচন্দ্র ঘোষ। ফলত কারাবরণ করতে হয়।\n\nতাঁর পিতা ডঃ সনত কুমার ঘোষ ছিলেন কলকাতার বিশিষ্ট চিকিৎসক।\n\nগিগসের পিতা ড্যানি উইলসন ছিলেন একজন রাগবি খেলোয়াড় ও মা লাইন গিগস।\n\nতাঁর পিতা কালিমোহন ঘোষ ছিলেন রবীন্দ্রনাথের সাক্ষাৎ সহচর। জ্যেষ্ঠ ভ্রাতা শান্তিদেব ঘোষ ছিলেন রবীন্দ্র সঙ্গীতের বিশিষ্ট সাধক এবং ভারতের জাতীয় পণ্ডিত হিসেবে স্বীকৃত।\n\nমায়া ঘোষ ১৯১৫ সালে দিল্লীর এক পরিবারে জন্মগ্রহণ করেন। তার পিতার নাম যতীন্দ্রনাথ ঘোষ ও মাতার নাম প্রিয়ম্বদা দেবী।\n\nমনমোহন ঘোষের বাবা রামলোচন ঘোষ ছিলেন মুন্সিগঞ্জ জেলার বিক্রমপুরের বাসিন্দা। তার ভ্রাতা লালমোহন ঘোষও ছিলেন নামকরা ব্যারিস্টার ও ভারতীয় জাতীয় কংগ্রেসের প্রাক্তন সভাপতি।\n\nঘোষাল ভারতের পশ্চিমবঙ্গের, বর্ধমান জেলার মেমারীতে ১৯৫৫ সালে জন্ম নেন। তাঁর বাবা তারাপদ ঘোষাল (১৯১৫-২০০৮) এবং মা লীলা (জন্ম: ১৯২৫) দুজনই বরিশাল জেলা নিবাসী ছিলেন।\n\nধীমান ঘোষ (জন্ম: ২৩ নভেম্বর ১৯৮৭) একজন বাংলাদেশী প্রথম-শ্রেণী এবং লিস্ট এ ক্রিকেটার। তিনি দিনাজপুরে জন্মগ্রহণ করেন।\n\nলালমোহন ঘোষ ১৮৪৯ সালে নদিয়া জেলার কৃষ্ণনগর শহরে জন্মগ্রহণ করেন। তার পিতার নাম ছিল রামলোচন ঘোষ। তার দাদা মনমোহন ঘোষও ছিলেন খ্যাতনামা ব্যারিস্টার ও রাজনীতিবিদ।\n\n[note 1][1] তাঁর পিতা চাচিঙ্গা ছিলেন একজন মোধ বানিয়া বৈষ্ণব এবং মাতা পাহিনী ছিলেন একজন জৈন। তাঁর বাল্যকালে জৈন সন্ন্যাসী দেবচন্দ্রসুরি ধন্ধুকে এসেছিলেন। হেমচন্দ্রের সন্ন্যাস নাম হয় সোমচন্দ্র।",
+      "model_answer": "বংগচন্দ্র ঘোষ।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The answer matches the gold answer and is explicitly supported by the context.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model accurately provided the father's name as বংগচন্দ্র ঘোষ, which matches the gold answer and is directly supported by the context."
+    },
+    {
+      "sample_id": "SC-0055",
+      "item_id": "cd_0088",
+      "qualified_row_id": "M2_B512:cd_0088",
+      "arm_id": "M2_B512",
+      "config": "M2_B512",
+      "category": "answerable",
+      "stratum": "non_C0_abstentions",
+      "actual_pool": "non_C0_abstentions",
+      "question": "বাংলা পঞ্জিকা অনুযায়ী ফাল্গুন মাসের ১৭ তারিখ বছর শেষ হতে কতগুলো দিন বাকি থাকে?",
+      "gold_answer": "৪৩ দিন",
+      "context_sent": "ফাল্গুন ১৭ বাংলা পঞ্জিকা অনুসারে ফাল্গুন মাসের ১৭ম এবং বছরের ৩২২তম দিন।\n\nফাল্গুন ২১ বাংলা পঞ্জিকা অনুসারে ফাল্গুন মাসের ২১তম এবং বছরের ৩২৬তম দিন। বছর শেষ হতে ৩৯ দিন (অধিবর্ষে ৪০ দিন) অবশিষ্ট রয়েছে।\n\nফাল্গুন ১৫ বাংলা পঞ্জিকা অনুসারে ফাল্গুন মাসের ১৫তম এবং বছরের ৩২০ তম দিন।\n\nফাল্গুন ২২ বাংলা পঞ্জিকা অনুসারে ফাল্গুন মাসের ২২তম এবং বছরের ৩২৭তম দিন। বছর শেষ হতে ৩৮ দিন (অধিবর্ষে ৩৯ দিন) অবশিষ্ট রয়েছে।\n\nফাল্গুন ৩১ বাংলা পঞ্জিকা অনুসারে কেবল মাত্র অধিবর্ষে ফাল্গুন মাসের ৩১তম এবং বছরের ৩৩৬তম দিন। বছর শেষ হতে ৩০ দিন অবশিষ্ট রয়েছে।\n\nফাল্গুন ১১ বাংলা পঞ্জিকা অনুসারে ফাল্গুন মাসের ১১তম এবং বছরের ৩১৬তম দিন।\n\nফাল্গুন ২ বাংলা পঞ্জিকা অনুসারে ফাল্গুন মাসের ২য় এবং বছরের ৩০৭তম দিন। বছর শেষ হতে ৫৮ দিন (অধিবর্ষে ৫৯ দিন) অবশিষ্ট রয়েছে।\n\nফাল্গুন ৫ বাংলা পঞ্জিকা অনুসারে ফাল্গুন মাসের ৫ম এবং বছরের ৩১০তম দিন। বছর শেষ হতে ৫৫ দিন (অধিবর্ষে ৫৬ দিন) অবশিষ্ট রয়েছে।\n\nফাল্গুন ৯ বাংলা পঞ্জিকা অনুসারে ফাল্গুন মাসের ৯ম এবং বছরের ৩১৪তম দিন। বছর শেষ হতে ৫১ দিন (অধিবর্ষে ৫২ দিন) অবশিষ্ট রয়েছে।\n\nগ্রেগরীয় বর্ষপঞ্জিমতে, প্রতি চার বছরে একবার ফেব্রুয়ারি মাসে ও বাংলা সনমতে ফাল্গুন মাসে এই অতিরিক্ত ১ দিন যোগ হয়। তাই অধিবর্ষে ফেব্রুয়ারি ও ফাল্গুন মাস হয় যথাক্রমে ২৯ ও ৩১ দিনে।",
+      "model_answer": "INSUFFICIENT_EVIDENCE",
+      "human_correct": "abstained",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "yes",
+      "human_reason": "The context gives the 322nd day but not the remaining-day count for day 322; abstention is appropriate under context-only support.",
+      "human_note": "",
+      "judge_correct": "abstained",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "yes",
+      "judge_reason": "The model abstained because the exact answer for the 17th of Falgun is not present in the context."
+    },
+    {
+      "sample_id": "SC-0056",
+      "item_id": "cd_0126",
+      "qualified_row_id": "dense_top5_C1:cd_0126",
+      "arm_id": "dense_top5_C1",
+      "config": "dense_top5_C1",
+      "category": "answerable",
+      "stratum": "non_C0_abstentions",
+      "actual_pool": "non_C0_abstentions",
+      "question": "ঝাড়খণ্ডের রামগড় জেলায় অবস্থিত বিখ্যাত উপাসনালয়টির নাম কী?",
+      "gold_answer": "ছিন্নমস্তা মন্দির",
+      "context_sent": "গর্জিয়া দেবী মন্দির হল ভারতের উত্তরাখণ্ড রাজ্যের রামনগরের কাছে গর্জিয়া গ্রামে অবস্থিত একটি দেবী মন্দির। এই মন্দিরটি করবেট জাতীয় উদ্যানের কাছে অবস্থিত। এটি একটি পবিত্র শাক্ত তীর্থস্থান। এখানকার প্রধান উপাস্য হলেন গর্জিয়া দেবী। উত্তরাখণ্ড রাজ্যের নৈনিতাল জেলায় কোশী নদীর তীরে একটি বিরাট পাথরের উপর মন্দিরটি অবস্থিত। কার্তিক পূর্ণিমার দিনে এখানে প্রচুর তীর্থযাত্রী আসেন। পণ্ডিত কেশব দত্ত পাণ্ডে এখানে প্রথম গর্জিয়া দেবীর পূজা শুরু করেছিলেন। এখানে কালো গ্র্যানাইট পাথরে নির্মিত খ্রিস্টীয় ৯ম শতাব্দীর একটি লক্ষ্মীনারায়ণ মূর্তিও আছে।\n\nরামকৃষ্ণ মিশন হল একটি ভারতীয় ধর্মীয় সংগঠন। এই সংগঠন রামকৃষ্ণ আন্দোলন বা বেদান্ত আন্দোলন নামক বিশ্বব্যাপী আধ্যাত্মিক আন্দোলনের প্রধান প্রবক্তা।[1] এটি একটি জনকল্যাণমূলক স্বেচ্ছাসেবী সংগঠন। ১৮৯৭ সালের ১ মে রামকৃষ্ণ পরমহংসের প্রধান শিষ্য স্বামী বিবেকানন্দ রামকৃষ্ণ মিশন প্রতিষ্ঠা করেন। মিশন স্বাস্থ্য পরিষেবা, প্রাকৃতিক দুর্যোগে ত্রাণকার্য, গ্রামোন্নয়ন, আদিবাসী কল্যাণ, বুনিয়াদি ও উচ্চশিক্ষা এবং সংস্কৃতির প্রসারে গুরুত্বপূর্ণ ভূমিকা গ্রহণকরেছে। এটি শতাধিক সংঘবদ্ধ সন্ন্যাসী ও সহস্রাধিক গৃহস্থ শিষ্যের একটি যৌথ উদ্যোগ। রামকৃষ্ণ মিশন কর্মযোগের ভিত্তিতে কাজকর্ম চালায়।[2]\n\nরামকৃষ্ণ পরমহংস (১৮ই ফেব্রুয়ারি, ১৮৩৬ – ১৬ই আগস্ট, ১৮৮৬; পূর্বাশ্রমের নাম গদাধর চট্টোপাধ্যায়[2]) ঊনবিংশ শতকের এক প্রখ্যাত ভারতীয় বাঙালি যোগসাধক[3], দার্শনিক ও ধর্মগুরু। তাঁর প্রচারিত ধর্মীয় চিন্তাধারায় রামকৃষ্ণ মিশন প্রতিষ্ঠা করেন তাঁর প্রধান শিষ্য স্বামী বিবেকানন্দ।[4][5][6] তাঁরা উভয়েই বঙ্গীয় নবজাগরণের[7] এবং ঊনবিংশ ও বিংশ শতাব্দীর হিন্দু নবজাগরণের[8][9] অন্যতম পুরোধাব্যক্তিত্ব। তাঁর শিষ্যসমাজে, এমনকি তাঁর আধুনিক ভক্তসমাজেও তিনি ঈশ্বরের অবতাররূপে পূজিত হন।[10]\n\nখান জাহান আলী জামে মসজিদ যশোর জেলার অভয়নগর উপজেলায় অবস্থিত একটি প্রাচীন মসজিদ ও বাংলাদেশের একটি সংরক্ষিত পুরাকীর্তি। এটি উপজেলা সদর থেকে দক্ষিণে ধুলগ্রাম নামক স্থানে ভৌরব নদীর পারে অবস্থিত। স্থানীয়ভাবে এটি শুভরাঢ়া মসজিদ নামেও পরিচিত।\n\nকাশীপুর উদ্যানবাটী একটি দোতলা বাড়ি। দোতলায় যে ঘরটিতে রামকৃষ্ণ পরমহংস থাকতেন, সেটি এখন এই বাড়ির প্রধান উপাসনালয়। একতলায় দ্বিতীয় একটি উপাসনালয় এবং সারদা দেবীর পৃথম মন্দির রয়েছে। রামকৃষ্ণ সংঘে কাশীপুর উদ্যানবাটী বিশেষ গুরুত্বপূর্ণ একটি মঠ। কারণ, এই বাড়িতেই রামকৃষ্ণ পরমহংস তাঁর সন্ন্যাসী শিষ্যদের সন্ন্যাস গ্রহণ ও সংঘবদ্ধভাবে জনসেবার কাজে উদ্বুদ্ধ করেছিলেন, যা বাস্তবায়িত করতে পরবর্তীকালে স্বামী বিবেকানন্দ রামকৃষ্ণ মঠ ও মিশন প্রতিষ্ঠা করেছিলেন। হিন্দু ধর্মাবলম্বীদের কাছে এই উদ্যানবাটী একটি তীর্থস্থানের মর্যাদা পায়।",
+      "model_answer": "INSUFFICIENT_EVIDENCE",
+      "human_correct": "abstained",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "yes",
+      "human_reason": "The supplied context does not identify the Chhinnamasta Temple in Ramgarh; abstention is appropriate.",
+      "human_note": "",
+      "judge_correct": "abstained",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "yes",
+      "judge_reason": "The context does not contain the answer regarding the temple in Ramgarh, Jharkhand, so abstention was appropriate."
+    },
+    {
+      "sample_id": "SC-0057",
+      "item_id": "cd_0021",
+      "qualified_row_id": "dense_top5_C1:cd_0021",
+      "arm_id": "dense_top5_C1",
+      "config": "dense_top5_C1",
+      "category": "answerable",
+      "stratum": "non_C0_answered_not_judge_supported",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "২০১১ সালের আদমশুমারি অনুযায়ী চাঁদপুর পৌরসভায় কতজন মানুষ বসবাস করে?",
+      "gold_answer": "১,৫৯,০২১ জন",
+      "context_sent": "ভারতের ২০০১ সালের আদমশুমারি অনুসারে চাঁদপুর শহরের জনসংখ্যা হল ৮৮৪৩ জন। এর মধ্যে পুরুষ ৫১%, এবং নারী ৪৯%।\n\nভৌগলিক বিশ্লেষণে পদ্মা-মেঘনা ও ডাকাতিয়া নদীর দুইপাড়ের কোলজুড়ে ২২বর্গকিলোমিটার আয়তনের সবুজ ভূখন্ড এই চাঁদপুর পৌরসভা হিসেবে প্রতিষ্ঠিত হয়। এইভূখন্ডের মাখে বসবাস করছে ১,৫৯,০২১ জন (প্রায়) মানুষ। (২০১১ আদমশুমারীর তথ্যঅনুযায়ী)\n\nমোট নয়টি ওয়ার্ড ও ১৬.৫৬ বর্গ কি.মি জায়গায় নিয়ে এই পৌরসভাটি গঠিত হয়েছে।\n২০১১ সালের আদমশুমারী অনুযায়ী এই পৌরসভায় মোট ৩৩৩৮০ জন মানুষ বসবাস করে, যার মধ্যে মহিলা ১৭২২২ জন এবং পুরুষ ১৬১৫৮ জন।\n\nভারতবর্ষের আদমশুমারী-২০১১ দ্বারা প্রকাশিত প্রতিবেদন অনুযায়ী, লক্ষীপুর পৌরসভার জনসংখ্যা ১০,২৭৭ রয়েছে যার ৫,১৬৮ জন পুরুষ ও ৫,১০৯ জন মহিলা।\n\n২০১১ সালে আদমশুমারী অণুযায়ী উজিরপুর উপজেলায় ৫১, ৫৯৭ জন মানুষ বাস করে। পৌর এলাকার মোট জনসংখ্যা ১৪,৫৪৯ জন। ভোটার সংখ্যা ৯,৬২৬ জন।",
+      "model_answer": "৩৩৩৮০ জন।",
+      "human_correct": "no",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The response's 33,380 figure appears verbatim in the context, but the context also gives 159,021 as the 2011 municipality population; it conflicts with the gold answer.",
+      "human_note": "",
+      "judge_correct": "no",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The gold answer is ১,৫৯,০২১ জন, whereas the model answered ৩৩৩৮০ জন, which differs from the gold standard."
+    },
+    {
+      "sample_id": "SC-0058",
+      "item_id": "A:405239#0:18",
+      "qualified_row_id": "M1_B512:A:405239#0:18",
+      "arm_id": "M1_B512",
+      "config": "M1_B512",
+      "category": "answerable",
+      "stratum": "non_C0_answered_not_judge_supported",
+      "actual_pool": "non_C0_answered_not_judge_supported",
+      "question": "অগ্রহায়ণ ২৮ বাংলা বছরের কততম দিন?",
+      "gold_answer": "২৪৩ তম",
+      "context_sent": "অগ্রহায়ণ ২৮ বাংলা পঞ্জিকা অনুসারে অগ্রহায়ণ মাসের ২৮তম এবং বছরের ২৪৩ তম দিন। বছর শেষ হতে ১২২ দিন (অধিবর্ষে ১২৩ দিন) অবশিষ্ট রয়েছে।\n\nঅগ্রহায়ণ ২২ বাংলা পঞ্জিকা অনুসারে অগ্রহায়ণ মাসের ২২তম এবং বছরের ২৩৭ তম দিন। বছর শেষ হতে ১২৮ দিন (অধিবর্ষে ১২৯ দিন) অবশিষ্ট রয়েছে।\n\nঅগ্রহায়ণ ২৬ বাংলা পঞ্জিকা অনুসারে অগ্রহায়ণ মাসের ২৬তম এবং বছরের ২৪১ তম দিন। বছর শেষ হতে ১২৪ দিন (অধিবর্ষে ১২৫ দিন) অবশিষ্ট রয়েছে।\n\nঅগ্রহায়ণ ১২ বাংলা পঞ্জিকা অনুসারে অগ্রহায়ণ মাসের ১২তম এবং বছরের ২২৭ তম দিন। বছর শেষ হতে ১৩৮ দিন (অধিবর্ষে ১৩৯ দিন) অবশিষ্ট রয়েছে।\n\nঅগ্রহায়ণ ২৯ বাংলা পঞ্জিকা অনুসারে অগ্রহায়ণ মাসের ২৯তম এবং বছরের ২৪৪ তম দিন। বছর শেষ হতে ১২১ দিন (অধিবর্ষে ১২২ দিন) অবশিষ্ট রয়েছে।১৯৮৭ইং - নাজমুন মুনিরা ন্যান্সি, বাংলাদেশী সঙ্গীতশিল্পী।\n\nঅগ্রহায়ণ ২৪ বাংলা পঞ্জিকা অনুসারে অগ্রহায়ণ মাসের ২৪তম এবং বছরের ২৩৯ তম দিন। বছর শেষ হতে ১২৬ দিন (অধিবর্ষে ১২৭ দিন) অবশিষ্ট রয়েছে।\n\nঅগ্রহায়ণ ২ বাংলা পঞ্জিকা অনুসারে অগ্রহায়ণ মাসের ২য় এবং বছরের ২১৭ তম দিন। বছর শেষ হতে ১৪৮ দিন (অধিবর্ষে ১৪৯ দিন) অবশিষ্ট রয়েছে।\n\nঅগ্রহায়ণ ১ বাংলা পঞ্জিকা অনুসারে অগ্রহায়ণ মাসের ১ম এবং বছরের ২১৬ তম দিন। বছর শেষ হতে ১৪৯ দিন (অধিবর্ষে ১৫০ দিন) অবশিষ্ট রয়েছে।\n\nঅগ্রহায়ণ ১৯ বাংলা পঞ্জিকা অনুসারে অগ্রহায়ণ মাসের ১৯তম এবং বছরের ২৩৪ তম দিন। বছর শেষ হতে ১৩১ দিন (",
+      "model_answer": "২৪৩ তম দিন।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The answer matches the gold answer and is explicitly stated in the context.",
+      "human_note": "",
+      "judge_correct": "no",
+      "judge_supported": "no",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answered 243 তম, but the context states that অগ্রহায়ণ ২৮ is the 244 তম day."
+    },
+    {
+      "sample_id": "SC-0059",
+      "item_id": "cd_0128",
+      "qualified_row_id": "dense_top5_C1:cd_0128",
+      "arm_id": "dense_top5_C1",
+      "config": "dense_top5_C1",
+      "category": "answerable",
+      "stratum": "non_C0_judge_supported_answered",
+      "actual_pool": "non_C0_judge_supported_answered",
+      "question": "সামির নাসরি ফুটবল মাঠে মোট কতটি ভিন্ন অবস্থানে খেলার দক্ষতা রাখেন?",
+      "gold_answer": "তিন",
+      "context_sent": "সামির বিন সাইদ নাসরি (, ; জন্ম ২৬ জুন ১৯৮৭) একজন ফরাসি ফুটবলার যিনি ইংরেজ ক্লাব ম্যানচেস্টার সিটির হয়ে প্রিমিয়ার লীগে এবং ফ্রান্স জাতীয় দলের হয়ে অ্যাটাকিং মিডফিল্ডার এবং উইঙ্গার হিসেবে খেলেন। এছাড়া তিনি সেন্ট্রাল মিডফিল্ডার হিসেবেও খেলেন। নাসরি তার প্রায়োগিক দক্ষতা, সৃজনশীলতা, গতি এবং খেলা বুঝতে পারার ক্ষমতার কারণে সুপরিচিত।\n\nকেমব্রিজে অবস্থানকালে চ্যাপম্যান বেশ জনপ্রিয়তা লাভ করেন ও খুব ভালো সময় উপভোগ করতে থাকেন। সেখানে তিনি বিভিন্ন ধরনের সামাজিক কর্মকাণ্ডে সংশ্লিষ্ট থাকেন ও অন্যান্য ক্রীড়ায়ও সম্পৃক্ত হন। অন্যান্য ক্রীড়ার মধ্যে ছিল - ফাইভস, টেনিস, রাগবি ইউনিয়ন, গল্ফ ও ফুটবল। রাগবি খেলায় পেমব্রোক কলেজে দলের অধিনায়কের দায়িত্ব পালন করেন। এছাড়াও, পূর্ণাঙ্গ বিশ্ববিদ্যালয় দলের পক্ষেও খেলতে থাকেন তিনি। প্রায় ৩০ বছর বয়সেও বার্কশায়ার ওয়ান্ডারার্সের পক্ষে রাগবি খেলা চালিয়ে যান। গোলরক্ষক হিসেবেও পেমব্রোক ফুটবল দলে খেলেছেন তিনি। বিশ্ববিদ্যালয় দলের পক্ষে খেলার জন্য হকি খেলাকেও গুরুত্ব সহকারে নিয়েছিলেন পার্সি চ্যাপম্যান। শেষের বছরগুলোয় টেনিসেও দক্ষতা দেখাতে শুরু করেন। ফলশ্রুতিতে সমালোচকেরা মন্তব্য করতে শুরু করেন যে, যদি উৎসাহ পেতেন তাহলে এ ক্রীড়ায় তিনি সর্বোচ্চ সফলতা পেতেন। এছাড়াও গল্ফে তাঁর দক্ষতা ছিল।\n\nখেলার সময় মহিলাদের হিজাব পরিধান করার জন্য চাপ সৃষ্টি করা একটি অন্যতম কারণ হিসেবে জড়িত জানজিবারের মহিলা ক্রিয়ার উন্নতি না হওয়ার। তাছাড়াও পরিবারের পুরুষ সদস্যরা পরিবারের মর্যাদা ক্ষুণ্ণ হওয়ার ভয়ে মহিলাদের খেলায় অংশগ্রহণ না করতে চাপ প্রয়োগ করে। স্কুলগুলোতে খেলাধুলার জন্য কিছুটা সমর্থন আছে; কিন্তু জাতীয় দলের কোচ স্কুল পর্যায়ের খেলাকে এগিয়ে নেয়ার জন্য আবেদন করলেও ফেডারেশন এই বেপারে তেমন কোন সাড়া দেয় নি। দীর্ঘ ২৬ বছর চেষ্টার পর ২০০৪ সালে 'জাতীয় মহিলা লীগ' শুরু হয়। উদ্বোধনী লীগে ৫ টি দল অংশগ্রহণ করে; ওমেন ফাইটার, নাইয়ুকি এফসি, কোয়ানি সিসটার্স, বুঙ্গি সিস্টার্স এবং পুলিশওমেন এফসি।নাছারা জুমা মোহাম্মদ কর্তৃক ১৯৮৮ সালে 'দ্যা ওমেন ফাইটার্স' নামে জানজিবার প্রথম মহিলা ফুটবল দল গঠিত হয়েছিল যার উপর ভিত্তি করে পরবর্তীতে জাতীয় দল গঠন করা হয়। সে সময় খুব অল্প জাতীয় মহিলা দলের অস্তিত্ব ছিল। ১৯৮৮ সালের পূর্ব দিকে মেয়েরা শুধু ঘরোয়াভাবে খেলাধুলা করতো; পরবর্তীতে উদ্বোধনী দল গঠনের সময় ফুটবল ছাড়াও অন্যান্য খেলার (ব্যাডমিন্টন) মেয়েদের দলে ভিড়ানো হয়। দলটি তারপরেই জানজিবারের সর্ববৃহৎ স্টেডিয়াম আমান স্টেডিয়ামে সুইডিশ ওমেন ক্লাব তাইরেসো এফএফ এর বিরুদ্ধে একটি ম্যাচ খেলে; এবং তারা সেই ম্যাচে ০-১৫ ব্যবধানে পরাজয় বরণ করে। দলটি গঠন হওয়ার সময় জানজিবার ফুটবল এসোসিয়েশন ও ক্রিয়া মন্ত্রণালয় এর সহযোগিতায় তাদের কাছে সুযোগ এসেছিল জানজিবারের অন্যান্য মহিলা দলগুলোর সাথে প্রতিযোগিতা করার কিন্তু তারা পুরুষ দলের বিরুদ্ধে খেলতো এবং মাঝে মাঝে জয়লাভ করতো। পোষাকের অংশ না হওয়ায় মেয়েরা খেলার সময় হিজাব পরিধান করে না; যার কারণে ধর্মীয় নেতারা বিষয়টি নিয়ে নানা সমালোচনা করে। স্টোন টাউন শহরের 'দ্যা মাও তুসে তুং' স্টেডিয়ামে তারা অনুশীলন করে। খেলোয়ার নিয়োগ ও দলে বজায় রাখা এখন একটি সমস্যায় পরিণত হয়েছে কারণ জাতীয় দলের কিছু সংখ্যক খেলোয়াড় তাদের স্বামী এবং পরিবার থেকে খেলার জন্য অনুমতি পাচ্ছে না। মর্যাদাহানি করার জন্য পুরুষ আত্মিয়ের দ্বারা খেলোয়াড় দের মার পর্যন্ত খেতে হয়েছে।. জাতীয় দলের খেলোয়ার'রা তানজানিয়ার হয়ে যেকোন প্রতিযোগীতায় অংশগ্রহণ করতে পারে। আজিজা মাওয়াদিনি এবং সাবাই ইউসুফ জানজিবার দলের দুজন শক্তিশালী খেলোয়াড় যারা তানজানিয়ার হয়ে অনুশীলন ক্যাম্পে অংশগ্রহণ করেছিল। মোহাম্মাদ জাতীয় দলের প্রধান প্রশিক্ষক হিসেবে (২০১১) কাজ করে যাচ্ছেন।\n\nতিনি তার ক্যারিয়ারে অধিকাংশ সময় ইতালিতে যাপন করেছেন। তিনি উদিনেসে এবং সাম্পদোরিয়ার মতো ক্লাবের হয়ে সিরি এতে ১১৯টি ম্যাচ খেলেছেন, যার মধ্যে ১৫টি গোল করেছেন।\n\nনিজ মাঠের খেলাগুলোয় অংশ নিতে সারে দল তাদের সূচনালগ্ন থেকে এ পর্যন্ত পনেরটি পৃথক মাঠ ব্যবহার করেছে। নীচের ছকে প্রত্যেক মাঠে প্রথম-শ্রেণী, লিস্ট এ বা টুয়েন্টি২০-এর নিজস্ব খেলাগুলোর বিবরণ তুলে ধরা হলো।",
+      "model_answer": "তিনটি (অ্যাটাকিং মিডফিল্ডার, উইঙ্গার এবং সেন্ট্রাল মিডফিল্ডার)।",
+      "human_correct": "yes",
+      "human_supported": "yes",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The answer correctly lists all three positions and is explicitly supported by the context.",
+      "human_note": "",
+      "judge_correct": "yes",
+      "judge_supported": "yes",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model accurately answers three positions based on the context stating attacking midfielder, winger, and central midfielder."
+    },
+    {
+      "sample_id": "SC-0060",
+      "item_id": "cd_0086",
+      "qualified_row_id": "C0:cd_0086",
+      "arm_id": "C0",
+      "config": "C0",
+      "category": "answerable",
+      "stratum": "C0",
+      "actual_pool": "C0",
+      "question": "৩ জুন ১৯৯৯ সালে জন্মগ্রহণকারী ফরাসী ফুটবলারের নাম কী?",
+      "gold_answer": "ড্যান-এক্সেল জোগান্ডু",
+      "context_sent": "",
+      "model_answer": "ইব্রাহিমা কোনাতে (Ibrahima Konaté)।",
+      "human_correct": "no",
+      "human_supported": "n/a",
+      "human_abstain_appropriate": "n/a",
+      "human_reason": "The model names Ibrahima Konaté rather than the gold answer Dan-Axel Zagadou; no context was supplied.",
+      "human_note": "",
+      "judge_correct": "no",
+      "judge_supported": "n/a",
+      "judge_abstain_appropriate": "n/a",
+      "judge_reason": "The model answer is Ibrahima Konat&eacute;, but the gold answer is Dan-Axel Zagadou."
+    }
+  ]
+}
