@@ -1,0 +1,7 @@
+{
+  "hashes_before": 20,
+  "hashes_after": 20,
+  "api_calls_made": 0,
+  "leakage_excluded_test_items": 18,
+  "output_tables": "followup_tables.md"
+}

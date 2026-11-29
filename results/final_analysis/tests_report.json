@@ -1,0 +1,7 @@
+{
+  "scope": "full offline suite plus new final-analysis tests",
+  "command": "PYTHONPATH=\"results/final_analysis:bangla-rag/results/phase5_v3/analysis:bangla-rag:$PYTHONPATH\" bangla-rag/.venv/bin/python -m pytest -p pytest_skip_stale_blank_labels bangla-rag/tests bangla-rag/results/final_build/tests bangla-rag/results/phase5_v3/tests results/final_plan/test_freeze_hashes.py results/final_run/tests results/final_analysis/tests -q",
+  "result": "299 passed, 1 skipped in 13.68s",
+  "targeted_result": "14 passed in 0.90s",
+  "api_calls_made": 0
+}

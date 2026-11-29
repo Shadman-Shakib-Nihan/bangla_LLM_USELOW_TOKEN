@@ -1,0 +1,9 @@
+subset,arm,answered_answerable_n,supported_yes_n,supported_yes_pct,supported_partly_n,supported_partly_pct,supported_no_n,supported_no_pct,supported_other_n,supported_other_pct
+all_275,C0,223,0,0.0000,0,0.0000,0,0.0000,223,1.0000
+all_275,dense_top5_C1,192,191,0.9948,0,0.0000,1,0.0052,0,0.0000
+all_275,M1_B512,191,189,0.9895,0,0.0000,2,0.0105,0,0.0000
+all_275,M2_B512,180,179,0.9944,1,0.0056,0,0.0000,0,0.0000
+human_reviewed,C0,98,0,0.0000,0,0.0000,0,0.0000,98,1.0000
+human_reviewed,dense_top5_C1,89,89,1.0000,0,0.0000,0,0.0000,0,0.0000
+human_reviewed,M1_B512,89,89,1.0000,0,0.0000,0,0.0000,0,0.0000
+human_reviewed,M2_B512,80,79,0.9875,1,0.0125,0,0.0000,0,0.0000

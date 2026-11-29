@@ -1,0 +1,113 @@
+subset,metric_key,metric,arm,n_subset_items,n_denominator,estimate,ci_low,ci_high,audit60_agreement,audit60_key,judge_based
+all_275,judge_correct_yes_answerable,Judge-validated accuracy: correct=yes (answerable),C0,257,224,0.4732142857142857,0.4107142857142857,0.5401785714285714,"91.7% [81.9, 96.4]",correct_exact,True
+all_275,judge_correct_yes_answerable,Judge-validated accuracy: correct=yes (answerable),dense_top5_C1,257,224,0.8080357142857143,0.7544642857142857,0.8571428571428571,"91.7% [81.9, 96.4]",correct_exact,True
+all_275,judge_correct_yes_answerable,Judge-validated accuracy: correct=yes (answerable),M1_B512,257,224,0.8080357142857143,0.7544642857142857,0.8571428571428571,"91.7% [81.9, 96.4]",correct_exact,True
+all_275,judge_correct_yes_answerable,Judge-validated accuracy: correct=yes (answerable),M2_B512,257,224,0.7455357142857143,0.6875,0.7991071428571429,"91.7% [81.9, 96.4]",correct_exact,True
+all_275,judge_correct_yes_or_partly_answerable,Judge-validated accuracy: yes+partly (answerable),C0,257,224,0.5357142857142857,0.4732142857142857,0.5982142857142857,"93.3% [84.1, 97.4]",correct_lenient_yes_partly,True
+all_275,judge_correct_yes_or_partly_answerable,Judge-validated accuracy: yes+partly (answerable),dense_top5_C1,257,224,0.8392857142857143,0.7901785714285714,0.8883928571428571,"93.3% [84.1, 97.4]",correct_lenient_yes_partly,True
+all_275,judge_correct_yes_or_partly_answerable,Judge-validated accuracy: yes+partly (answerable),M1_B512,257,224,0.8392857142857143,0.7901785714285714,0.8839285714285714,"93.3% [84.1, 97.4]",correct_lenient_yes_partly,True
+all_275,judge_correct_yes_or_partly_answerable,Judge-validated accuracy: yes+partly (answerable),M2_B512,257,224,0.7767857142857143,0.7232142857142857,0.8303571428571429,"93.3% [84.1, 97.4]",correct_lenient_yes_partly,True
+all_275,exact_containment_answerable,Exact-containment accuracy (answerable),C0,257,224,0.22321428571428573,0.16964285714285715,0.2767857142857143,n/a (not judge-based),,False
+all_275,exact_containment_answerable,Exact-containment accuracy (answerable),dense_top5_C1,257,224,0.7098214285714286,0.6517857142857143,0.7678571428571429,n/a (not judge-based),,False
+all_275,exact_containment_answerable,Exact-containment accuracy (answerable),M1_B512,257,224,0.7098214285714286,0.6517857142857143,0.7678571428571429,n/a (not judge-based),,False
+all_275,exact_containment_answerable,Exact-containment accuracy (answerable),M2_B512,257,224,0.6383928571428571,0.5758928571428571,0.7008928571428571,n/a (not judge-based),,False
+all_275,answer_evidence_recall,Answer-evidence recall (answerable),C0,257,224,0.0,0.0,0.0,n/a (not judge-based),,False
+all_275,answer_evidence_recall,Answer-evidence recall (answerable),dense_top5_C1,257,224,0.8839285714285714,0.8392857142857143,0.9241071428571429,n/a (not judge-based),,False
+all_275,answer_evidence_recall,Answer-evidence recall (answerable),M1_B512,257,224,0.8616071428571429,0.8169642857142857,0.90625,n/a (not judge-based),,False
+all_275,answer_evidence_recall,Answer-evidence recall (answerable),M2_B512,257,224,0.8125,0.7589285714285714,0.8616071428571429,n/a (not judge-based),,False
+all_275,supported_yes_answered_answerable,Faithfulness: supported=yes among answered answerable,C0,257,223,0.0,0.0,0.0,"93.3% [84.1, 97.4]",supported_exact,True
+all_275,supported_yes_answered_answerable,Faithfulness: supported=yes among answered answerable,dense_top5_C1,257,192,0.9947916666666666,0.984375,1.0,"93.3% [84.1, 97.4]",supported_exact,True
+all_275,supported_yes_answered_answerable,Faithfulness: supported=yes among answered answerable,M1_B512,257,191,0.9895287958115183,0.9738219895287958,1.0,"93.3% [84.1, 97.4]",supported_exact,True
+all_275,supported_yes_answered_answerable,Faithfulness: supported=yes among answered answerable,M2_B512,257,180,0.9944444444444445,0.9833333333333333,1.0,"93.3% [84.1, 97.4]",supported_exact,True
+all_275,wrong_abstention_answerable,Wrong abstention (answerable),C0,257,224,0.004464285714285714,0.0,0.013392857142857142,n/a (not judge-based),,False
+all_275,wrong_abstention_answerable,Wrong abstention (answerable),dense_top5_C1,257,224,0.14285714285714285,0.09821428571428571,0.19196428571428573,n/a (not judge-based),,False
+all_275,wrong_abstention_answerable,Wrong abstention (answerable),M1_B512,257,224,0.14732142857142858,0.10267857142857142,0.19642857142857142,n/a (not judge-based),,False
+all_275,wrong_abstention_answerable,Wrong abstention (answerable),M2_B512,257,224,0.19642857142857142,0.14732142857142858,0.25,n/a (not judge-based),,False
+all_275,correct_abstention_hand_written,Correct abstention: hand-written unanswerable,C0,257,15,0.13333333333333333,0.0,0.3333333333333333,n/a (not judge-based),,False
+all_275,correct_abstention_hand_written,Correct abstention: hand-written unanswerable,dense_top5_C1,257,15,0.9333333333333333,0.8,1.0,n/a (not judge-based),,False
+all_275,correct_abstention_hand_written,Correct abstention: hand-written unanswerable,M1_B512,257,15,1.0,1.0,1.0,n/a (not judge-based),,False
+all_275,correct_abstention_hand_written,Correct abstention: hand-written unanswerable,M2_B512,257,15,1.0,1.0,1.0,n/a (not judge-based),,False
+all_275,correct_abstention_removal_based,Correct abstention: removal-based unanswerable,C0,257,18,0.0,0.0,0.0,n/a (not judge-based),,False
+all_275,correct_abstention_removal_based,Correct abstention: removal-based unanswerable,dense_top5_C1,257,18,0.6111111111111112,0.3888888888888889,0.8333333333333334,n/a (not judge-based),,False
+all_275,correct_abstention_removal_based,Correct abstention: removal-based unanswerable,M1_B512,257,18,0.7222222222222222,0.5,0.8888888888888888,n/a (not judge-based),,False
+all_275,correct_abstention_removal_based,Correct abstention: removal-based unanswerable,M2_B512,257,18,0.5555555555555556,0.3333333333333333,0.7777777777777778,n/a (not judge-based),,False
+all_275,judge_abstain_appropriate_hand_written,Judge abstain-appropriate: hand-written unanswerable,C0,257,15,0.13333333333333333,0.0,0.3333333333333333,"100.0% [94.0, 100.0]",abstain_exact,True
+all_275,judge_abstain_appropriate_hand_written,Judge abstain-appropriate: hand-written unanswerable,dense_top5_C1,257,15,0.9333333333333333,0.8,1.0,"100.0% [94.0, 100.0]",abstain_exact,True
+all_275,judge_abstain_appropriate_hand_written,Judge abstain-appropriate: hand-written unanswerable,M1_B512,257,15,1.0,1.0,1.0,"100.0% [94.0, 100.0]",abstain_exact,True
+all_275,judge_abstain_appropriate_hand_written,Judge abstain-appropriate: hand-written unanswerable,M2_B512,257,15,0.9333333333333333,0.8,1.0,"100.0% [94.0, 100.0]",abstain_exact,True
+all_275,judge_abstain_appropriate_removal_based,Judge abstain-appropriate: removal-based unanswerable,C0,257,18,0.0,0.0,0.0,"100.0% [94.0, 100.0]",abstain_exact,True
+all_275,judge_abstain_appropriate_removal_based,Judge abstain-appropriate: removal-based unanswerable,dense_top5_C1,257,18,0.5,0.2777777777777778,0.7222222222222222,"100.0% [94.0, 100.0]",abstain_exact,True
+all_275,judge_abstain_appropriate_removal_based,Judge abstain-appropriate: removal-based unanswerable,M1_B512,257,18,0.6111111111111112,0.3888888888888889,0.8333333333333334,"100.0% [94.0, 100.0]",abstain_exact,True
+all_275,judge_abstain_appropriate_removal_based,Judge abstain-appropriate: removal-based unanswerable,M2_B512,257,18,0.5,0.2777777777777778,0.7222222222222222,"100.0% [94.0, 100.0]",abstain_exact,True
+all_275,hallucination_unanswerable,Hallucination: answered unanswerable item,C0,257,33,0.9393939393939394,0.8484848484848485,1.0,n/a (not judge-based),,False
+all_275,hallucination_unanswerable,Hallucination: answered unanswerable item,dense_top5_C1,257,33,0.24242424242424243,0.09090909090909091,0.3939393939393939,n/a (not judge-based),,False
+all_275,hallucination_unanswerable,Hallucination: answered unanswerable item,M1_B512,257,33,0.15151515151515152,0.030303030303030304,0.2727272727272727,n/a (not judge-based),,False
+all_275,hallucination_unanswerable,Hallucination: answered unanswerable item,M2_B512,257,33,0.24242424242424243,0.09090909090909091,0.3939393939393939,n/a (not judge-based),,False
+all_275,mean_prompt_tokens,Mean prompt tokens,C0,257,257,51.10894941634241,50.56031128404669,51.65758754863813,n/a (not judge-based),,False
+all_275,mean_prompt_tokens,Mean prompt tokens,dense_top5_C1,257,257,849.147859922179,797.8630350194552,905.0323929961089,n/a (not judge-based),,False
+all_275,mean_prompt_tokens,Mean prompt tokens,M1_B512,257,257,427.7626459143969,424.9688715953307,430.4670233463035,n/a (not judge-based),,False
+all_275,mean_prompt_tokens,Mean prompt tokens,M2_B512,257,257,426.68482490272373,423.6653696498054,429.6692607003891,n/a (not judge-based),,False
+all_275,mean_output_tokens,Mean output tokens,C0,257,257,17.54863813229572,16.011575875486383,19.167315175097276,n/a (not judge-based),,False
+all_275,mean_output_tokens,Mean output tokens,dense_top5_C1,257,257,8.665369649805447,7.743190661478599,9.69260700389105,n/a (not judge-based),,False
+all_275,mean_output_tokens,Mean output tokens,M1_B512,257,257,8.147859922178988,7.326848249027237,9.077918287937742,n/a (not judge-based),,False
+all_275,mean_output_tokens,Mean output tokens,M2_B512,257,257,7.918287937743191,7.198443579766537,8.731517509727626,n/a (not judge-based),,False
+all_275,cost_per_correct_answer,Cost per correct answer (all items),C0,257,108,9.304398148148148e-05,8.036146293103447e-05,0.00011011409873188405,"91.7% [81.9, 96.4]",correct_exact,True
+all_275,cost_per_correct_answer,Cost per correct answer (all items),dense_top5_C1,257,206,0.00028105946601941745,0.0002585632912035782,0.00030645825667388165,"91.7% [81.9, 96.4]",correct_exact,True
+all_275,cost_per_correct_answer,Cost per correct answer (all items),M1_B512,257,209,0.00014652990430622008,0.00013851351431197478,0.00015633853393630178,"91.7% [81.9, 96.4]",correct_exact,True
+all_275,cost_per_correct_answer,Cost per correct answer (all items),M2_B512,257,192,0.00015706119791666668,0.0001463676438429248,0.00016935211475791433,"91.7% [81.9, 96.4]",correct_exact,True
+human_reviewed,judge_correct_yes_answerable,Judge-validated accuracy: correct=yes (answerable),C0,132,99,0.46464646464646464,0.36363636363636365,0.5656565656565656,"91.7% [81.9, 96.4]",correct_exact,True
+human_reviewed,judge_correct_yes_answerable,Judge-validated accuracy: correct=yes (answerable),dense_top5_C1,132,99,0.8585858585858586,0.7878787878787878,0.9191919191919192,"91.7% [81.9, 96.4]",correct_exact,True
+human_reviewed,judge_correct_yes_answerable,Judge-validated accuracy: correct=yes (answerable),M1_B512,132,99,0.8484848484848485,0.7777777777777778,0.9090909090909091,"91.7% [81.9, 96.4]",correct_exact,True
+human_reviewed,judge_correct_yes_answerable,Judge-validated accuracy: correct=yes (answerable),M2_B512,132,99,0.7676767676767676,0.6868686868686869,0.8484848484848485,"91.7% [81.9, 96.4]",correct_exact,True
+human_reviewed,judge_correct_yes_or_partly_answerable,Judge-validated accuracy: yes+partly (answerable),C0,132,99,0.5555555555555556,0.45454545454545453,0.6565656565656566,"93.3% [84.1, 97.4]",correct_lenient_yes_partly,True
+human_reviewed,judge_correct_yes_or_partly_answerable,Judge-validated accuracy: yes+partly (answerable),dense_top5_C1,132,99,0.8888888888888888,0.8282828282828283,0.9494949494949495,"93.3% [84.1, 97.4]",correct_lenient_yes_partly,True
+human_reviewed,judge_correct_yes_or_partly_answerable,Judge-validated accuracy: yes+partly (answerable),M1_B512,132,99,0.8888888888888888,0.8282828282828283,0.9494949494949495,"93.3% [84.1, 97.4]",correct_lenient_yes_partly,True
+human_reviewed,judge_correct_yes_or_partly_answerable,Judge-validated accuracy: yes+partly (answerable),M2_B512,132,99,0.797979797979798,0.7171717171717171,0.8686868686868687,"93.3% [84.1, 97.4]",correct_lenient_yes_partly,True
+human_reviewed,exact_containment_answerable,Exact-containment accuracy (answerable),C0,132,99,0.24242424242424243,0.16161616161616163,0.3333333333333333,n/a (not judge-based),,False
+human_reviewed,exact_containment_answerable,Exact-containment accuracy (answerable),dense_top5_C1,132,99,0.7777777777777778,0.6868686868686869,0.8585858585858586,n/a (not judge-based),,False
+human_reviewed,exact_containment_answerable,Exact-containment accuracy (answerable),M1_B512,132,99,0.7474747474747475,0.6565656565656566,0.8282828282828283,n/a (not judge-based),,False
+human_reviewed,exact_containment_answerable,Exact-containment accuracy (answerable),M2_B512,132,99,0.6565656565656566,0.5555555555555556,0.7474747474747475,n/a (not judge-based),,False
+human_reviewed,answer_evidence_recall,Answer-evidence recall (answerable),C0,132,99,0.0,0.0,0.0,n/a (not judge-based),,False
+human_reviewed,answer_evidence_recall,Answer-evidence recall (answerable),dense_top5_C1,132,99,0.898989898989899,0.8383838383838383,0.9494949494949495,n/a (not judge-based),,False
+human_reviewed,answer_evidence_recall,Answer-evidence recall (answerable),M1_B512,132,99,0.898989898989899,0.8383838383838383,0.9494949494949495,n/a (not judge-based),,False
+human_reviewed,answer_evidence_recall,Answer-evidence recall (answerable),M2_B512,132,99,0.8080808080808081,0.7272727272727273,0.8787878787878788,n/a (not judge-based),,False
+human_reviewed,supported_yes_answered_answerable,Faithfulness: supported=yes among answered answerable,C0,132,98,0.0,0.0,0.0,"93.3% [84.1, 97.4]",supported_exact,True
+human_reviewed,supported_yes_answered_answerable,Faithfulness: supported=yes among answered answerable,dense_top5_C1,132,89,1.0,1.0,1.0,"93.3% [84.1, 97.4]",supported_exact,True
+human_reviewed,supported_yes_answered_answerable,Faithfulness: supported=yes among answered answerable,M1_B512,132,89,1.0,1.0,1.0,"93.3% [84.1, 97.4]",supported_exact,True
+human_reviewed,supported_yes_answered_answerable,Faithfulness: supported=yes among answered answerable,M2_B512,132,80,0.9875,0.9625,1.0,"93.3% [84.1, 97.4]",supported_exact,True
+human_reviewed,wrong_abstention_answerable,Wrong abstention (answerable),C0,132,99,0.010101010101010102,0.0,0.030303030303030304,n/a (not judge-based),,False
+human_reviewed,wrong_abstention_answerable,Wrong abstention (answerable),dense_top5_C1,132,99,0.10101010101010101,0.050505050505050504,0.16161616161616163,n/a (not judge-based),,False
+human_reviewed,wrong_abstention_answerable,Wrong abstention (answerable),M1_B512,132,99,0.10101010101010101,0.050505050505050504,0.16161616161616163,n/a (not judge-based),,False
+human_reviewed,wrong_abstention_answerable,Wrong abstention (answerable),M2_B512,132,99,0.1919191919191919,0.12121212121212122,0.2727272727272727,n/a (not judge-based),,False
+human_reviewed,correct_abstention_hand_written,Correct abstention: hand-written unanswerable,C0,132,15,0.13333333333333333,0.0,0.3333333333333333,n/a (not judge-based),,False
+human_reviewed,correct_abstention_hand_written,Correct abstention: hand-written unanswerable,dense_top5_C1,132,15,0.9333333333333333,0.8,1.0,n/a (not judge-based),,False
+human_reviewed,correct_abstention_hand_written,Correct abstention: hand-written unanswerable,M1_B512,132,15,1.0,1.0,1.0,n/a (not judge-based),,False
+human_reviewed,correct_abstention_hand_written,Correct abstention: hand-written unanswerable,M2_B512,132,15,1.0,1.0,1.0,n/a (not judge-based),,False
+human_reviewed,correct_abstention_removal_based,Correct abstention: removal-based unanswerable,C0,132,18,0.0,0.0,0.0,n/a (not judge-based),,False
+human_reviewed,correct_abstention_removal_based,Correct abstention: removal-based unanswerable,dense_top5_C1,132,18,0.6111111111111112,0.3888888888888889,0.8333333333333334,n/a (not judge-based),,False
+human_reviewed,correct_abstention_removal_based,Correct abstention: removal-based unanswerable,M1_B512,132,18,0.7222222222222222,0.5,0.8888888888888888,n/a (not judge-based),,False
+human_reviewed,correct_abstention_removal_based,Correct abstention: removal-based unanswerable,M2_B512,132,18,0.5555555555555556,0.3333333333333333,0.7777777777777778,n/a (not judge-based),,False
+human_reviewed,judge_abstain_appropriate_hand_written,Judge abstain-appropriate: hand-written unanswerable,C0,132,15,0.13333333333333333,0.0,0.3333333333333333,"100.0% [94.0, 100.0]",abstain_exact,True
+human_reviewed,judge_abstain_appropriate_hand_written,Judge abstain-appropriate: hand-written unanswerable,dense_top5_C1,132,15,0.9333333333333333,0.8,1.0,"100.0% [94.0, 100.0]",abstain_exact,True
+human_reviewed,judge_abstain_appropriate_hand_written,Judge abstain-appropriate: hand-written unanswerable,M1_B512,132,15,1.0,1.0,1.0,"100.0% [94.0, 100.0]",abstain_exact,True
+human_reviewed,judge_abstain_appropriate_hand_written,Judge abstain-appropriate: hand-written unanswerable,M2_B512,132,15,0.9333333333333333,0.8,1.0,"100.0% [94.0, 100.0]",abstain_exact,True
+human_reviewed,judge_abstain_appropriate_removal_based,Judge abstain-appropriate: removal-based unanswerable,C0,132,18,0.0,0.0,0.0,"100.0% [94.0, 100.0]",abstain_exact,True
+human_reviewed,judge_abstain_appropriate_removal_based,Judge abstain-appropriate: removal-based unanswerable,dense_top5_C1,132,18,0.5,0.2777777777777778,0.7222222222222222,"100.0% [94.0, 100.0]",abstain_exact,True
+human_reviewed,judge_abstain_appropriate_removal_based,Judge abstain-appropriate: removal-based unanswerable,M1_B512,132,18,0.6111111111111112,0.3888888888888889,0.8333333333333334,"100.0% [94.0, 100.0]",abstain_exact,True
+human_reviewed,judge_abstain_appropriate_removal_based,Judge abstain-appropriate: removal-based unanswerable,M2_B512,132,18,0.5,0.2777777777777778,0.7222222222222222,"100.0% [94.0, 100.0]",abstain_exact,True
+human_reviewed,hallucination_unanswerable,Hallucination: answered unanswerable item,C0,132,33,0.9393939393939394,0.8484848484848485,1.0,n/a (not judge-based),,False
+human_reviewed,hallucination_unanswerable,Hallucination: answered unanswerable item,dense_top5_C1,132,33,0.24242424242424243,0.09090909090909091,0.3939393939393939,n/a (not judge-based),,False
+human_reviewed,hallucination_unanswerable,Hallucination: answered unanswerable item,M1_B512,132,33,0.15151515151515152,0.030303030303030304,0.2727272727272727,n/a (not judge-based),,False
+human_reviewed,hallucination_unanswerable,Hallucination: answered unanswerable item,M2_B512,132,33,0.24242424242424243,0.09090909090909091,0.3939393939393939,n/a (not judge-based),,False
+human_reviewed,mean_prompt_tokens,Mean prompt tokens,C0,132,132,51.04545454545455,50.25757575757576,51.86363636363637,n/a (not judge-based),,False
+human_reviewed,mean_prompt_tokens,Mean prompt tokens,dense_top5_C1,132,132,823.7121212121212,773.9831439393939,875.9859848484848,n/a (not judge-based),,False
+human_reviewed,mean_prompt_tokens,Mean prompt tokens,M1_B512,132,132,426.8787878787879,423.5755681818182,430.1287878787879,n/a (not judge-based),,False
+human_reviewed,mean_prompt_tokens,Mean prompt tokens,M2_B512,132,132,426.6363636363636,423.1136363636364,430.0984848484849,n/a (not judge-based),,False
+human_reviewed,mean_output_tokens,Mean output tokens,C0,132,132,16.772727272727273,14.742234848484848,18.893939393939394,n/a (not judge-based),,False
+human_reviewed,mean_output_tokens,Mean output tokens,dense_top5_C1,132,132,8.477272727272727,7.3106060606060606,9.893939393939394,n/a (not judge-based),,False
+human_reviewed,mean_output_tokens,Mean output tokens,M1_B512,132,132,7.9393939393939394,6.878787878787879,9.234848484848484,n/a (not judge-based),,False
+human_reviewed,mean_output_tokens,Mean output tokens,M2_B512,132,132,7.96969696969697,6.954545454545454,9.272727272727273,n/a (not judge-based),,False
+human_reviewed,cost_per_correct_answer,Cost per correct answer (all items),C0,132,48,0.00010428124999999999,8.329210901386749e-05,0.00013629067834281653,"91.7% [81.9, 96.4]",correct_exact,True
+human_reviewed,cost_per_correct_answer,Cost per correct answer (all items),dense_top5_C1,132,110,0.00026237272727272726,0.00023794538485330505,0.0002909890749952399,"91.7% [81.9, 96.4]",correct_exact,True
+human_reviewed,cost_per_correct_answer,Cost per correct answer (all items),M1_B512,132,112,0.0001398125,0.0001304103835227273,0.00015133618065187238,"91.7% [81.9, 96.4]",correct_exact,True
+human_reviewed,cost_per_correct_answer,Cost per correct answer (all items),M2_B512,132,101,0.00015501980198019802,0.00014161556818181818,0.0001712834722222222,"91.7% [81.9, 96.4]",correct_exact,True

@@ -1,0 +1,9 @@
+arm,item_type,n,abstained_n,answered_n,answered_answer_matches_hidden_gold_yes_n,answered_answer_matches_hidden_gold_no_n,answered_context_contained_hidden_gold_yes_n,answered_context_contained_hidden_gold_no_n
+C0,hand_written,15,2,13,n/a,n/a,n/a,n/a
+C0,removal_based,36,0,36,5,31,0,36
+dense_top5_C1,hand_written,15,14,1,n/a,n/a,n/a,n/a
+dense_top5_C1,removal_based,36,20,16,8,8,12,4
+M1_B512,hand_written,15,15,0,n/a,n/a,n/a,n/a
+M1_B512,removal_based,36,24,12,6,6,8,4
+M2_B512,hand_written,15,15,0,n/a,n/a,n/a,n/a
+M2_B512,removal_based,36,18,18,7,11,8,10

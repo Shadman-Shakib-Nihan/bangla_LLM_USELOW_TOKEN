@@ -1,0 +1,38 @@
+{
+  "correct_exact": {
+    "name": "correct_exact",
+    "successes": 55,
+    "total": 60,
+    "estimate": 0.9166666666666666,
+    "ci_low": 0.8193105798166558,
+    "ci_high": 0.9638795433982692,
+    "kappa": 0.864925709140027
+  },
+  "correct_lenient_yes_partly": {
+    "name": "correct_lenient_yes_partly",
+    "successes": 56,
+    "total": 60,
+    "estimate": 0.9333333333333333,
+    "ci_low": 0.8407464268680283,
+    "ci_high": 0.9737713012754938,
+    "kappa": 0.8840579710144928
+  },
+  "supported_exact": {
+    "name": "supported_exact",
+    "successes": 56,
+    "total": 60,
+    "estimate": 0.9333333333333333,
+    "ci_low": 0.8407464268680283,
+    "ci_high": 0.9737713012754938,
+    "kappa": 0.8781725888324873
+  },
+  "abstain_exact": {
+    "name": "abstain_exact",
+    "successes": 60,
+    "total": 60,
+    "estimate": 1.0,
+    "ci_low": 0.93982814785791,
+    "ci_high": 0.9999999999999998,
+    "kappa": 1.0
+  }
+}

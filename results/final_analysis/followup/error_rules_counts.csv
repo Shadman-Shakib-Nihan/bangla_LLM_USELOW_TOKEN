@@ -1,0 +1,7 @@
+category,subcategory,exact_rule,c0_included,denominator,C0_count,dense_top5_C1_count,M1_B512_count,M2_B512_count
+retrieval_miss,all answerable misses,answerable AND normalized_gold_answer NOT IN normalized_context_sent(arm),yes,C0=224; dense_top5_C1=224; M1_B512=224; M2_B512=224,224,26,31,42
+compression_dropped_answer,all compression drops,answerable AND normalized_gold_answer IN dense_top5_C1_context_sent AND normalized_gold_answer NOT IN M1/M2_context_sent,no,C0=n/a; dense_top5_C1=n/a; M1_B512=198; M2_B512=198,0,0,5,22
+ignored_context,wrong or abstained with gold present,answerable AND normalized_gold_answer IN arm_context_sent AND judge_correct != yes,yes,C0=0; dense_top5_C1=198; M1_B512=193; M2_B512=182,0,17,12,17
+wrong_abstention,appropriate,answerable AND arm_abstention_sentinel AND normalized_gold_answer NOT IN arm_context_sent,yes,C0=1; dense_top5_C1=32; M1_B512=33; M2_B512=44,1,24,29,33
+wrong_abstention,inappropriate,answerable AND arm_abstention_sentinel AND normalized_gold_answer IN arm_context_sent,yes,C0=1; dense_top5_C1=32; M1_B512=33; M2_B512=44,0,8,4,11
+hallucination_unanswerable,all answered unanswerables,unanswerable AND NOT arm_abstention_sentinel,yes,C0=51; dense_top5_C1=51; M1_B512=51; M2_B512=51,49,17,12,18

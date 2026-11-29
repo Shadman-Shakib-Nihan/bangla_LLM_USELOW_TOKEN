@@ -1,0 +1,52 @@
+{
+  "retrieval_miss": {
+    "rows": 323,
+    "by_arm": {
+      "C0": 224,
+      "dense_top5_C1": 26,
+      "M1_B512": 31,
+      "M2_B512": 42
+    },
+    "unique_items": 224
+  },
+  "compression_dropped_answer": {
+    "rows": 27,
+    "by_arm": {
+      "C0": 0,
+      "dense_top5_C1": 0,
+      "M1_B512": 5,
+      "M2_B512": 22
+    },
+    "unique_items": 25
+  },
+  "ignored_context": {
+    "rows": 46,
+    "by_arm": {
+      "C0": 0,
+      "dense_top5_C1": 17,
+      "M1_B512": 12,
+      "M2_B512": 17
+    },
+    "unique_items": 27
+  },
+  "wrong_abstention": {
+    "rows": 110,
+    "by_arm": {
+      "C0": 1,
+      "dense_top5_C1": 32,
+      "M1_B512": 33,
+      "M2_B512": 44
+    },
+    "unique_items": 57
+  },
+  "hallucination_unanswerable": {
+    "rows": 96,
+    "by_arm": {
+      "C0": 49,
+      "dense_top5_C1": 17,
+      "M1_B512": 12,
+      "M2_B512": 18
+    },
+    "unique_items": 50
+  }
+}

@@ -1,0 +1,21 @@
+field,value
+rows_per_arm,"{""C0"": 275, ""dense_top5_C1"": 275, ""M1_B512"": 275, ""M2_B512"": 275}"
+expected_keys,1100
+generation_rows,1100
+judge_rows,1100
+generation_unique_keys,1100
+judge_unique_keys,1100
+duplicate_generation_rows,0
+duplicate_judge_rows,0
+unparseable_judge_outputs,0
+judge_prompt_hash_ok,1100
+missing_generation_items,0
+missing_judge_items,0
+extra_generation_items,0
+extra_judge_items,0
+generation_judge_key_mismatch,0
+stage0_nonactive_archived_rows,67
+connected_clusters,275
+cluster_size_counts,"{""1"": 275}"
+fix_rows,"{""ids"": [""A:634496#4:190"", ""cd_0130"", ""A:282592#1:31""], ""in_test"": [], ""action"": ""none; no fix row is in the frozen test split""}"
+gold_typo,"{""item"": ""cd_0058"", ""in_test"": false, ""action"": ""none; no gold_typo item is in the frozen test split""}"

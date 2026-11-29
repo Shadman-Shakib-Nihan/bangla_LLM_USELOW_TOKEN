@@ -1,0 +1,5 @@
+arm,answerable_n,retrieval_miss_n,gold_in_context_n,retrieval_miss_rate
+C0,224,224,0,1.0000
+dense_top5_C1,224,26,198,0.1161
+M1_B512,224,31,193,0.1384
+M2_B512,224,42,182,0.1875
