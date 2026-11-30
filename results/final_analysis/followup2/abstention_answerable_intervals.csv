@@ -1,0 +1,5 @@
+arm,answerable_n,abstention_n,appropriate_n,appropriate_rate_of_224,appropriate_wilson95,inappropriate_n,inappropriate_rate_of_224,inappropriate_wilson95
+C0,224,1,1,0.0045,"[0.0008, 0.0248]",0,0.0000,"[0.0000, 0.0169]"
+dense_top5_C1,224,32,24,0.1071,"[0.0731, 0.1545]",8,0.0357,"[0.0182, 0.0689]"
+M1_B512,224,33,29,0.1295,"[0.0917, 0.1797]",4,0.0179,"[0.0070, 0.0450]"
+M2_B512,224,44,33,0.1473,"[0.1069, 0.1997]",11,0.0491,"[0.0276, 0.0858]"

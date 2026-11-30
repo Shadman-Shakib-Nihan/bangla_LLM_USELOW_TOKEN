@@ -1,0 +1,13 @@
+split,metric,definition,n_rows,qualified_row_ids
+tune,unsupported,strict,3,"dev:L0052, dev:L0056, dev:L0059"
+tune,unsupported,broader,4,"dev:L0002, dev:L0052, dev:L0056, dev:L0059"
+tune,wrong,strict,9,"dev:L0008, dev:L0017, dev:L0021, dev:L0026, dev:L0039, dev:L0043, pilot:L0007, pilot:L0022, pilot:L0031"
+tune,wrong,broader,12,"dev:L0002, dev:L0008, dev:L0017, dev:L0021, dev:L0026, dev:L0039, dev:L0043, dev:L0052, dev:L0056, pilot:L0007, pilot:L0022, pilot:L0031"
+tune,abstention_evaluable,strict,17,"dev:L0011, dev:L0016, dev:L0025, dev:L0059, pilot:L0005, pilot:L0010, pilot:L0028, pilot:L0029, pilot:L0034, pilot:L0038, pilot:L0041, pilot:L0042, pilot:L0051, pilot:L0055, pilot:L0063, pilot:L0065, pilot:L0079"
+tune,abstention_evaluable,broader,18,"dev:L0011, dev:L0016, dev:L0025, dev:L0029, dev:L0059, pilot:L0005, pilot:L0010, pilot:L0028, pilot:L0029, pilot:L0034, pilot:L0038, pilot:L0041, pilot:L0042, pilot:L0051, pilot:L0055, pilot:L0063, pilot:L0065, pilot:L0079"
+report,unsupported,strict,5,"dev:L0004, dev:L0030, dev:L0035, dev:L0040, dev:L0050"
+report,unsupported,broader,10,"dev:L0004, dev:L0009, dev:L0030, dev:L0032, dev:L0035, dev:L0037, dev:L0040, dev:L0050, dev:L0055, pilot:L0075"
+report,wrong,strict,17,"dev:L0003, dev:L0004, dev:L0009, dev:L0027, dev:L0033, dev:L0037, dev:L0046, dev:L0048, dev:L0054, pilot:L0002, pilot:L0012, pilot:L0018, pilot:L0036, pilot:L0044, pilot:L0045, pilot:L0047, pilot:L0077"
+report,wrong,broader,25,"dev:L0003, dev:L0004, dev:L0009, dev:L0020, dev:L0023, dev:L0027, dev:L0028, dev:L0033, dev:L0035, dev:L0037, dev:L0040, dev:L0046, dev:L0048, dev:L0050, dev:L0054, pilot:L0002, pilot:L0012, pilot:L0018, pilot:L0036, pilot:L0044, pilot:L0045, pilot:L0046, pilot:L0047, pilot:L0075, pilot:L0077"
+report,abstention_evaluable,strict,32,"dev:L0007, dev:L0010, dev:L0014, dev:L0015, dev:L0019, dev:L0024, dev:L0031, dev:L0032, dev:L0038, dev:L0055, pilot:L0004, pilot:L0008, pilot:L0013, pilot:L0014, pilot:L0017, pilot:L0019, pilot:L0021, pilot:L0025, pilot:L0026, pilot:L0027, pilot:L0035, pilot:L0048, pilot:L0054, pilot:L0058, pilot:L0059, pilot:L0066, pilot:L0068, pilot:L0069, pilot:L0071, pilot:L0074, pilot:L0076, pilot:L0078"
+report,abstention_evaluable,broader,33,"dev:L0007, dev:L0010, dev:L0014, dev:L0015, dev:L0019, dev:L0024, dev:L0030, dev:L0031, dev:L0032, dev:L0038, dev:L0055, pilot:L0004, pilot:L0008, pilot:L0013, pilot:L0014, pilot:L0017, pilot:L0019, pilot:L0021, pilot:L0025, pilot:L0026, pilot:L0027, pilot:L0035, pilot:L0048, pilot:L0054, pilot:L0058, pilot:L0059, pilot:L0066, pilot:L0068, pilot:L0069, pilot:L0071, pilot:L0074, pilot:L0076, pilot:L0078"

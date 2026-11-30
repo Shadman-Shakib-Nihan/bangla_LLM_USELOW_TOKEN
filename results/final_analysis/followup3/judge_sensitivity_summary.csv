@@ -1,0 +1,13 @@
+split,metric,definition,n_rows,judge_agrees_n,judge_disagrees_n,agreement,wilson95,human_rule,judge_agree_rule
+tune,unsupported,strict,3,0,3,0.0000,"[0.0000, 0.5615]",{no},{no}
+tune,unsupported,broader,4,0,4,0.0000,"[0.0000, 0.4899]","{no, partly}","{no, partly}"
+tune,wrong,strict,9,8,1,0.8889,"[0.5650, 0.9801]",{no},{no}
+tune,wrong,broader,12,8,4,0.6667,"[0.3906, 0.8619]","{no, partly}","{no, partly}"
+tune,abstention_evaluable,strict,17,16,1,0.9412,"[0.7302, 0.9895]","{no, yes}","{no, yes}"
+tune,abstention_evaluable,broader,18,16,2,0.8889,"[0.6720, 0.9690]","{no, yes}","{no, yes}"
+report,unsupported,strict,5,0,5,0.0000,"[0.0000, 0.4345]",{no},{no}
+report,unsupported,broader,10,0,10,0.0000,"[0.0000, 0.2775]","{no, partly}","{no, partly}"
+report,wrong,strict,17,16,1,0.9412,"[0.7302, 0.9895]",{no},{no}
+report,wrong,broader,25,17,8,0.6800,"[0.4841, 0.8279]","{no, partly}","{no, partly}"
+report,abstention_evaluable,strict,32,30,2,0.9375,"[0.7985, 0.9827]","{no, yes}","{no, yes}"
+report,abstention_evaluable,broader,33,30,3,0.9091,"[0.7643, 0.9686]","{no, yes}","{no, yes}"

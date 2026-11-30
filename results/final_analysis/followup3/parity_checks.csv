@@ -1,0 +1,10 @@
+item,phase4,final_run,evidence,result
+M2 selection code,src.compression.m2_e5,src.compression.m2_e5 imported by results/final_run/run_final.py,same compression.py SHA-256; both call m2_e5 with O200k count/truncate,same
+M1 selection code,phase4_context_compression.m1_with_spans,src.compression.m1_hard_budget,identical contexts on 133/133 items,different function; same context at 512 tokens
+Sentence splitter,src.compression.split_sentences,src.compression.split_sentences,same compression.py SHA-256,same
+Budget tokenizer,phase4_context_compression.O200k,phase4_context_compression.O200k imported by run_final.py,o200k_base; tiktoken 0.14.0,same
+Budget,512 o200k tokens,512 o200k tokens,"frozen final_run_config.json budgets {256,512,1024}",same
+Passage top-k,first 10 from frozen phase3 top-100 ranking,first 10 from recomputed dense top-100 ranking,dense top-10 hash matched frozen context on 133/133 items,same top-k; different retrieval provenance
+Sentence scorer,cached Phase 3 query vectors and E5 sentence vectors,E5(QUERY_PREFIX + question) and E5('passage: ' + sentence) computed offline,M2 context matched frozen context on 133/133 items,different query-vector source for A-test items
+M2 sentence order,restore selected sentences to original passage/sentence order,same m2_e5 ordering,same compression.py SHA-256,same
+Answer matcher,src.compression.contains_answer normalization,src.phase5_eval.normalize_answer punctuation stripping,different normalization functions,different metric implementation; Phase 4 matcher used in this check

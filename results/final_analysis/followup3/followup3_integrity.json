@@ -1,0 +1,37 @@
+{
+  "protected_hashes_before": 20,
+  "protected_hashes_after": 20,
+  "api_calls_made": 0,
+  "row_counts": {
+    "holm_paired_tests.csv": 12,
+    "parity_files.csv": 5,
+    "parity_checks.csv": 9,
+    "phase4_tydi_parity_recall.csv": 2,
+    "phase4_tydi_parity_summary.csv": 11,
+    "phase4_tydi_parity_detail.csv": 133,
+    "judge_sensitivity_definitions.csv": 6,
+    "judge_sensitivity_summary.csv": 12,
+    "judge_confusion_counts.csv": 110,
+    "judge_sensitivity_row_ids.csv": 12,
+    "judge_sensitivity_rows.csv": 185
+  },
+  "labeling_sheet": {
+    "shuffle_seed": 20261130,
+    "rows": 3,
+    "config_hidden": true,
+    "judge_output_hidden": true,
+    "empty_human_supported_cells": 3,
+    "empty_human_correct_cells": 3,
+    "headers": [
+      "sheet_row_id",
+      "qualified_row_id",
+      "question",
+      "gold_answer",
+      "context_sent",
+      "model_answer",
+      "human_supported",
+      "human_correct"
+    ]
+  },
+  "report": "followup3_tables.md"
+}

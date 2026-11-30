@@ -1,0 +1,6 @@
+path,role,sha256,usage
+bangla-rag/experiments/phase4_context_compression.py,Phase 4 O200k/E5Encoder/m1_with_spans; final-run imports the same module,2f3ea28dfbc3c401d91f1e2c6d3dfdb88a314fd5d82b97ff9f90039df9ad0a1f,same physical file
+bangla-rag/src/compression.py,"m2_e5, split_sentences, build_candidates, contains_answer, m1_hard_budget",2db457cd73ca134a376259bb17abce550a58dac95693d847e0717c41108065c0,same physical module
+bangla-rag/src/batch2_text.py,E5_QUERY_PREFIX,251de0b341fd101bc400708785aeaf1ed20d3ea93f3cd68bf8be2a419a6f70da,same physical module
+results/final_run/run_final.py,final-run build_contexts caller,e6221817b4e0e9d7453d5e48a419c9b2d93a1eb2aa454c2c96eacd9630134714,final-run only
+results/final_plan/final_run_config.json,frozen budgets and active arms,e8ef0d4251c108e7d40ca3e2adf44d1c786ebd75e39ab93bb6b81047936de0c4,final-run only

@@ -1,0 +1,5 @@
+arm,gen_input_tokens,gen_output_thinking_tokens,gen_cost_usd,judge_input_tokens,judge_output_thinking_tokens,judge_cost_usd,total_cost_usd,strict_correct_all_n,strict_accuracy_all,strict_correct_answerable_n,strict_accuracy_answerable,cost_per_all_correct_usd,cost_per_answerable_correct_usd
+C0,14049,4778,0.010679,149805,16929,0.087264,0.097943,108,0.3927,106,0.4732,0.000907,0.000924
+dense_top5_C1,235346,2369,0.062390,365119,17067,0.152203,0.214593,215,0.7818,181,0.8080,0.000998,0.001186
+M1_B512,117558,2235,0.032742,247197,16880,0.116359,0.149101,220,0.8000,181,0.8080,0.000678,0.000824
+M2_B512,117358,2174,0.032289,246936,16861,0.115024,0.147314,200,0.7273,167,0.7455,0.000737,0.000882

@@ -1,0 +1,5 @@
+source_group,arm,answerable_n,gold_in_context_n,recall,wilson95
+TyDi,M1_B512,133,115,0.8647,"[0.7962, 0.9126]"
+TyDi,M2_B512,133,108,0.8120,"[0.7372, 0.8693]"
+drafted,M1_B512,91,78,0.8571,"[0.7708, 0.9146]"
+drafted,M2_B512,91,74,0.8132,"[0.7210, 0.8800]"

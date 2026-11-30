@@ -1,0 +1,13 @@
+stat,value
+failure_items,22
+top10_passages,220
+top10_sentences_total,1356
+sentences_per_passage_mean,6.1636
+sentences_per_passage_min,1
+sentences_per_passage_max,31
+danda_boundaries,1337
+other_boundaries,51
+danda_boundary_share,0.9633
+other_boundary_share,0.0367
+passages_with_danda_share,0.9909
+passages_with_other_share,0.1364

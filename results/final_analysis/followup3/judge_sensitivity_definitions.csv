@@ -1,0 +1,7 @@
+metric,definition,human_labels,judge_agree_labels,human_column,judge_column,judge_labels
+unsupported,strict,['no'],['no'],human_supported,judge_supported,"['n/a', 'no', 'partly', 'yes']"
+unsupported,broader,"['no', 'partly']","['no', 'partly']",human_supported,judge_supported,"['n/a', 'no', 'partly', 'yes']"
+wrong,strict,['no'],['no'],human_correct,judge_correct,"['abstained', 'no', 'partly', 'yes']"
+wrong,broader,"['no', 'partly']","['no', 'partly']",human_correct,judge_correct,"['abstained', 'no', 'partly', 'yes']"
+abstention_evaluable,strict,"['no', 'yes']","['no', 'yes']",human_abstain_appropriate,judge_abstain_appropriate,"['n/a', 'no', 'yes']"
+abstention_evaluable,broader,"['no', 'yes']","['no', 'yes']",human_abstain_appropriate,judge_abstain_appropriate,"['n/a', 'no', 'yes']"

@@ -1,0 +1,5 @@
+arm,judge_correct_yes_gold_absent_n,supported_yes_paraphrase_n,supported_na_possible_memory_n,supported_partly_n,supported_no_n,supported_other_n,paraphrase_rate,possible_memory_rate
+C0,106,0,106,0,0,0,0.0000,1.0000
+dense_top5_C1,0,0,0,0,0,0,n/a,n/a
+M1_B512,0,0,0,0,0,0,n/a,n/a
+M2_B512,2,2,0,0,0,0,1.0000,0.0000

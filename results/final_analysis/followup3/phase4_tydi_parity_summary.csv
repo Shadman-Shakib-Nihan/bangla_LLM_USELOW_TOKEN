@@ -1,0 +1,12 @@
+stat,value
+ty_di_test_items,133
+dense_top10_hash_matches,133
+m1_phase4_vs_final_function_matches,133
+m1_vs_frozen_context_matches,133
+m2_vs_frozen_context_matches,133
+e5_model,intfloat/multilingual-e5-small
+e5_query_prefix,query: 
+e5_sentence_prefix,passage: 
+e5_max_seq_len,512
+o200k_version,0.14.0
+api_calls_made,0
