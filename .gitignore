@@ -24,3 +24,5 @@ logs/
 .vscode/
 .ipynb_checkpoints/
 results/final_run/state/*.lock
+
+/papers/
