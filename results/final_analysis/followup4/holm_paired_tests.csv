@@ -1,0 +1,13 @@
+outcome,comparison,test_class,n_items,delta,raw_ci95,raw_p_bootstrap,holm5_adjusted_p,holm6_adjusted_p,bootstrap_resamples
+judge_correct_yes_answerable,M1_B512 - dense_top5_C1,primary,224,0.000000,"[-0.031250, 0.031250]",1.000000,1.000000,1.000000,10000
+judge_correct_yes_answerable,M1_B512 - M2_B512,primary,224,0.062500,"[0.013393, 0.116071]",0.018000,0.036000,0.040200,10000
+judge_correct_yes_answerable,dense_top5_C1 - C0,primary,224,0.334821,"[0.254464, 0.415179]",<0.001,0.000500,0.000600,10000
+judge_correct_yes_answerable,M1_B512 - C0,primary,224,0.334821,"[0.254464, 0.415179]",<0.001,0.000500,0.000600,10000
+judge_correct_yes_answerable,M2_B512 - C0,primary,224,0.272321,"[0.191964, 0.352679]",<0.001,0.000500,0.000600,10000
+judge_correct_yes_answerable,dense_top5_C1 - M2_B512,secondary_remaining,224,0.062500,"[0.013393, 0.111607]",0.013400,n/a,0.040200,10000
+judge_correct_yes_or_partly_answerable,M1_B512 - dense_top5_C1,primary,224,0.000000,"[-0.026786, 0.026786]",1.000000,1.000000,1.000000,10000
+judge_correct_yes_or_partly_answerable,M1_B512 - M2_B512,primary,224,0.062500,"[0.013393, 0.111607]",0.015600,0.031200,0.033000,10000
+judge_correct_yes_or_partly_answerable,dense_top5_C1 - C0,primary,224,0.303571,"[0.223214, 0.383929]",<0.001,0.000500,0.000600,10000
+judge_correct_yes_or_partly_answerable,M1_B512 - C0,primary,224,0.303571,"[0.227679, 0.379464]",<0.001,0.000500,0.000600,10000
+judge_correct_yes_or_partly_answerable,M2_B512 - C0,primary,224,0.241071,"[0.156250, 0.321429]",<0.001,0.000500,0.000600,10000
+judge_correct_yes_or_partly_answerable,dense_top5_C1 - M2_B512,secondary_remaining,224,0.062500,"[0.017857, 0.111607]",0.011000,n/a,0.033000,10000

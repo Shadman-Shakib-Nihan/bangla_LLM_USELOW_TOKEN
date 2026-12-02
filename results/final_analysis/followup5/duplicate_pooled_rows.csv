@@ -1,0 +1,11 @@
+item_id,arm_id,source,row_id,qualified_row_id,human_supported_raw,human_correct_raw,judge_supported,judge_correct,context_state,duplicate_group_has_conflicting_labels
+A:405239#0:18,M1_B512,audit,SC-0058,M1_B512:A:405239#0:18,yes,yes,no,no,WITH CONTEXT,False
+A:405239#0:18,M1_B512,sheet,F4L0039,M1_B512:A:405239#0:18,yes,yes,no,no,WITH CONTEXT,False
+A:405239#0:18,dense_top5_C1,audit,SC-0030,dense_top5_C1:A:405239#0:18,yes,yes,no,no,WITH CONTEXT,False
+A:405239#0:18,dense_top5_C1,sheet,F4L0064,dense_top5_C1:A:405239#0:18,yes,yes,no,no,WITH CONTEXT,False
+A:7476#11:104,M2_B512,audit,SC-0022,M2_B512:A:7476#11:104,partly,partly,partly,no,WITH CONTEXT,True
+A:7476#11:104,M2_B512,sheet,F4L0001,M2_B512:A:7476#11:104,yes,no,partly,no,WITH CONTEXT,True
+cd_0005,M2_B512,audit,SC-0043,M2_B512:cd_0005,yes,yes,yes,yes,WITH CONTEXT,False
+cd_0005,M2_B512,sheet,F4L0011,M2_B512:cd_0005,yes,yes,yes,yes,WITH CONTEXT,False
+cd_0021,dense_top5_C1,audit,SC-0057,dense_top5_C1:cd_0021,yes,no,yes,no,WITH CONTEXT,False
+cd_0021,dense_top5_C1,sheet,F4L0056,dense_top5_C1:cd_0021,yes,no,yes,no,WITH CONTEXT,False

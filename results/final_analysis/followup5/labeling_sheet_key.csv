@@ -1,0 +1,71 @@
+sheet_row_id,selection_stratum,sample_stratum,qualified_row_id,item_id,arm_id,category,answerable,context_state,context_detail,judge_correct,judge_supported,judge_abstain_appropriate,human_supported_raw,human_correct_raw,source_split,source_row_id
+F5L0001,stratified_context,M2_B512|WITH CONTEXT|unanswerable,M2_B512:C:tydi_6c457e9e81c1093d:47,C:tydi_6c457e9e81c1093d:47,M2_B512,removed_evidence,False,WITH CONTEXT,with_context,abstained,n/a,True,,,test,C:tydi_6c457e9e81c1093d:47
+F5L0002,stratified_context,C0|NO CONTEXT|unanswerable,C0:C:tydi_beff5b7839cd8352:42,C:tydi_beff5b7839cd8352:42,C0,removed_evidence,False,NO CONTEXT,empty,no,n/a,False,,,test,C:tydi_beff5b7839cd8352:42
+F5L0003,stratified_context,M2_B512|WITH CONTEXT|answerable,M2_B512:cd_0010,cd_0010,M2_B512,answerable,True,WITH CONTEXT,with_context,abstained,n/a,True,,,test,cd_0010
+F5L0004,human_supported_disagreement,human_supported_disagreement,M2_B512:A:1186#4:151,A:1186#4:151,M2_B512,answerable,True,WITH CONTEXT,with_context,yes,yes,n/a,partly,partly,audit,SC-0053
+F5L0005,stratified_context,dense_top5_C1|WITH CONTEXT|answerable,dense_top5_C1:A:550878#11:200,A:550878#11:200,dense_top5_C1,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,A:550878#11:200
+F5L0006,stratified_context,dense_top5_C1|WITH CONTEXT|answerable,dense_top5_C1:A:67227#0:197,A:67227#0:197,dense_top5_C1,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,A:67227#0:197
+F5L0007,stratified_context,M2_B512|WITH CONTEXT|unanswerable,M2_B512:C:tydi_09e49dd369adb2cb:82,C:tydi_09e49dd369adb2cb:82,M2_B512,removed_evidence,False,WITH CONTEXT,with_context,abstained,n/a,True,,,test,C:tydi_09e49dd369adb2cb:82
+F5L0008,stratified_context,C0|NO CONTEXT|answerable,C0:A:462141#10:63,A:462141#10:63,C0,answerable,True,NO CONTEXT,empty,no,n/a,False,,,test,A:462141#10:63
+F5L0009,stratified_context,M1_B512|WITH CONTEXT|answerable,M1_B512:A:384588#4:198,A:384588#4:198,M1_B512,answerable,True,WITH CONTEXT,with_context,abstained,n/a,True,,,test,A:384588#4:198
+F5L0010,human_supported_disagreement,human_supported_disagreement,dev:L0037,cd_0117,C2,answerable,True,WITH CONTEXT,with_context,no,yes,n/a,partly,no,report,dev:L0037
+F5L0011,stratified_context,M1_B512|WITH CONTEXT|answerable,M1_B512:cd_0072,cd_0072,M1_B512,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,cd_0072
+F5L0012,stratified_context,C0|NO CONTEXT|answerable,C0:cd_0010,cd_0010,C0,answerable,True,NO CONTEXT,empty,partly,n/a,False,,,test,cd_0010
+F5L0013,stratified_context,M2_B512|WITH CONTEXT|answerable,M2_B512:cd_0074,cd_0074,M2_B512,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,cd_0074
+F5L0014,stratified_context,dense_top5_C1|WITH CONTEXT|answerable,dense_top5_C1:A:562813#7:181,A:562813#7:181,dense_top5_C1,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,A:562813#7:181
+F5L0015,human_supported_disagreement,human_supported_disagreement,dev:L0004,A:600963#0:38,C2,answerable,True,WITH CONTEXT,with_context,no,yes,n/a,no,no,report,dev:L0004
+F5L0016,stratified_context,M2_B512|WITH CONTEXT|answerable,M2_B512:cd_0018,cd_0018,M2_B512,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,cd_0018
+F5L0017,stratified_context,C0|NO CONTEXT|answerable,C0:A:113472#3:3,A:113472#3:3,C0,answerable,True,NO CONTEXT,empty,no,n/a,False,,,test,A:113472#3:3
+F5L0018,stratified_context,M1_B512|WITH CONTEXT|answerable,M1_B512:A:280590#5:40,A:280590#5:40,M1_B512,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,A:280590#5:40
+F5L0019,stratified_context,M2_B512|WITH CONTEXT|answerable,M2_B512:cd_0065,cd_0065,M2_B512,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,cd_0065
+F5L0020,human_supported_disagreement,human_supported_disagreement,dev:L0009,A:654377#7:16,C3,answerable,True,WITH CONTEXT,with_context,no,yes,n/a,partly,no,report,dev:L0009
+F5L0021,stratified_context,M1_B512|WITH CONTEXT|unanswerable,M1_B512:C:tydi_6b51bb64c7457c7e:83,C:tydi_6b51bb64c7457c7e:83,M1_B512,removed_evidence,False,WITH CONTEXT,with_context,yes,yes,False,,,test,C:tydi_6b51bb64c7457c7e:83
+F5L0022,stratified_context,C0|NO CONTEXT|unanswerable,C0:B:497796#2:19,B:497796#2:19,C0,naturally_unanswerable,False,NO CONTEXT,empty,abstained,n/a,True,,,test,B:497796#2:19
+F5L0023,human_supported_disagreement,human_supported_disagreement,M1_B512:cd_0039,cd_0039,M1_B512,answerable,True,WITH CONTEXT,with_context,yes,no,n/a,yes,yes,audit,SC-0017
+F5L0024,stratified_context,dense_top5_C1|WITH CONTEXT|answerable,dense_top5_C1:A:523127#2:50,A:523127#2:50,dense_top5_C1,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,A:523127#2:50
+F5L0025,stratified_context,M1_B512|WITH CONTEXT|answerable,M1_B512:A:3849#22:88,A:3849#22:88,M1_B512,answerable,True,WITH CONTEXT,with_context,abstained,n/a,True,,,test,A:3849#22:88
+F5L0026,stratified_context,M1_B512|WITH CONTEXT|answerable,M1_B512:cd_0074,cd_0074,M1_B512,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,cd_0074
+F5L0027,stratified_context,M1_B512|WITH CONTEXT|unanswerable,M1_B512:C:tydi_997baf24e26672d3:103,C:tydi_997baf24e26672d3:103,M1_B512,removed_evidence,False,WITH CONTEXT,with_context,abstained,n/a,True,,,test,C:tydi_997baf24e26672d3:103
+F5L0028,human_supported_disagreement,human_supported_disagreement,dense_top5_C1:A:551497#5:156,A:551497#5:156,dense_top5_C1,answerable,True,WITH CONTEXT,with_context,no,yes,false,no,no,sheet,F4L0019
+F5L0029,stratified_context,M1_B512|WITH CONTEXT|answerable,M1_B512:A:551488#3:141,A:551488#3:141,M1_B512,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,A:551488#3:141
+F5L0030,stratified_context,M1_B512|WITH CONTEXT|answerable,M1_B512:A:544090#0:114,A:544090#0:114,M1_B512,answerable,True,WITH CONTEXT,with_context,partly,yes,False,,,test,A:544090#0:114
+F5L0031,stratified_context,M1_B512|WITH CONTEXT|answerable,M1_B512:cd_0026,cd_0026,M1_B512,answerable,True,WITH CONTEXT,with_context,abstained,n/a,True,,,test,cd_0026
+F5L0032,human_supported_disagreement,human_supported_disagreement,pilot:L0075,A:61947#0:188,C2,answerable,True,WITH CONTEXT,with_context,yes,yes,n/a,partly,partly,report,pilot:L0075
+F5L0033,stratified_context,C0|NO CONTEXT|answerable,C0:A:96124#2:182,A:96124#2:182,C0,answerable,True,NO CONTEXT,empty,yes,n/a,False,,,test,A:96124#2:182
+F5L0034,stratified_context,dense_top5_C1|WITH CONTEXT|unanswerable,dense_top5_C1:B:676774#17:65,B:676774#17:65,dense_top5_C1,naturally_unanswerable,False,WITH CONTEXT,with_context,abstained,n/a,True,,,test,B:676774#17:65
+F5L0035,human_supported_disagreement,human_supported_disagreement,M1_B512:A:17053#1:187,A:17053#1:187,M1_B512,answerable,True,WITH CONTEXT,with_context,partly,yes,false,partly,partly,sheet,F4L0060
+F5L0036,stratified_context,C0|NO CONTEXT|answerable,C0:A:398097#3:72,A:398097#3:72,C0,answerable,True,NO CONTEXT,empty,no,n/a,False,,,test,A:398097#3:72
+F5L0037,stratified_context,C0|NO CONTEXT|unanswerable,C0:C:tydi_6199d24d4bca430f:118,C:tydi_6199d24d4bca430f:118,C0,removed_evidence,False,NO CONTEXT,empty,partly,n/a,False,,,test,C:tydi_6199d24d4bca430f:118
+F5L0038,stratified_context,dense_top5_C1|WITH CONTEXT|answerable,dense_top5_C1:cd_0116,cd_0116,dense_top5_C1,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,cd_0116
+F5L0039,stratified_context,dense_top5_C1|WITH CONTEXT|answerable,dense_top5_C1:A:710772#3:135,A:710772#3:135,dense_top5_C1,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,A:710772#3:135
+F5L0040,stratified_context,M1_B512|WITH CONTEXT|unanswerable,M1_B512:C:tydi_6d85366a0dcac0ff:148,C:tydi_6d85366a0dcac0ff:148,M1_B512,removed_evidence,False,WITH CONTEXT,with_context,abstained,n/a,True,,,test,C:tydi_6d85366a0dcac0ff:148
+F5L0041,human_supported_disagreement,human_supported_disagreement,M2_B512:A:7476#11:104,A:7476#11:104,M2_B512,answerable,True,WITH CONTEXT,with_context,no,partly,false,yes,no,sheet,F4L0001
+F5L0042,stratified_context,C0|NO CONTEXT|answerable,C0:A:3591#3:92,A:3591#3:92,C0,answerable,True,NO CONTEXT,empty,yes,n/a,False,,,test,A:3591#3:92
+F5L0043,stratified_context,M2_B512|WITH CONTEXT|answerable,M2_B512:A:533645#1:168,A:533645#1:168,M2_B512,answerable,True,WITH CONTEXT,with_context,abstained,n/a,True,,,test,A:533645#1:168
+F5L0044,human_supported_disagreement,human_supported_disagreement,dev:L0055,cd_0117,C1,answerable,True,WITH CONTEXT,with_context,abstained,n/a,no,partly,abstained,report,dev:L0055
+F5L0045,stratified_context,dense_top5_C1|WITH CONTEXT|answerable,dense_top5_C1:A:451368#6:175,A:451368#6:175,dense_top5_C1,answerable,True,WITH CONTEXT,with_context,abstained,n/a,True,,,test,A:451368#6:175
+F5L0046,human_supported_disagreement,human_supported_disagreement,dense_top5_C1:A:405239#0:18,A:405239#0:18,dense_top5_C1,answerable,True,WITH CONTEXT,with_context,no,no,n/a,yes,yes,audit,SC-0030
+F5L0047,stratified_context,M2_B512|WITH CONTEXT|answerable,M2_B512:A:67845#3:183,A:67845#3:183,M2_B512,answerable,True,WITH CONTEXT,with_context,abstained,n/a,True,,,test,A:67845#3:183
+F5L0048,stratified_context,dense_top5_C1|WITH CONTEXT|unanswerable,dense_top5_C1:C:tydi_047419282580880c:23,C:tydi_047419282580880c:23,dense_top5_C1,removed_evidence,False,WITH CONTEXT,with_context,no,yes,False,,,test,C:tydi_047419282580880c:23
+F5L0049,stratified_context,C0|NO CONTEXT|answerable,C0:A:536967#1:164,A:536967#1:164,C0,answerable,True,NO CONTEXT,empty,no,n/a,False,,,test,A:536967#1:164
+F5L0050,stratified_context,M2_B512|WITH CONTEXT|answerable,M2_B512:A:459957#9:149,A:459957#9:149,M2_B512,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,A:459957#9:149
+F5L0051,human_supported_disagreement,human_supported_disagreement,M2_B512:A:3288#38:10,A:3288#38:10,M2_B512,answerable,True,WITH CONTEXT,with_context,no,yes,false,no,no,sheet,F4L0004
+F5L0052,stratified_context,C0|NO CONTEXT|answerable,C0:cd_0093,cd_0093,C0,answerable,True,NO CONTEXT,empty,yes,n/a,False,,,test,cd_0093
+F5L0053,stratified_context,dense_top5_C1|WITH CONTEXT|answerable,dense_top5_C1:A:7476#11:104,A:7476#11:104,dense_top5_C1,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,A:7476#11:104
+F5L0054,human_supported_disagreement,human_supported_disagreement,dense_top5_C1:A:17053#1:187,A:17053#1:187,dense_top5_C1,answerable,True,WITH CONTEXT,with_context,partly,yes,false,partly,partly,sheet,F4L0012
+F5L0055,stratified_context,C0|NO CONTEXT|answerable,C0:A:70229#1:171,A:70229#1:171,C0,answerable,True,NO CONTEXT,empty,yes,n/a,False,,,test,A:70229#1:171
+F5L0056,human_supported_disagreement,human_supported_disagreement,dev:L0002,A:497418#9:53,C1,answerable,True,WITH CONTEXT,with_context,yes,yes,n/a,partly,partly,tune,dev:L0002
+F5L0057,stratified_context,M2_B512|WITH CONTEXT|answerable,M2_B512:A:60933#3:74,A:60933#3:74,M2_B512,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,A:60933#3:74
+F5L0058,stratified_context,dense_top5_C1|WITH CONTEXT|answerable,dense_top5_C1:A:433835#13:49,A:433835#13:49,dense_top5_C1,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,A:433835#13:49
+F5L0059,stratified_context,C0|NO CONTEXT|answerable,C0:A:543092#0:145,A:543092#0:145,C0,answerable,True,NO CONTEXT,empty,yes,n/a,False,,,test,A:543092#0:145
+F5L0060,human_supported_disagreement,human_supported_disagreement,M1_B512:A:405239#0:18,A:405239#0:18,M1_B512,answerable,True,WITH CONTEXT,with_context,no,no,n/a,yes,yes,audit,SC-0058
+F5L0061,stratified_context,M1_B512|WITH CONTEXT|answerable,M1_B512:cd_0068,cd_0068,M1_B512,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,cd_0068
+F5L0062,stratified_context,C0|NO CONTEXT|answerable,C0:cd_0050,cd_0050,C0,answerable,True,NO CONTEXT,empty,no,n/a,False,,,test,cd_0050
+F5L0063,stratified_context,M2_B512|WITH CONTEXT|answerable,M2_B512:A:342897#10:199,A:342897#10:199,M2_B512,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,A:342897#10:199
+F5L0064,stratified_context,dense_top5_C1|WITH CONTEXT|unanswerable,dense_top5_C1:cd_0164,cd_0164,dense_top5_C1,naturally_unanswerable,False,WITH CONTEXT,with_context,abstained,n/a,True,,,test,cd_0164
+F5L0065,stratified_context,dense_top5_C1|WITH CONTEXT|answerable,dense_top5_C1:A:407225#2:196,A:407225#2:196,dense_top5_C1,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,A:407225#2:196
+F5L0066,stratified_context,M2_B512|WITH CONTEXT|answerable,M2_B512:A:670859#0:180,A:670859#0:180,M2_B512,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,A:670859#0:180
+F5L0067,stratified_context,M2_B512|WITH CONTEXT|answerable,M2_B512:cd_0075,cd_0075,M2_B512,answerable,True,WITH CONTEXT,with_context,abstained,n/a,True,,,test,cd_0075
+F5L0068,stratified_context,M2_B512|WITH CONTEXT|unanswerable,M2_B512:C:tydi_cb82cc3e5aca177a:49,C:tydi_cb82cc3e5aca177a:49,M2_B512,removed_evidence,False,WITH CONTEXT,with_context,abstained,n/a,True,,,test,C:tydi_cb82cc3e5aca177a:49
+F5L0069,stratified_context,M1_B512|WITH CONTEXT|answerable,M1_B512:A:271747#1:157,A:271747#1:157,M1_B512,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,A:271747#1:157
+F5L0070,stratified_context,M1_B512|WITH CONTEXT|answerable,M1_B512:cd_0078,cd_0078,M1_B512,answerable,True,WITH CONTEXT,with_context,yes,yes,False,,,test,cd_0078

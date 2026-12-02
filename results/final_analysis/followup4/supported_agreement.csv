@@ -1,0 +1,7 @@
+split,version,n_rows,agrees_n,agreement,wilson95,kappa,kappa95,confusion
+tune,raw,51,47,0.9216,"[0.8150, 0.9691]",0.8437,"[0.6980, 0.9609]",n/a->n/a:30 | no->n/a:3 | partly->yes:1 | yes->yes:17
+tune,normalized,51,49,0.9608,"[0.8678, 0.9892]",0.9177,"[0.8028, 1.0000]",n/a->n/a:32 | no->n/a:1 | partly->yes:1 | yes->yes:17
+report,raw,89,79,0.8876,"[0.8054, 0.9378]",0.7863,"[0.6709, 0.8925]",n/a->n/a:50 | no->n/a:4 | no->yes:1 | partly->n/a:2 | partly->yes:3 | yes->yes:29
+report,normalized,89,82,0.9213,"[0.8464, 0.9614]",0.8441,"[0.7373, 0.9346]",n/a->n/a:53 | no->n/a:1 | no->yes:1 | partly->n/a:2 | partly->yes:3 | yes->yes:29
+audit,raw,60,56,0.9333,"[0.8407, 0.9738]",0.8782,"[0.7637, 0.9690]",n/a->n/a:30 | partly->partly:1 | partly->yes:1 | yes->no:3 | yes->yes:25
+audit,normalized,60,56,0.9333,"[0.8407, 0.9738]",0.8782,"[0.7637, 0.9690]",n/a->n/a:30 | partly->partly:1 | partly->yes:1 | yes->no:3 | yes->yes:25

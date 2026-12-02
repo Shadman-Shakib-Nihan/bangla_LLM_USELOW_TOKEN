@@ -1,0 +1,6 @@
+item_id,arm_id,audit_row_id,sheet_row_id,qualified_row_id,audit_human_supported,sheet_human_supported,audit_human_correct,sheet_human_correct,audit_judge_supported,sheet_judge_supported,audit_judge_correct,sheet_judge_correct,agrees_supported,agrees_correct
+A:405239#0:18,M1_B512,SC-0058,F4L0039,M1_B512:A:405239#0:18,yes,yes,yes,yes,no,no,no,no,True,True
+A:405239#0:18,dense_top5_C1,SC-0030,F4L0064,dense_top5_C1:A:405239#0:18,yes,yes,yes,yes,no,no,no,no,True,True
+A:7476#11:104,M2_B512,SC-0022,F4L0001,M2_B512:A:7476#11:104,partly,yes,partly,no,partly,partly,no,no,False,False
+cd_0005,M2_B512,SC-0043,F4L0011,M2_B512:cd_0005,yes,yes,yes,yes,yes,yes,yes,yes,True,True
+cd_0021,dense_top5_C1,SC-0057,F4L0056,dense_top5_C1:cd_0021,yes,yes,no,no,yes,yes,no,no,True,True

@@ -1,0 +1,4 @@
+stratum,criterion,rows,dense_top5_C1,M1_B512,M2_B512
+failed,retrieval arm answered answerable judge correct != yes,34,11,10,13
+positive_sample,retrieval arm answered answerable judge correct=yes supported=yes; seeded sample,30,12,11,7
+total,failed plus positive sample,64,23,21,20

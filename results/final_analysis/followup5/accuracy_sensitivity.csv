@@ -1,0 +1,13 @@
+arm,scenario,n_answerable_items,successes,estimate,false_positive_n,positive_sample_n,false_positive_upper_95,substituted_failed_rows,substituted_human_yes,remaining_judge_yes_rows,ci_low,ci_high,ci95,interval_method
+C0,a_as_judged,224,106.0000,0.4732,1,30,0.1722,0,0,106,0.4107,0.5402,"[0.4107, 0.5402]",item-cluster bootstrap 95%; false-positive limit fixed
+C0,b_human_on_34_failed,224,106.0000,0.4732,1,30,0.1722,0,0,106,0.4107,0.5402,"[0.4107, 0.5402]",item-cluster bootstrap 95%; false-positive limit fixed
+C0,c_upper_fp_on_remaining_judge_yes,224,87.7500,0.3917,1,30,0.1722,0,0,106,0.3400,0.4472,"[0.3400, 0.4472]",item-cluster bootstrap 95%; false-positive limit fixed
+dense_top5_C1,a_as_judged,224,181.0000,0.8080,1,30,0.1722,11,2,169,0.7545,0.8571,"[0.7545, 0.8571]",item-cluster bootstrap 95%; false-positive limit fixed
+dense_top5_C1,b_human_on_34_failed,224,183.0000,0.8170,1,30,0.1722,11,2,169,0.7634,0.8661,"[0.7634, 0.8661]",item-cluster bootstrap 95%; false-positive limit fixed
+dense_top5_C1,c_upper_fp_on_remaining_judge_yes,224,153.9034,0.6871,1,30,0.1722,11,2,169,0.6429,0.7294,"[0.6429, 0.7294]",item-cluster bootstrap 95%; false-positive limit fixed
+M1_B512,a_as_judged,224,181.0000,0.8080,1,30,0.1722,10,1,170,0.7545,0.8571,"[0.7545, 0.8571]",item-cluster bootstrap 95%; false-positive limit fixed
+M1_B512,b_human_on_34_failed,224,182.0000,0.8125,1,30,0.1722,10,1,170,0.7589,0.8616,"[0.7589, 0.8616]",item-cluster bootstrap 95%; false-positive limit fixed
+M1_B512,c_upper_fp_on_remaining_judge_yes,224,152.7312,0.6818,1,30,0.1722,10,1,170,0.6381,0.7242,"[0.6381, 0.7242]",item-cluster bootstrap 95%; false-positive limit fixed
+M2_B512,a_as_judged,224,167.0000,0.7455,1,30,0.1722,13,0,160,0.6875,0.7991,"[0.6875, 0.7991]",item-cluster bootstrap 95%; false-positive limit fixed
+M2_B512,b_human_on_34_failed,224,167.0000,0.7455,1,30,0.1722,13,0,160,0.6875,0.7991,"[0.6875, 0.7991]",item-cluster bootstrap 95%; false-positive limit fixed
+M2_B512,c_upper_fp_on_remaining_judge_yes,224,139.4529,0.6226,1,30,0.1722,13,0,160,0.5745,0.6684,"[0.5745, 0.6684]",item-cluster bootstrap 95%; false-positive limit fixed

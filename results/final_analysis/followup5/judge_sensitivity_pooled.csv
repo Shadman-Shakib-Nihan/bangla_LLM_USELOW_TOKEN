@@ -1,0 +1,2 @@
+metric,n_pooled_eligible_unique,n_selected,human_no_n,human_partly_n,judge_flagged_n,judge_not_flagged_n,judge_flag_rate,judge_flag_rate_cp95,duplicate_groups_n,duplicate_rows_n,dedupe_rule
+human_supported_no_or_partly,141,12,3,9,1,11,0.0833,"[0.0021, 0.3848]",5,10,"first source in tune, report, audit, sheet order per (item_id, arm_id)"

@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "api_calls_made": 0,
+  "protected_hashes": {
+    "before_source": 20,
+    "before_clean_copy": 20,
+    "after_clean_copy": 20,
+    "after_source": 20
+  },
+  "reproduced_outputs": 70,
+  "frozen_artifacts_checked": 2,
+  "followup4_label_counts": {
+    "human_supported": {
+      "no": 2,
+      "partly": 2,
+      "yes": 60
+    },
+    "human_correct": {
+      "no": 12,
+      "partly": 20,
+      "yes": 32
+    }
+  },
+  "steps": [
+    {
+      "script": "results/final_analysis/run_stage3_analysis.py",
+      "elapsed_seconds": 3.054,
+      "stdout_tail": "{\n  \"status\": \"stage3_analysis_complete\",\n  \"hashes_before\": 20,\n  \"hashes_after\": 20,\n  \"rows_per_arm\": {\n    \"C0\": 275,\n    \"dense_top5_C1\": 275,\n    \"M1_B512\": 275,\n    \"M2_B512\": 275\n  },\n  \"fix_rows_in_test\": [],\n  \"gold_typo_in_test\": false,\n  \"leakage_items_excluded\": 18,\n  \"output_dir\": \"/private/var/folders/9d/cj_zyvdn30v3725ykpj9k1cm0000gn/T/bangla_llm_release_rebuild_3tm9xmxx/repo/results/final_analysis\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "results/final_analysis/followup/run_followup.py",
+      "elapsed_seconds": 1.886,
+      "stdout_tail": "{\n  \"hashes_before\": 20,\n  \"hashes_after\": 20,\n  \"output_dir\": \"/private/var/folders/9d/cj_zyvdn30v3725ykpj9k1cm0000gn/T/bangla_llm_release_rebuild_3tm9xmxx/repo/results/final_analysis/followup\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "results/final_analysis/followup2/run_followup2.py",
+      "elapsed_seconds": 16.362,
+      "stdout_tail": "{\n  \"protected_hashes_before\": 20,\n  \"protected_hashes_after\": 20,\n  \"m2_failure_items\": 22,\n  \"outputs\": [\n    \"abstention_answerable_intervals.csv\",\n    \"context_budget_512.csv\",\n    \"cost_table.csv\",\n    \"followup2_integrity.json\",\n    \"followup2_tables.md\",\n    \"interval_revisions.csv\",\n    \"judge_correct_gold_absent.csv\",\n    \"judge_validation_denominators.csv\",\n    \"m1_m2_recall_by_group.csv\",\n    \"m2_failure_detail.csv\",\n    \"m2_failure_summary.csv\",\n    \"multiplicity_paired_tests.csv\",\n    \"removal_gold_analysis.csv\"\n  ],\n  \"row_counts\": {\n    \"removal_gold_analysis.csv\": 8,\n    \"interval_revisions.csv\": 56,\n    \"abstention_answerable_intervals.csv\": 4,\n    \"judge_correct_gold_absent.csv\": 4,\n    \"multiplicity_paired_tests.csv\": 12,\n    \"m2_failure_detail.csv\": 22,\n    \"m2_failure_summary.csv\": 12,\n    \"m1_m2_recall_by_group.csv\": 4,\n    \"context_budget_512.csv\": 12,\n    \"cost_table.csv\": 4,\n    \"judge_validation_denominators.csv\": 2\n  }\n}\n",
+      "stderr_tail": "W1202 01:25:59.672000 76286 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.\n\nLoading weights:   0%|          | 0/199 [00:00<?, ?it/s]\nLoading weights:   3%|▎         | 5/199 [00:00<00:31,  6.19it/s]\nLoading weights: 100%|██████████| 199/199 [00:00<00:00, 245.41it/s]\n"
+    },
+    {
+      "script": "results/final_analysis/followup3/run_followup3.py",
+      "elapsed_seconds": 37.692,
+      "stdout_tail": "{\n  \"protected_hashes_before\": 20,\n  \"protected_hashes_after\": 20,\n  \"row_counts\": {\n    \"holm_paired_tests.csv\": 12,\n    \"parity_files.csv\": 5,\n    \"parity_checks.csv\": 9,\n    \"phase4_tydi_parity_recall.csv\": 2,\n    \"phase4_tydi_parity_summary.csv\": 11,\n    \"phase4_tydi_parity_detail.csv\": 133,\n    \"judge_sensitivity_definitions.csv\": 6,\n    \"judge_sensitivity_summary.csv\": 12,\n    \"judge_confusion_counts.csv\": 110,\n    \"judge_sensitivity_row_ids.csv\": 12,\n    \"judge_sensitivity_rows.csv\": 185\n  },\n  \"labeling_sheet_rows\": 3,\n  \"api_calls_made\": 0,\n  \"outputs\": [\n    \"followup3_integrity.json\",\n    \"followup3_tables.md\",\n    \"holm_paired_tests.csv\",\n    \"judge_confusion_counts.csv\",\n    \"judge_sensitivity_definitions.csv\",\n    \"judge_sensitivity_row_ids.csv\",\n    \"judge_sensitivity_rows.csv\",\n    \"judge_sensitivity_summary.csv\",\n    \"labeling_sheet.csv\",\n    \"parity_checks.csv\",\n    \"parity_files.csv\",\n    \"phase4_tydi_parity_detail.csv\",\n    \"phase4_tydi_parity_recall.csv\",\n    \"phase4_tydi_parity_summary.csv\"\n  ]\n}\n",
+      "stderr_tail": "W1202 01:26:16.201000 76294 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.\n\nLoading weights:   0%|          | 0/199 [00:00<?, ?it/s]\nLoading weights:   3%|▎         | 5/199 [00:01<00:39,  4.97it/s]\nLoading weights: 100%|██████████| 199/199 [00:01<00:00, 196.92it/s]\n"
+    },
+    {
+      "script": "results/final_analysis/followup4/run_followup4.py",
+      "elapsed_seconds": 334.916,
+      "stdout_tail": "ubset\": \"Stage 3 test TyDi 133\"\n    },\n    {\n      \"n_items\": 91,\n      \"n_clusters\": 91,\n      \"m1_recall\": \"0.857143\",\n      \"m2_recall\": \"0.813187\",\n      \"delta_m1_minus_m2\": \"0.043956\",\n      \"ci_low\": \"-0.021978\",\n      \"ci_high\": \"0.109890\",\n      \"ci95\": \"[-0.021978, 0.109890]\",\n      \"seed\": 20261124,\n      \"bootstrap_resamples\": 10000,\n      \"subset\": \"Stage 3 test drafted 91\"\n    }\n  ],\n  \"labeling_sheet\": {\n    \"seed\": 20261201,\n    \"rows\": 64,\n    \"failed_rows\": 34,\n    \"positive_pool_rows\": 528,\n    \"positive_sample_rows\": 30,\n    \"config_hidden\": true,\n    \"judge_output_hidden\": true,\n    \"human_supported_empty\": true,\n    \"human_correct_empty\": true\n  },\n  \"outputs\": [\n    \"followup4_integrity.json\",\n    \"followup4_tables.md\",\n    \"holm_paired_tests.csv\",\n    \"labeling_sheet.csv\",\n    \"labeling_sheet_key.csv\",\n    \"labeling_sheet_selection.csv\",\n    \"normalization_audit.csv\",\n    \"paired_m1_m2_recall.csv\",\n    \"phase4_reproduction_detail.csv\",\n    \"phase4_reproduction_item_differences.csv\",\n    \"phase4_reproduction_summary.csv\",\n    \"supported_agreement.csv\",\n    \"supported_with_context_confusion.csv\",\n    \"unsupported_rows.csv\",\n    \"unsupported_summary.csv\"\n  ]\n}\n",
+      "stderr_tail": "W1202 01:26:56.148000 76320 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.\n\nLoading weights:   0%|          | 0/199 [00:00<?, ?it/s]\nLoading weights:   3%|▎         | 5/199 [00:01<00:40,  4.80it/s]\nLoading weights: 100%|██████████| 199/199 [00:01<00:00, 189.65it/s]\nphase4_reproduction 400/1390\nphase4_reproduction 800/1390\nphase4_reproduction 1200/1390\nphase4_reproduction 1390/1390\n"
+    }
+  ],
+  "elapsed_seconds": 399.533,
+  "clean_copy": null
+}

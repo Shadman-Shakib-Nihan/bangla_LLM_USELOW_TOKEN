@@ -1,0 +1,7 @@
+comparison,scenario,difference,ci_low,ci_high,ci95,interval_method
+M1_B512 - dense_top5_C1,a_as_judged,0.0000,-0.0312,0.0312,"[-0.0312, 0.0312]",paired item-cluster bootstrap 95%; false-positive limit fixed
+M1_B512 - dense_top5_C1,b_human_on_34_failed,-0.0045,-0.0312,0.0268,"[-0.0312, 0.0268]",paired item-cluster bootstrap 95%; false-positive limit fixed
+M1_B512 - dense_top5_C1,c_upper_fp_on_remaining_judge_yes,-0.0053,-0.0311,0.0206,"[-0.0311, 0.0206]",paired item-cluster bootstrap 95%; false-positive limit fixed
+M1_B512 - M2_B512,a_as_judged,0.0625,0.0134,0.1161,"[0.0134, 0.1161]",paired item-cluster bootstrap 95%; false-positive limit fixed
+M1_B512 - M2_B512,b_human_on_34_failed,0.0670,0.0179,0.1161,"[0.0179, 0.1161]",paired item-cluster bootstrap 95%; false-positive limit fixed
+M1_B512 - M2_B512,c_upper_fp_on_remaining_judge_yes,0.0592,0.0180,0.1015,"[0.0180, 0.1015]",paired item-cluster bootstrap 95%; false-positive limit fixed

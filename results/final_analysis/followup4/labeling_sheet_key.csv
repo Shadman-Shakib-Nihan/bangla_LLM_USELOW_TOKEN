@@ -1,0 +1,65 @@
+sheet_row_id,stratum,qualified_row_id,item_id,arm_id,category,source_group,context_state,judge_correct,judge_supported,judge_abstain_appropriate,gold_answer,model_answer
+F4L0001,failed,M2_B512:A:7476#11:104,A:7476#11:104,M2_B512,answerable,TyDi,WITH CONTEXT,no,partly,False,প্লাজমা কোষ,বি-কোষ।
+F4L0002,failed,dense_top5_C1:A:1186#4:151,A:1186#4:151,dense_top5_C1,answerable,TyDi,WITH CONTEXT,partly,yes,False,মালাই,মালয় ভাষা ও ইংরেজি ভাষা।
+F4L0003,positive_sample,dense_top5_C1:cd_0094,cd_0094,dense_top5_C1,answerable,drafted,WITH CONTEXT,yes,yes,False,১৬৬৭,১৬৬৭ সালে।
+F4L0004,failed,M2_B512:A:3288#38:10,A:3288#38:10,M2_B512,answerable,TyDi,WITH CONTEXT,no,yes,False,"If Achilles was anything, he was a man who believed his own press releases.",অ্যাকিলিস মানুষের দুঃখের প্রতীক।
+F4L0005,failed,M1_B512:A:3082#1:5,A:3082#1:5,M1_B512,answerable,TyDi,WITH CONTEXT,partly,yes,False,উপরিস্তরে,জলাশয়ের তলদেশ ও উপরিতলে।
+F4L0006,failed,dense_top5_C1:A:544090#0:114,A:544090#0:114,dense_top5_C1,answerable,TyDi,WITH CONTEXT,no,yes,False,ভারতীয়,"ভারত, ইন্দোনেশিয়া, মালদ্বীপ, মরিশাস, নেপাল, পাকিস্তান, সিশেলস এবং শ্রীলঙ্কা।"
+F4L0007,positive_sample,M2_B512:A:271747#1:157,A:271747#1:157,M2_B512,answerable,TyDi,WITH CONTEXT,yes,yes,False,দক্ষিণ ও দক্ষিণ-পূর্ব এশিয়ার,দক্ষিণ ও দক্ষিণ-পূর্ব এশিয়ার বিভিন্ন দেশ।
+F4L0008,failed,M1_B512:A:544090#0:114,A:544090#0:114,M1_B512,answerable,TyDi,WITH CONTEXT,partly,yes,False,ভারতীয়,"ভারত, ইন্দোনেশিয়া, মালদ্বীপ, মরিশাস, নেপাল, পাকিস্তান, সিশেলস, শ্রীলঙ্কা এবং পুরনো আফগানিস্তান, তিব্বত, বার্মা, ব্রিটিশ পূর্ব আফ্রিকা, জার্মান পূর্ব আফ্রিকা ও ট্রুসিয়াল রাজ্যসমূহ।"
+F4L0009,positive_sample,M2_B512:A:608171#1:139,A:608171#1:139,M2_B512,answerable,TyDi,WITH CONTEXT,yes,yes,False,উর্দূ,উর্দূ ভাষায়।
+F4L0010,failed,M2_B512:A:96328#0:108,A:96328#0:108,M2_B512,answerable,TyDi,WITH CONTEXT,partly,yes,False,নতুন দিল্লির রাইসিনা হিলে,রাষ্ট্রপতি ভবনের ঠিক পাশেই।
+F4L0011,positive_sample,M2_B512:cd_0005,cd_0005,M2_B512,answerable,drafted,WITH CONTEXT,yes,yes,False,৫ ফুট ৬ ইঞ্চি,৫ ফুট ৬ ইঞ্চি।
+F4L0012,failed,dense_top5_C1:A:17053#1:187,A:17053#1:187,dense_top5_C1,answerable,TyDi,WITH CONTEXT,partly,yes,False,কর্নেল স্পঞ্জ,বর্ডুরিয়ার কর্নেল স্পঞ্জ এবং চিকিটো।
+F4L0013,positive_sample,dense_top5_C1:A:96328#0:108,A:96328#0:108,dense_top5_C1,answerable,TyDi,WITH CONTEXT,yes,yes,False,নতুন দিল্লির রাইসিনা হিলে,নতুন দিল্লির রাইসিনা হিলে।
+F4L0014,positive_sample,M2_B512:cd_0140,cd_0140,M2_B512,answerable,drafted,WITH CONTEXT,yes,yes,False,উসমানীয়দের কাছ থেকে স্বাধীনতা লাভ এবং সিরিয়ার আলেপ্পো থেকে ইয়েমেনের এডেন পর্যন্ত বিস্তৃত একটি একক আরব রাষ্ট্র গঠন,উসমানীয়দের কাছ থেকে স্বাধীনতা লাভ এবং সিরিয়ার আলেপ্পো থেকে ইয়েমেনের এডেন পর্যন্ত বিস্তৃত একটি একক আরব রাষ্ট্র গঠন করা।
+F4L0015,positive_sample,M1_B512:cd_0086,cd_0086,M1_B512,answerable,drafted,WITH CONTEXT,yes,yes,False,ড্যান-এক্সেল জোগান্ডু,ড্যান-এক্সেল জোগান্ডু।
+F4L0016,positive_sample,dense_top5_C1:cd_0120,cd_0120,dense_top5_C1,answerable,drafted,WITH CONTEXT,yes,yes,False,তার আইনজীবী বাবা,ম্যাক্সওয়েলের বাবা।
+F4L0017,failed,M2_B512:cd_0133,cd_0133,M2_B512,answerable,drafted,WITH CONTEXT,partly,yes,False,"১৯ ডিসেম্বর, ২০১৪",১৯৬৮ সালের ১লা জানুয়ারি।
+F4L0018,positive_sample,M1_B512:cd_0100,cd_0100,M1_B512,answerable,drafted,WITH CONTEXT,yes,yes,False,৪৫তম,৪৫তম দিন।
+F4L0019,failed,dense_top5_C1:A:551497#5:156,A:551497#5:156,dense_top5_C1,answerable,TyDi,WITH CONTEXT,no,yes,False,কিছু সোনা,প্রত্যেক দেবতা তাঁদের আয়ূধ বা অস্ত্র দেবীকে দান করেছিলেন এবং হিমালয় দেবীকে তাঁর বাহন সিংহ দান করেছিলেন।
+F4L0020,positive_sample,M1_B512:A:60933#3:74,A:60933#3:74,M1_B512,answerable,TyDi,WITH CONTEXT,yes,yes,False,প্রায় ৩০০ মিটার,প্রায় ৩০০ মিটার।
+F4L0021,failed,M2_B512:cd_0021,cd_0021,M2_B512,answerable,drafted,WITH CONTEXT,no,yes,False,"১,৫৯,০২১ জন",৩৩৩৮০ জন।
+F4L0022,positive_sample,M1_B512:A:59188#0:144,A:59188#0:144,M1_B512,answerable,TyDi,WITH CONTEXT,yes,yes,False,কাঞ্জি,কাঞ্জি।
+F4L0023,failed,M2_B512:A:3082#1:5,A:3082#1:5,M2_B512,answerable,TyDi,WITH CONTEXT,partly,yes,False,উপরিস্তরে,জলাশয়ের তলদেশ ও উপরিতলে।
+F4L0024,positive_sample,M1_B512:A:678335#4:6,A:678335#4:6,M1_B512,answerable,TyDi,WITH CONTEXT,yes,yes,False,ভিজি ল্যাবস,"ভিজি ল্যাবস, ফেইস.কম, ব্লেক্কো, সেইসমোটেক, মাল্টিশিপ, সেলসপ্রেডিক্ট এবং ডক+।"
+F4L0025,positive_sample,M2_B512:A:462141#10:63,A:462141#10:63,M2_B512,answerable,TyDi,WITH CONTEXT,yes,yes,False,২০১৩,২০১৩ সালে।
+F4L0026,failed,M1_B512:A:551497#5:156,A:551497#5:156,M1_B512,answerable,TyDi,WITH CONTEXT,no,yes,False,কিছু সোনা,প্রত্যেক দেবতা তাঁদের আয়ূধ বা অস্ত্র এবং হিমালয় তাঁর বাহন সিংহ দান করেছিলেন।
+F4L0027,positive_sample,dense_top5_C1:A:428303#1:170,A:428303#1:170,dense_top5_C1,answerable,TyDi,WITH CONTEXT,yes,yes,False,জৈনুদ্দিন আলী খান,জাইন উদ্দিন আলী খান।
+F4L0028,positive_sample,M1_B512:cd_0065,cd_0065,M1_B512,answerable,drafted,WITH CONTEXT,yes,yes,False,উচ্চ মাধ্যমিক বা ও-লেভেল পাশ,উচ্চ মাধ্যমিক বা ও-লেভেল পাশ।
+F4L0029,positive_sample,M2_B512:A:697435#4:186,A:697435#4:186,M2_B512,answerable,TyDi,WITH CONTEXT,yes,yes,False,২০ মিটার,২০ মিটার।
+F4L0030,failed,dense_top5_C1:A:3591#3:92,A:3591#3:92,dense_top5_C1,answerable,TyDi,WITH CONTEXT,partly,yes,False,মধুমতি নদী,আঠারোবাঁকি নদী।
+F4L0031,failed,dense_top5_C1:cd_0072,cd_0072,dense_top5_C1,answerable,drafted,WITH CONTEXT,partly,yes,False,১৮৫৫,"প্রদত্ত অনুচ্ছেদ অনুযায়ী, নেপাল ও তিব্বতের মধ্যে যুদ্ধ বিভিন্ন সময়ে সংঘটিত হয়েছে, যেমন: ১৭৮৯ খ্রিষ্টাব্দে, ১৮৫৫ খ্রিষ্টাব্দে এবং ইঙ্গ-নেপাল যুদ্ধের সময় (১৮১৪-১৮১৬ খ্রিষ্টাব্দ)।"
+F4L0032,positive_sample,M1_B512:A:271747#1:157,A:271747#1:157,M1_B512,answerable,TyDi,WITH CONTEXT,yes,yes,False,দক্ষিণ ও দক্ষিণ-পূর্ব এশিয়ার,দক্ষিণ ও দক্ষিণ-পূর্ব এশিয়ার বিভিন্ন দেশ।
+F4L0033,failed,dense_top5_C1:A:3082#1:5,A:3082#1:5,dense_top5_C1,answerable,TyDi,WITH CONTEXT,partly,yes,False,উপরিস্তরে,জলাশয়ের তলদেশ ও উপরিতলে।
+F4L0034,failed,M2_B512:cd_0007,cd_0007,M2_B512,answerable,drafted,WITH CONTEXT,partly,yes,False,২০ ডিসেম্বর ১৯৮০,১৯৮০ সালে।
+F4L0035,failed,M1_B512:cd_0021,cd_0021,M1_B512,answerable,drafted,WITH CONTEXT,no,yes,False,"১,৫৯,০২১ জন",৩৩৩৮০ জন।
+F4L0036,positive_sample,M1_B512:A:527719#1:113,A:527719#1:113,M1_B512,answerable,TyDi,WITH CONTEXT,yes,yes,False,তোসা প্রদেশ,তোসা প্রদেশ।
+F4L0037,failed,dense_top5_C1:cd_0016,cd_0016,dense_top5_C1,answerable,drafted,WITH CONTEXT,partly,yes,False,"১৪ ফেব্রুয়ারি, ২০১৫",২০১৫ সালে।
+F4L0038,positive_sample,dense_top5_C1:cd_0077,cd_0077,dense_top5_C1,answerable,drafted,WITH CONTEXT,yes,yes,False,দক্ষিণ অঞ্চলে,এশিয়ার দক্ষিণ অঞ্চলে।
+F4L0039,failed,M1_B512:A:405239#0:18,A:405239#0:18,M1_B512,answerable,TyDi,WITH CONTEXT,no,no,False,২৪৩ তম,২৪৩ তম দিন।
+F4L0040,failed,M2_B512:A:544090#0:114,A:544090#0:114,M2_B512,answerable,TyDi,WITH CONTEXT,no,yes,False,ভারতীয়,"ভারত, ইন্দোনেশিয়া, মালদ্বীপ, মরিশাস, নেপাল, পাকিস্তান, সিশেলস এবং শ্রীলঙ্কা।"
+F4L0041,positive_sample,dense_top5_C1:A:70229#1:171,A:70229#1:171,dense_top5_C1,answerable,TyDi,WITH CONTEXT,yes,yes,False,জেমস গ্রাহাম,জেমস গ্রাহাম।
+F4L0042,positive_sample,dense_top5_C1:A:655686#1:93,A:655686#1:93,dense_top5_C1,answerable,TyDi,WITH CONTEXT,yes,yes,False,রাধা ও অষ্টসখীর,"রাধা ও অষ্টসখীর পূজা, এবং পৃথকভাবে বৃষভানু ও নন্দরাজার পূজা করতে হয়।"
+F4L0043,failed,M1_B512:cd_0007,cd_0007,M1_B512,answerable,drafted,WITH CONTEXT,partly,yes,False,২০ ডিসেম্বর ১৯৮০,১৯৮০ সালে।
+F4L0044,positive_sample,M1_B512:cd_0053,cd_0053,M1_B512,answerable,drafted,WITH CONTEXT,yes,yes,False,ডার্বিশায়ারের হেজেলহুডে,ডার্বিশায়ারের হেজেলহুডে।
+F4L0045,positive_sample,dense_top5_C1:cd_0147,cd_0147,dense_top5_C1,answerable,drafted,WITH CONTEXT,yes,yes,False,যৌন কর্মীদের ইউনিয়ন,যৌন কর্মীদের ইউনিয়ন।
+F4L0046,positive_sample,M2_B512:cd_0048,cd_0048,M2_B512,answerable,drafted,WITH CONTEXT,yes,yes,False,সোনাইমুড়ি,সোনাইমুড়ি উপজেলা।
+F4L0047,failed,M1_B512:A:3591#3:92,A:3591#3:92,M1_B512,answerable,TyDi,WITH CONTEXT,partly,yes,False,মধুমতি নদী,আঠারোবাঁকি নদী।
+F4L0048,positive_sample,dense_top5_C1:A:377954#0:90,A:377954#0:90,dense_top5_C1,answerable,TyDi,WITH CONTEXT,yes,yes,False,টঙ্ক আন্দোলন,টঙ্ক আন্দোলন।
+F4L0049,positive_sample,M1_B512:A:1186#4:151,A:1186#4:151,M1_B512,answerable,TyDi,WITH CONTEXT,yes,yes,False,মালাই,মালয় ভাষা ও ইংরেজি ভাষা।
+F4L0050,positive_sample,M1_B512:A:520397#4:191,A:520397#4:191,M1_B512,answerable,TyDi,WITH CONTEXT,yes,yes,False,ছিটমউল,ছিটমউল প্রজাপতিকে।
+F4L0051,positive_sample,dense_top5_C1:cd_0070,cd_0070,dense_top5_C1,answerable,drafted,WITH CONTEXT,yes,yes,False,১৭৯৭ খ্রিষ্টাব্দে,১৭৯৭ খ্রিষ্টাব্দে।
+F4L0052,failed,M1_B512:cd_0122,cd_0122,M1_B512,answerable,drafted,WITH CONTEXT,partly,yes,False,১৮৮১ সালের ১২ ডিসেম্বর,১৮৮১ সালে।
+F4L0053,positive_sample,dense_top5_C1:A:551488#3:141,A:551488#3:141,dense_top5_C1,answerable,TyDi,WITH CONTEXT,yes,yes,False,স্রোত এবং ঢেউয়ের,স্রোত এবং ঢেউয়ের কারণে।
+F4L0054,failed,M2_B512:A:433835#13:49,A:433835#13:49,M2_B512,answerable,TyDi,WITH CONTEXT,no,yes,False,সুমের,বৈদিক সভ্যতা।
+F4L0055,failed,M2_B512:cd_0116,cd_0116,M2_B512,answerable,drafted,WITH CONTEXT,partly,yes,False,মিরপুরে,ঢাকায়।
+F4L0056,failed,dense_top5_C1:cd_0021,cd_0021,dense_top5_C1,answerable,drafted,WITH CONTEXT,no,yes,False,"১,৫৯,০২১ জন",৩৩৩৮০ জন।
+F4L0057,failed,dense_top5_C1:cd_0007,cd_0007,dense_top5_C1,answerable,drafted,WITH CONTEXT,partly,yes,False,২০ ডিসেম্বর ১৯৮০,১৯৮০ সালে।
+F4L0058,failed,M2_B512:cd_0109,cd_0109,M2_B512,answerable,drafted,WITH CONTEXT,partly,yes,False,"২৭ জুলাই, ১৯৫৫",১৯৫৫ সালে।
+F4L0059,failed,M1_B512:cd_0109,cd_0109,M1_B512,answerable,drafted,WITH CONTEXT,partly,yes,False,"২৭ জুলাই, ১৯৫৫",১৯৫৫ সালে।
+F4L0060,failed,M1_B512:A:17053#1:187,A:17053#1:187,M1_B512,answerable,TyDi,WITH CONTEXT,partly,yes,False,কর্নেল স্পঞ্জ,বর্ডুরিয়ার কর্নেল স্পঞ্জ এবং চিকিটো।
+F4L0061,failed,M2_B512:A:251300#5:66,A:251300#5:66,M2_B512,answerable,TyDi,WITH CONTEXT,partly,yes,False,মাস্টারদা,চট্টগ্রাম যুববিদ্রোহ।
+F4L0062,positive_sample,dense_top5_C1:cd_0122,cd_0122,dense_top5_C1,answerable,drafted,WITH CONTEXT,yes,yes,False,১৮৮১ সালের ১২ ডিসেম্বর,১৮৮১ সালের ১২ ডিসেম্বর।
+F4L0063,failed,M2_B512:A:476044#6:58,A:476044#6:58,M2_B512,answerable,TyDi,WITH CONTEXT,no,yes,False,ডা. টিপু সুলতান,ডাঃ হাবিবুর রহমান।
+F4L0064,failed,dense_top5_C1:A:405239#0:18,A:405239#0:18,dense_top5_C1,answerable,TyDi,WITH CONTEXT,no,no,False,২৪৩ তম,২৪৩ তম দিন।

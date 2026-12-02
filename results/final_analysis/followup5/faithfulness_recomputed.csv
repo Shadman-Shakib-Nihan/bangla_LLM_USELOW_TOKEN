@@ -1,0 +1,23 @@
+population,arm,n_answered_answerable,support_source,yes_n,yes_rate,ci95,raw_human_yes_rate,human_derived_yes_rate,notes
+stage3_test_all,C0,223,judge_supported_yes,0,0.0000,"[0.0000, 0.0169]",n/a,n/a,Stage 3 denominator; Wilson 95% CI
+stage3_test_all,dense_top5_C1,192,judge_supported_yes,191,0.9948,"[0.9711, 0.9991]",n/a,n/a,Stage 3 denominator; Wilson 95% CI
+stage3_test_all,M1_B512,191,judge_supported_yes,189,0.9895,"[0.9626, 0.9971]",n/a,n/a,Stage 3 denominator; Wilson 95% CI
+stage3_test_all,M2_B512,180,judge_supported_yes,179,0.9944,"[0.9692, 0.9990]",n/a,n/a,Stage 3 denominator; Wilson 95% CI
+labeled_tune,C1,6,human_supported_derived,5,0.8333,"[0.4365, 0.9699]",0.8333,0.8333,same rows judge yes rate=1.0000; descriptive labeled subset
+labeled_tune,C2,6,human_supported_derived,6,1.0000,"[0.6097, 1.0000]",1.0000,1.0000,same rows judge yes rate=1.0000; descriptive labeled subset
+labeled_tune,C3,6,human_supported_derived,6,1.0000,"[0.6097, 1.0000]",1.0000,1.0000,same rows judge yes rate=1.0000; descriptive labeled subset
+labeled_report,C1,13,human_supported_derived,12,0.9231,"[0.6669, 0.9863]",0.9231,0.9231,same rows judge yes rate=0.9231; descriptive labeled subset
+labeled_report,C2,13,human_supported_derived,10,0.7692,"[0.4974, 0.9182]",0.7692,0.7692,same rows judge yes rate=1.0000; descriptive labeled subset
+labeled_report,C3,8,human_supported_derived,7,0.8750,"[0.5291, 0.9776]",0.8750,0.8750,same rows judge yes rate=1.0000; descriptive labeled subset
+labeled_audit,M1_B512,10,human_supported_derived,10,1.0000,"[0.7225, 1.0000]",1.0000,1.0000,same rows judge yes rate=0.8000; descriptive labeled subset
+labeled_audit,M2_B512,9,human_supported_derived,7,0.7778,"[0.4526, 0.9368]",0.7778,0.7778,same rows judge yes rate=0.8889; descriptive labeled subset
+labeled_audit,dense_top5_C1,11,human_supported_derived,11,1.0000,"[0.7412, 1.0000]",1.0000,1.0000,same rows judge yes rate=0.9091; descriptive labeled subset
+labeled_sheet,M1_B512,21,human_supported_derived,20,0.9524,"[0.7733, 0.9915]",0.9524,0.9524,same rows judge yes rate=0.9524; descriptive labeled subset
+labeled_sheet,M2_B512,20,human_supported_derived,19,0.9500,"[0.7639, 0.9911]",0.9500,0.9500,same rows judge yes rate=0.9500; descriptive labeled subset
+labeled_sheet,dense_top5_C1,23,human_supported_derived,21,0.9130,"[0.7320, 0.9758]",0.9130,0.9130,same rows judge yes rate=0.9565; descriptive labeled subset
+labeled_pooled,C1,19,human_supported_derived,17,0.8947,"[0.6861, 0.9706]",0.8947,0.8947,same rows judge yes rate=0.9474; descriptive labeled subset
+labeled_pooled,C2,19,human_supported_derived,16,0.8421,"[0.6243, 0.9448]",0.8421,0.8421,same rows judge yes rate=1.0000; descriptive labeled subset
+labeled_pooled,C3,14,human_supported_derived,13,0.9286,"[0.6853, 0.9873]",0.9286,0.9286,same rows judge yes rate=1.0000; descriptive labeled subset
+labeled_pooled,M1_B512,31,human_supported_derived,30,0.9677,"[0.8381, 0.9943]",0.9677,0.9677,same rows judge yes rate=0.9032; descriptive labeled subset
+labeled_pooled,M2_B512,29,human_supported_derived,26,0.8966,"[0.7361, 0.9642]",0.8966,0.8966,same rows judge yes rate=0.9310; descriptive labeled subset
+labeled_pooled,dense_top5_C1,34,human_supported_derived,32,0.9412,"[0.8091, 0.9837]",0.9412,0.9412,same rows judge yes rate=0.9412; descriptive labeled subset

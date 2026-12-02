@@ -1,0 +1,13 @@
+source,row_id,qualified_row_id,item_id,arm_id,context_state,human_supported_raw,human_correct_raw,judge_supported,judge_correct,judge_flagged_no_or_partly
+tune,dev:L0002,dev:L0002,A:497418#9:53,C1,WITH CONTEXT,partly,partly,yes,yes,False
+report,dev:L0004,dev:L0004,A:600963#0:38,C2,WITH CONTEXT,no,no,yes,no,False
+report,dev:L0009,dev:L0009,A:654377#7:16,C3,WITH CONTEXT,partly,no,yes,no,False
+report,dev:L0037,dev:L0037,cd_0117,C2,WITH CONTEXT,partly,no,yes,no,False
+report,dev:L0055,dev:L0055,cd_0117,C1,WITH CONTEXT,partly,abstained,n/a,abstained,False
+report,pilot:L0075,pilot:L0075,A:61947#0:188,C2,WITH CONTEXT,partly,partly,yes,yes,False
+audit,SC-0022,M2_B512:A:7476#11:104,A:7476#11:104,M2_B512,WITH CONTEXT,partly,partly,partly,no,True
+audit,SC-0053,M2_B512:A:1186#4:151,A:1186#4:151,M2_B512,WITH CONTEXT,partly,partly,yes,yes,False
+sheet,F4L0004,M2_B512:A:3288#38:10,A:3288#38:10,M2_B512,WITH CONTEXT,no,no,yes,no,False
+sheet,F4L0012,dense_top5_C1:A:17053#1:187,A:17053#1:187,dense_top5_C1,WITH CONTEXT,partly,partly,yes,partly,False
+sheet,F4L0019,dense_top5_C1:A:551497#5:156,A:551497#5:156,dense_top5_C1,WITH CONTEXT,no,no,yes,no,False
+sheet,F4L0060,M1_B512:A:17053#1:187,A:17053#1:187,M1_B512,WITH CONTEXT,partly,partly,yes,partly,False

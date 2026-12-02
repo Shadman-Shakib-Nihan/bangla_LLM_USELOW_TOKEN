@@ -1,0 +1,20 @@
+analysis,group,field_pair,n,agrees,raw_agreement,cp95_low,cp95_high,kappa,kappa_low,kappa_high,note
+derived_item_decision,overall,first_keep_remove_fix__second_keep_remove_fix,43,39,0.9070,0.7786,0.9741,0.7795,0.5821,0.9460,Primary IAA: first keep/accept/reject/fix mapped to keep/remove/fix; second labels mapped from support/correct; 7 first-unreviewed rows excluded.
+derived_item_decision,answerable_review.csv,first_keep_remove_fix__second_keep_remove_fix,23,23,1.0000,0.8518,1.0000,1.0000,1.0000,1.0000,Source-specific derived item-decision IAA.
+derived_item_decision,handwritten_unanswerable_review.csv,first_keep_remove_fix__second_keep_remove_fix,6,5,0.8333,0.3588,0.9958,0.0000,0.0000,1.0000,Source-specific derived item-decision IAA.
+derived_item_decision,removal_review.csv,first_keep_remove_fix__second_keep_remove_fix,14,11,0.7857,0.4920,0.9534,0.5385,0.0000,1.0000,Source-specific derived item-decision IAA.
+shared_copied_metadata,overall,source_file,50,50,1.0000,0.9289,1.0000,1.0000,1.0000,1.0000,Copied metadata; not independent annotation.
+shared_copied_metadata,overall,question,50,50,1.0000,0.9289,1.0000,1.0000,1.0000,1.0000,Copied metadata; not independent annotation.
+shared_copied_metadata,overall,hidden_gold_answer,21,21,1.0000,0.8389,1.0000,1.0000,1.0000,1.0000,Copied metadata; not independent annotation.
+shared_copied_metadata,overall,audit_status_new,21,21,1.0000,0.8389,1.0000,1.0000,1.0000,1.0000,Copied metadata; not independent annotation.
+shared_copied_metadata,overall,hidden_count,21,21,1.0000,0.8389,1.0000,1.0000,1.0000,1.0000,Copied metadata; not independent annotation.
+shared_copied_metadata,overall,context_sent,21,21,1.0000,0.8389,1.0000,1.0000,1.0000,1.0000,Copied metadata; not independent annotation.
+shared_copied_metadata,overall,clean_sample,21,21,1.0000,0.8389,1.0000,1.0000,1.0000,1.0000,Copied metadata; not independent annotation.
+shared_copied_metadata,overall,gold_answer,23,23,1.0000,0.8518,1.0000,1.0000,1.0000,1.0000,Copied metadata; not independent annotation.
+shared_copied_metadata,overall,dense_top10,6,6,1.0000,0.5407,1.0000,1.0000,1.0000,1.0000,Copied metadata; not independent annotation.
+shared_copied_metadata,overall,bm25_top10,6,6,1.0000,0.5407,1.0000,1.0000,1.0000,1.0000,Copied metadata; not independent annotation.
+shared_copied_metadata,overall,passage_text,23,23,1.0000,0.8518,1.0000,1.0000,1.0000,1.0000,Copied metadata; not independent annotation.
+shared_copied_metadata,overall,alt_gold_ids,9,9,1.0000,0.6637,1.0000,1.0000,1.0000,1.0000,Copied metadata; not independent annotation.
+shared_copied_metadata,overall,check_flags,23,23,1.0000,0.8518,1.0000,1.0000,1.0000,1.0000,Copied metadata; not independent annotation.
+strict_crosswalk,overall,first_my_decision__human_correct,50,,n/a,n/a,n/a,n/a,n/a,n/a,No shared label vocabulary; descriptive cross-tab only. Kappa is not meaningful because the label sets are not the same construct.
+strict_crosswalk,overall,first_my_decision__human_supported,50,,n/a,n/a,n/a,n/a,n/a,n/a,No shared label vocabulary; descriptive cross-tab only. Kappa is not meaningful because the label sets are not the same construct.

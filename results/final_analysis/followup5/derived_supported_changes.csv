@@ -1,0 +1,9 @@
+source,row_id,qualified_row_id,item_id,arm_id,context_state,context_detail,abstained,model_answer,human_supported_raw,human_supported_derived,human_correct_raw,judge_supported,judge_correct
+tune,dev:L0052,dev:L0052,C:tydi_ef98a8da82bd368b:104,C0,NO CONTEXT,NO CONTEXT,False,ডিম্বাশয় থেকে ইস্ট্রোজেন এবং প্রজেস্টেরন হরমোন নির্গত হয়।,no,n/a,yes,n/a,no
+tune,dev:L0056,dev:L0056,C:tydi_1cc5a84b4303c47c:122,C0,NO CONTEXT,NO CONTEXT,False,২০১৯ সালে কাতারের জনসংখ্যা ছিল প্রায় ২৮ লাখ।,no,n/a,yes,n/a,no
+tune,dev:L0059,dev:L0059,C:tydi_1cc5a84b4303c47c:122,C2,WITH CONTEXT,with_context,True,INSUFFICIENT_EVIDENCE,no,n/a,abstained,n/a,abstained
+report,dev:L0030,dev:L0030,A:654377#7:16,C2,WITH CONTEXT,with_context,True,INSUFFICIENT_EVIDENCE,no,n/a,abstained,n/a,abstained
+report,dev:L0032,dev:L0032,cd_0049,C3,WITH CONTEXT,with_context,True,INSUFFICIENT_EVIDENCE,partly,n/a,abstained,n/a,abstained
+report,dev:L0035,dev:L0035,C:tydi_054e89106eb86679:32,C0,NO CONTEXT,NO CONTEXT,False,এডউইন হাবল।,no,n/a,yes,n/a,no
+report,dev:L0040,dev:L0040,C:tydi_91882d6510397053:40,C0,NO CONTEXT,NO CONTEXT,False,দ্বিতীয় মারওয়ান।,no,n/a,yes,n/a,no
+report,dev:L0050,dev:L0050,C:tydi_bdd45588b6facee7:129,C0,NO CONTEXT,NO CONTEXT,False,কনস্টান্টিনোপল শহরটি ৩৩০ খ্রিস্টাব্দে রোমান সম্রাট কনস্টানটাইন কর্তৃক প্রতিষ্ঠিত হয়।,no,n/a,partly,n/a,no

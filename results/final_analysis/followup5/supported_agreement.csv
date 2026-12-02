@@ -1,0 +1,21 @@
+source,version,subset,n_rows,agrees_n,disagrees_n,raw_agreement,raw_agreement_95,kappa,kappa_95,confusion
+tune,raw,all_rows,51,47,4,0.9216,"[0.8150, 0.9691]",0.8437,"[0.6980, 0.9609]",n/a->n/a:30 | no->n/a:3 | partly->yes:1 | yes->yes:17
+tune,raw,with_context,34,32,2,0.9412,"[0.8091, 0.9837]",0.8885,"[0.7397, 1.0000]",n/a->n/a:15 | no->n/a:1 | partly->yes:1 | yes->yes:17
+tune,derived,all_rows,51,50,1,0.9804,"[0.8970, 0.9965]",0.9577,"[0.8690, 1.0000]",n/a->n/a:33 | partly->yes:1 | yes->yes:17
+tune,derived,with_context,34,33,1,0.9706,"[0.8508, 0.9948]",0.9428,"[0.8283, 1.0000]",n/a->n/a:16 | partly->yes:1 | yes->yes:17
+report,raw,all_rows,89,79,10,0.8876,"[0.8054, 0.9378]",0.7863,"[0.6709, 0.8925]",n/a->n/a:50 | no->n/a:4 | no->yes:1 | partly->n/a:2 | partly->yes:3 | yes->yes:29
+report,raw,with_context,63,56,7,0.8889,"[0.7880, 0.9451]",0.7997,"[0.6684, 0.9091]",n/a->n/a:27 | no->n/a:1 | no->yes:1 | partly->n/a:2 | partly->yes:3 | yes->yes:29
+report,derived,all_rows,89,84,5,0.9438,"[0.8751, 0.9758]",0.8854,"[0.7897, 0.9751]",n/a->n/a:55 | no->yes:1 | partly->n/a:1 | partly->yes:3 | yes->yes:29
+report,derived,with_context,63,58,5,0.9206,"[0.8273, 0.9656]",0.8529,"[0.7269, 0.9680]",n/a->n/a:29 | no->yes:1 | partly->n/a:1 | partly->yes:3 | yes->yes:29
+audit,raw,all_rows,60,56,4,0.9333,"[0.8407, 0.9738]",0.8782,"[0.7637, 0.9690]",n/a->n/a:30 | partly->partly:1 | partly->yes:1 | yes->no:3 | yes->yes:25
+audit,raw,with_context,50,46,4,0.9200,"[0.8116, 0.9685]",0.8540,"[0.7145, 0.9633]",n/a->n/a:20 | partly->partly:1 | partly->yes:1 | yes->no:3 | yes->yes:25
+audit,derived,all_rows,60,56,4,0.9333,"[0.8407, 0.9738]",0.8782,"[0.7637, 0.9690]",n/a->n/a:30 | partly->partly:1 | partly->yes:1 | yes->no:3 | yes->yes:25
+audit,derived,with_context,50,46,4,0.9200,"[0.8116, 0.9685]",0.8540,"[0.7145, 0.9633]",n/a->n/a:20 | partly->partly:1 | partly->yes:1 | yes->no:3 | yes->yes:25
+sheet,raw,all_rows,64,57,7,0.8906,"[0.7910, 0.9460]",-0.0419,"[-0.0741, 0.0000]",no->yes:2 | partly->yes:2 | yes->no:2 | yes->partly:1 | yes->yes:57
+sheet,raw,with_context,64,57,7,0.8906,"[0.7910, 0.9460]",-0.0419,"[-0.0741, 0.0000]",no->yes:2 | partly->yes:2 | yes->no:2 | yes->partly:1 | yes->yes:57
+sheet,derived,all_rows,64,57,7,0.8906,"[0.7910, 0.9460]",-0.0419,"[-0.0741, 0.0000]",no->yes:2 | partly->yes:2 | yes->no:2 | yes->partly:1 | yes->yes:57
+sheet,derived,with_context,64,57,7,0.8906,"[0.7910, 0.9460]",-0.0419,"[-0.0741, 0.0000]",no->yes:2 | partly->yes:2 | yes->no:2 | yes->partly:1 | yes->yes:57
+pooled,raw,all_rows,264,239,25,0.9053,"[0.8639, 0.9350]",0.8265,"[0.7651, 0.8857]",n/a->n/a:110 | no->n/a:7 | no->yes:3 | partly->n/a:2 | partly->partly:1 | partly->yes:7 | yes->no:5 | yes->partly:1 | yes->yes:128
+pooled,raw,with_context,211,191,20,0.9052,"[0.8581, 0.9378]",0.8072,"[0.7289, 0.8797]",n/a->n/a:62 | no->n/a:2 | no->yes:3 | partly->n/a:2 | partly->partly:1 | partly->yes:7 | yes->no:5 | yes->partly:1 | yes->yes:128
+pooled,derived,all_rows,264,247,17,0.9356,"[0.8993, 0.9594]",0.8791,"[0.8255, 0.9279]",n/a->n/a:118 | no->yes:3 | partly->n/a:1 | partly->partly:1 | partly->yes:7 | yes->no:5 | yes->partly:1 | yes->yes:128
+pooled,derived,with_context,211,194,17,0.9194,"[0.8748, 0.9491]",0.8347,"[0.7603, 0.9037]",n/a->n/a:65 | no->yes:3 | partly->n/a:1 | partly->partly:1 | partly->yes:7 | yes->no:5 | yes->partly:1 | yes->yes:128
