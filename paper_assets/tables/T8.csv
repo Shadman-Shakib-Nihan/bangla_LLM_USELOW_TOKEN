@@ -1,0 +1,5 @@
+arm,gen_input_tokens,gen_output_thinking_tokens,gen_cost_usd,judge_input_tokens,judge_output_thinking_tokens,judge_cost_usd,total_cost_usd,gen_input_per_m_usd,gen_output_per_m_usd,judge_input_per_m_usd,judge_output_per_m_usd,actual_billed_usd,billing_note
+C0,14049,4778,0.010679,149805,16929,0.087264,0.097943,0.25,1.5,0.3,2.5,0.00,free tier only; no paid route enabled
+dense_top5_C1,235346,2369,0.062390,365119,17067,0.152203,0.214593,0.25,1.5,0.3,2.5,0.00,free tier only; no paid route enabled
+M1_B512,117558,2235,0.032742,247197,16880,0.116359,0.149101,0.25,1.5,0.3,2.5,0.00,free tier only; no paid route enabled
+M2_B512,117358,2174,0.032289,246936,16861,0.115024,0.147314,0.25,1.5,0.3,2.5,0.00,free tier only; no paid route enabled

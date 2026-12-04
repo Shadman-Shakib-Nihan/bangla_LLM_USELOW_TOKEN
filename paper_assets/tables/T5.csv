@@ -1,0 +1,21 @@
+section,split,metric,definition,version,n_rows,agrees_n,agreement,agreement_wilson95,kappa,kappa95,denominator_note
+agreement,tune,supported,exact match,raw,51,47,0.9216,"[0.8150, 0.9691]",0.8437,"[0.6980, 0.9609]",n/a->n/a:30 | no->n/a:3 | partly->yes:1 | yes->yes:17
+agreement,tune,supported,exact match,normalized,51,49,0.9608,"[0.8678, 0.9892]",0.9177,"[0.8028, 1.0000]",n/a->n/a:32 | no->n/a:1 | partly->yes:1 | yes->yes:17
+agreement,report,supported,exact match,raw,89,79,0.8876,"[0.8054, 0.9378]",0.7863,"[0.6709, 0.8925]",n/a->n/a:50 | no->n/a:4 | no->yes:1 | partly->n/a:2 | partly->yes:3 | yes->yes:29
+agreement,report,supported,exact match,normalized,89,82,0.9213,"[0.8464, 0.9614]",0.8441,"[0.7373, 0.9346]",n/a->n/a:53 | no->n/a:1 | no->yes:1 | partly->n/a:2 | partly->yes:3 | yes->yes:29
+agreement,audit,supported,exact match,raw,60,56,0.9333,"[0.8407, 0.9738]",0.8782,"[0.7637, 0.9690]",n/a->n/a:30 | partly->partly:1 | partly->yes:1 | yes->no:3 | yes->yes:25
+agreement,audit,supported,exact match,normalized,60,56,0.9333,"[0.8407, 0.9738]",0.8782,"[0.7637, 0.9690]",n/a->n/a:30 | partly->partly:1 | partly->yes:1 | yes->no:3 | yes->yes:25
+unsupported_sensitivity,tune,unsupported,strict,raw,3,0,0.0000,"[0.0000, 0.5615]",0.0000,"[0.0000, 0.0000]",human_rule {no}; judge_rule {no}
+unsupported_sensitivity,tune,unsupported,broader,raw,4,0,0.0000,"[0.0000, 0.4899]",0.0000,"[0.0000, 0.0000]","human_rule {no, partly}; judge_rule {no, partly}"
+unsupported_sensitivity,tune,unsupported,strict,normalized,1,0,0.0000,"[0.0000, 0.7935]",0.0000,n/a,human_rule {no}; judge_rule {no}
+unsupported_sensitivity,tune,unsupported,broader,normalized,2,0,0.0000,"[0.0000, 0.6576]",0.0000,"[0.0000, 0.0000]","human_rule {no, partly}; judge_rule {no, partly}"
+unsupported_sensitivity,report,unsupported,strict,raw,5,0,0.0000,"[0.0000, 0.4345]",0.0000,"[0.0000, 0.0000]",human_rule {no}; judge_rule {no}
+unsupported_sensitivity,report,unsupported,broader,raw,10,0,0.0000,"[0.0000, 0.2775]",0.0000,"[0.0000, 0.0000]","human_rule {no, partly}; judge_rule {no, partly}"
+unsupported_sensitivity,report,unsupported,strict,normalized,2,0,0.0000,"[0.0000, 0.6576]",0.0000,"[0.0000, 0.0000]",human_rule {no}; judge_rule {no}
+unsupported_sensitivity,report,unsupported,broader,normalized,7,0,0.0000,"[0.0000, 0.3543]",0.0000,"[0.0000, 0.0000]","human_rule {no, partly}; judge_rule {no, partly}"
+unsupported_sensitivity,audit,unsupported,strict,raw,0,0,n/a,n/a,n/a,n/a,human_rule {no}; judge_rule {no}
+unsupported_sensitivity,audit,unsupported,broader,raw,5,1,0.2000,"[0.0362, 0.6245]",0.0000,"[-0.3158, 0.3750]","human_rule {no, partly}; judge_rule {no, partly}"
+unsupported_sensitivity,audit,unsupported,strict,normalized,0,0,n/a,n/a,n/a,n/a,human_rule {no}; judge_rule {no}
+unsupported_sensitivity,audit,unsupported,broader,normalized,5,1,0.2000,"[0.0362, 0.6245]",0.0000,"[-0.3158, 0.3750]","human_rule {no, partly}; judge_rule {no, partly}"
+denominators,tune,denominators,items and human-label counts,,51,,,,,,items 21; human_unsupported 3; human_wrong 9; abstention_evaluable 17; yes 13; no 4; n/a 34
+denominators,report,denominators,items and human-label counts,,89,,,,,,items 32; human_unsupported 5; human_wrong 17; abstention_evaluable 32; yes 30; no 2; n/a 57

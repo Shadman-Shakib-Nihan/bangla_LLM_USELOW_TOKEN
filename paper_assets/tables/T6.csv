@@ -1,0 +1,9 @@
+arm,hidden_gold_in_context,n,abstained_n,answered_n,answered_matches_hidden_gold_yes_n,answered_matches_hidden_gold_no_n,answering_rate
+C0,yes,0,0,0,0,0,n/a
+C0,no,36,0,36,5,31,1.0000
+dense_top5_C1,yes,14,2,12,8,4,0.8571
+dense_top5_C1,no,22,18,4,0,4,0.1818
+M1_B512,yes,10,2,8,6,2,0.8000
+M1_B512,no,26,22,4,0,4,0.1538
+M2_B512,yes,10,2,8,7,1,0.8000
+M2_B512,no,26,16,10,0,10,0.3846
