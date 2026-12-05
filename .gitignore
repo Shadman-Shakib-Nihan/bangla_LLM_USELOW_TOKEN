@@ -16,6 +16,7 @@ __pycache__/
 *.sqlite-wal
 *.bak
 **/data/tiktoken/
+results/mdpi_revision/raw_cache/
 
 # Logs and editor/OS scratch
 *.log
