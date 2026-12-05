@@ -1,0 +1,112 @@
+{
+  "generated_at_utc": "2026-12-05T15:18:55.472821+00:00",
+  "seed": 20261110,
+  "mode": "sample_200",
+  "sample_manifest": "/Users/shadmanshakib/All work/bangla_LLM/results/mdpi_revision/second_judge_sample_200.json",
+  "arms": [
+    "C0",
+    "dense_top5_C1",
+    "M1_B512",
+    "M2_B512"
+  ],
+  "answers_available": {
+    "gemini-3.1-flash-lite": 400,
+    "qwen/qwen3.8-27b": 20
+  },
+  "selected": 200,
+  "hard_rows": 90,
+  "generators": {
+    "gemini-3.1-flash-lite": 100,
+    "qwen/qwen3.8-27b": 100
+  },
+  "cached_at_start": 20,
+  "missing_answer_rows_at_start": 95,
+  "model_verification": {
+    "verified_at_utc": "2026-12-05T15:00:45.298776+00:00",
+    "requested_model": "openai/gpt-oss-120b",
+    "resolved_model": "openai/gpt-oss-120b",
+    "fallback_used": false,
+    "active_models": [
+      "allam-2-7b",
+      "canopylabs/orpheus-arabic-saudi",
+      "canopylabs/orpheus-v1-english",
+      "meta-llama/llama-prompt-guard-2-22m",
+      "meta-llama/llama-prompt-guard-2-86m",
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b",
+      "openai/gpt-oss-safeguard-20b",
+      "qwen/qwen3.8-27b",
+      "whisper-large-v3",
+      "whisper-large-v3-turbo"
+    ]
+  },
+  "template_sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "correct": {
+        "type": "string",
+        "enum": [
+          "yes",
+          "partly",
+          "no",
+          "abstained"
+        ]
+      },
+      "supported": {
+        "type": "string",
+        "enum": [
+          "yes",
+          "partly",
+          "no",
+          "n/a"
+        ]
+      },
+      "abstain_appropriate": {
+        "type": "string",
+        "enum": [
+          "yes",
+          "no",
+          "n/a"
+        ]
+      },
+      "reason": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "correct",
+      "supported",
+      "abstain_appropriate",
+      "reason"
+    ],
+    "additionalProperties": false
+  },
+  "metrics": {
+    "processed": 52,
+    "skipped": 11,
+    "missing_answer": 48,
+    "ok": 52,
+    "failed": 0,
+    "parse_ok": 52
+  },
+  "remaining": 128,
+  "quota_stop": {
+    "at_utc": "2026-12-05T15:18:54.742109+00:00",
+    "message": "groq daily token guard reached: used=182315 request=4167 limit=185000",
+    "row_key": "A:476044#6:58|dense_top5_C1|gemini-3.1-flash-lite|openai/gpt-oss-120b"
+  },
+  "resume_command": "bangla-rag/.venv/bin/python experiments/mdpi_revision/run_second_judge.py --sample-per-arm 25 --arms C0,dense_top5_C1,M1_B512,M2_B512 --max-groq-tokens-per-day 185000",
+  "token_estimate": {
+    "observed_total_tokens": 101429,
+    "tokens_per_completed_row": 1408.74,
+    "target_row_token_estimate": 281747,
+    "max_tokens_per_day": 185000,
+    "estimated_target_days": 2
+  },
+  "secret_scan": {
+    "ok": true,
+    "scanned_root": "results/mdpi_revision"
+  },
+  "analysis": null
+}

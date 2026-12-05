@@ -1,0 +1,830 @@
+{
+  "seed": 20261110,
+  "selection": "deterministic stratified sample of test.json",
+  "n_items": 100,
+  "source_test_items": 275,
+  "strata": {
+    "answerable": {
+      "available": 224,
+      "quota": 82
+    },
+    "hand_written": {
+      "available": 15,
+      "quota": 5
+    },
+    "removal_based": {
+      "available": 36,
+      "quota": 13
+    }
+  },
+  "category_counts": {
+    "answerable": 82,
+    "naturally_unanswerable": 5,
+    "removed_evidence": 13
+  },
+  "item_ids": [
+    "A:1181#3:163",
+    "A:12092#6:195",
+    "A:17053#1:187",
+    "A:249190#3:8",
+    "A:259820#1:137",
+    "A:271747#1:157",
+    "A:280590#5:40",
+    "A:282199#9:76",
+    "A:288471#0:1",
+    "A:3591#3:92",
+    "A:363809#1:179",
+    "A:369652#2:111",
+    "A:377954#0:90",
+    "A:384588#4:198",
+    "A:387309#1:95",
+    "A:403299#0:176",
+    "A:407225#2:196",
+    "A:41591#2:64",
+    "A:428303#1:170",
+    "A:433819#4:78",
+    "A:4354#4:57",
+    "A:446783#3:81",
+    "A:451368#6:175",
+    "A:467702#0:82",
+    "A:476044#6:58",
+    "A:4985#1:4",
+    "A:509984#2:159",
+    "A:523127#2:50",
+    "A:533645#1:168",
+    "A:536967#1:164",
+    "A:542387#1:160",
+    "A:543662#6:35",
+    "A:544090#0:114",
+    "A:547304#17:106",
+    "A:555975#2:79",
+    "A:579771#9:46",
+    "A:608171#1:139",
+    "A:630940#38:65",
+    "A:631426#2:112",
+    "A:670859#0:180",
+    "A:678335#4:6",
+    "A:67845#3:183",
+    "A:697435#4:186",
+    "A:699380#2:15",
+    "A:702281#1:91",
+    "A:70229#1:171",
+    "A:710772#3:135",
+    "A:93412#0:59",
+    "B:497796#2:19",
+    "C:tydi_047419282580880c:23",
+    "C:tydi_1e4611d476c7870f:150",
+    "C:tydi_2de507543699e749:6",
+    "C:tydi_343b74f4d87f7717:135",
+    "C:tydi_3b59b407581ea9d0:1",
+    "C:tydi_43e201823fa85ba3:112",
+    "C:tydi_4841055b42cf460f:54",
+    "C:tydi_6a17f65925900fdd:33",
+    "C:tydi_6b51bb64c7457c7e:83",
+    "C:tydi_6d85366a0dcac0ff:148",
+    "C:tydi_997baf24e26672d3:103",
+    "C:tydi_adcd029b317d14f4:109",
+    "C:tydi_f390fc7e87390cd4:127",
+    "cd_0006",
+    "cd_0008",
+    "cd_0010",
+    "cd_0021",
+    "cd_0023",
+    "cd_0033",
+    "cd_0038",
+    "cd_0051",
+    "cd_0052",
+    "cd_0060",
+    "cd_0063",
+    "cd_0065",
+    "cd_0067",
+    "cd_0074",
+    "cd_0077",
+    "cd_0080",
+    "cd_0083",
+    "cd_0088",
+    "cd_0092",
+    "cd_0093",
+    "cd_0094",
+    "cd_0096",
+    "cd_0106",
+    "cd_0111",
+    "cd_0116",
+    "cd_0119",
+    "cd_0120",
+    "cd_0124",
+    "cd_0126",
+    "cd_0133",
+    "cd_0135",
+    "cd_0142",
+    "cd_0144",
+    "cd_0145",
+    "cd_0156",
+    "cd_0157",
+    "cd_0168",
+    "cd_0171"
+  ],
+  "items": [
+    {
+      "item_id": "A:1181#3:163",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "ভূটানকে কোন নামে 'দক্ষিণের অন্ধকারাচ্ছন্ন রাজ্য' বলা হতো?",
+      "gold_answer": "লো মন"
+    },
+    {
+      "item_id": "A:12092#6:195",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "আধুনিক গুজরাটি সাহিত্যে পরিবর্তনগুলো কখন দেখা যায়?",
+      "gold_answer": "১৯শ শতকের শেষের দিকে"
+    },
+    {
+      "item_id": "A:17053#1:187",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "অধ্যাপক ক্যালকুলাসকে কে কিডন্যাপ করেছিল?",
+      "gold_answer": "কর্নেল স্পঞ্জ"
+    },
+    {
+      "item_id": "A:249190#3:8",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "মিষ্টি তেলাকুচা এশিয়ার কোন কোন দেশে জন্মে?",
+      "gold_answer": "ইন্দোনেশিয়া, মালয়েশিয়া, থাইল্যান্ড, ক্যাম্বোডিয়া, ভিয়েতনাম"
+    },
+    {
+      "item_id": "A:259820#1:137",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "আন্তর্জাতিক অভিবাসী দিবস উপলক্ষে কোন ধরনের অনুষ্ঠান পালন করা হয়?",
+      "gold_answer": "আলোচনা সভা, পথসভা, শোভাযাত্রা, সাংস্কৃতিক অনুষ্ঠান, মানববন্ধন"
+    },
+    {
+      "item_id": "A:271747#1:157",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "গয়ারের মূল আবাসস্থল কোন অঞ্চলের দেশগুলো?",
+      "gold_answer": "দক্ষিণ ও দক্ষিণ-পূর্ব এশিয়ার"
+    },
+    {
+      "item_id": "A:280590#5:40",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "গবেষণাগারে ক্ষতিকর পদার্থের উপস্থিতি কিসের উপর নির্ভর করে?",
+      "gold_answer": "শিক্ষা বিষয়ের"
+    },
+    {
+      "item_id": "A:282199#9:76",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "এম্পায়ার স্টেট বিল্ডিংয়ের পর্যবেক্ষণ চূড়ায় বন্দুকধারী ব্যক্তিটি কত সালে আরোহণ করেছিল?",
+      "gold_answer": "১৯৯৭"
+    },
+    {
+      "item_id": "A:288471#0:1",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "এঞ্জেল শব্দটি কোন ভাষা থেকে এসেছে?",
+      "gold_answer": "গ্রীক"
+    },
+    {
+      "item_id": "A:3591#3:92",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "কালিয়া উপজেলায় প্রবাহিত একটি নদীর নাম কী?",
+      "gold_answer": "মধুমতি নদী"
+    },
+    {
+      "item_id": "A:363809#1:179",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "সিঙ্গুরের ডাকাতকালী মন্দিরের গর্ভগৃহে অবস্থিত বিগ্রহের উচ্চতা কত?",
+      "gold_answer": "নয় ফুট"
+    },
+    {
+      "item_id": "A:369652#2:111",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "আবদুল্লাহ ইবনে মুহাম্মদ আল-উমাউয়ির ক্ষমতা কোথায় সীমাবদ্ধ ছিল?",
+      "gold_answer": "কর্ডো‌বায়"
+    },
+    {
+      "item_id": "A:377954#0:90",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "যাদুমনি হাজং কোন আন্দোলনের একজন সক্রিয় কর্মী ছিলেন?",
+      "gold_answer": "টঙ্ক আন্দোলন"
+    },
+    {
+      "item_id": "A:384588#4:198",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "মসজিদে প্রবেশের পূর্বে কে জুতা খুলে প্রবেশ করেছিলেন?",
+      "gold_answer": "মিসেস মুর"
+    },
+    {
+      "item_id": "A:387309#1:95",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "নার্গিস ফাখরি কত সালে জন্মগ্রহণ করেন?",
+      "gold_answer": "১৯৭৯"
+    },
+    {
+      "item_id": "A:403299#0:176",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "গৌতম বুদ্ধের মাতার নাম কী?",
+      "gold_answer": "মায়াদেবী"
+    },
+    {
+      "item_id": "A:407225#2:196",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "২০০৭ সালে কোন জাপানি প্রধানমন্ত্রী নেতাজি ভবন পরিদর্শন করেছিলেন?",
+      "gold_answer": "শিনজো আবে"
+    },
+    {
+      "item_id": "A:41591#2:64",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "ভিয়েতনামের জাতীয় পতাকার নকশা কে প্রণয়ন করেন?",
+      "gold_answer": "ন্‌গুয়েন হু তিএন"
+    },
+    {
+      "item_id": "A:428303#1:170",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "বাবর আলী খানের মৃত্যুর পর কে সিংহাসনে আরোহণ করেন?",
+      "gold_answer": "জৈনুদ্দিন আলী খান"
+    },
+    {
+      "item_id": "A:433819#4:78",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "রথীন্দ্রনাথ বোসের কতটি পেটেন্ট আছে?",
+      "gold_answer": "১০টি"
+    },
+    {
+      "item_id": "A:4354#4:57",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "বিরিয়ানির আদিরূপ কোন অঞ্চলে পাওয়া যায়?",
+      "gold_answer": "মধ্য এশিয়া"
+    },
+    {
+      "item_id": "A:446783#3:81",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "কুজুল কদফিসেসের মুদ্রার অপর পিঠে কার চিত্র রয়েছে?",
+      "gold_answer": "হেরাক্লিসের"
+    },
+    {
+      "item_id": "A:451368#6:175",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "নাসের হুসেন অবসর নেয়ার পর কোন দলে যোগ দেন?",
+      "gold_answer": "স্কাই স্পোর্টস"
+    },
+    {
+      "item_id": "A:467702#0:82",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "রেবেকা কিউইন কত সালে জন্মগ্রহণ করেন?",
+      "gold_answer": "১৯৮৭"
+    },
+    {
+      "item_id": "A:476044#6:58",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "রাঙ্গামাটি মেডিকেল কলেজের অধ্যক্ষ কে?",
+      "gold_answer": "ডা. টিপু সুলতান"
+    },
+    {
+      "item_id": "A:4985#1:4",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "বাংলা বর্ষপঞ্জি অনুযায়ী গ্রীষ্মকাল কোন কোন মাস নিয়ে গঠিত?",
+      "gold_answer": "বৈশাখ ও জ্যৈষ্ঠ"
+    },
+    {
+      "item_id": "A:509984#2:159",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "মানুষের কত জোড়া ক্রোমোজোম আছে?",
+      "gold_answer": "২৩ জোড়া"
+    },
+    {
+      "item_id": "A:523127#2:50",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "ষাঁড়দৌড়ের সুচনা কেন হয়েছিল?",
+      "gold_answer": "পরিবহনের সুবিধার জন্যেই"
+    },
+    {
+      "item_id": "A:533645#1:168",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "মালুরাস এলেগ্যান্সের ওজন কত?",
+      "gold_answer": "৮-১১ গ্রাম"
+    },
+    {
+      "item_id": "A:536967#1:164",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "সুবিমল মিশ্র প্রথম জীবনে কী করতেন?",
+      "gold_answer": "শিক্ষকতা"
+    },
+    {
+      "item_id": "A:542387#1:160",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "চিলো কাবাবের কাঁচা ডিমের কুসুমের রীতিটি সম্ভবত কোথা থেকে উৎপত্তি লাভ করেছে?",
+      "gold_answer": "তাবরিজ"
+    },
+    {
+      "item_id": "A:543662#6:35",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "নিউজিল্যান্ড টেস্ট দলে কোন উদ্বোধনী ব্যাটসম্যানকে পুণরায় যুক্ত করা হয়েছিল?",
+      "gold_answer": "ম্যাথু বেল"
+    },
+    {
+      "item_id": "A:544090#0:114",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "রুপি কোন দেশের মুদ্রা হিসেবে পরিচিত?",
+      "gold_answer": "ভারতীয়"
+    },
+    {
+      "item_id": "A:547304#17:106",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "ত্রিমাত্রিক স্বরধ্বনি কোনটি?",
+      "gold_answer": "uoi"
+    },
+    {
+      "item_id": "A:555975#2:79",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "গঙ্গানারায়ণ কোথায় পলায়ন করেছিলেন?",
+      "gold_answer": "সিংভূমে"
+    },
+    {
+      "item_id": "A:579771#9:46",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "জুয়া খেলোয়াড়রা সপ্তাহে কত দিন ঘূর্ণিত হয়নি বলে দাবি করে?",
+      "gold_answer": "সাত দিন"
+    },
+    {
+      "item_id": "A:608171#1:139",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "এমটিএ ১ চ্যানেলটি মূলত কোন ভাষায় প্রোগ্রাম প্রচার করে?",
+      "gold_answer": "উর্দূ"
+    },
+    {
+      "item_id": "A:630940#38:65",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "সংবাদপত্রগুলো সাধারণত কোন ধরনের কাগজে ছাপা হয়?",
+      "gold_answer": "নিউজপ্রিন্ট"
+    },
+    {
+      "item_id": "A:631426#2:112",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "মাইম আর্ট প্রথম পাঁচ বছর কী তৈরির চেয়ে পরিবেশ তৈরির দিকে বেশি মনোযোগ দিয়েছিল?",
+      "gold_answer": "প্রযোজনা"
+    },
+    {
+      "item_id": "A:670859#0:180",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "পারসিক্স গ্নু/লিনাক্স কোন অপারেটিং সিস্টেমের উপর ভিত্তি করে তৈরি?",
+      "gold_answer": "ডেবিয়ান"
+    },
+    {
+      "item_id": "A:678335#4:6",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "ইয়ানডেক্স কোন কোম্পানিতে বিনিয়োগ করেছে?",
+      "gold_answer": "ভিজি ল্যাবস"
+    },
+    {
+      "item_id": "A:67845#3:183",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "শ্মশানে দাহকার্য স্থগিত হওয়ার কারণ কী ছিল?",
+      "gold_answer": "শিলাবৃষ্টি"
+    },
+    {
+      "item_id": "A:697435#4:186",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "পারস্য স্তম্ভের দণ্ডাকার অংশ সর্বোচ্চ কত মিটার উঁচু হতে পারে?",
+      "gold_answer": "২০ মিটার"
+    },
+    {
+      "item_id": "A:699380#2:15",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "মঙ্গোলদের অধীনে মুসলিমরা চীনে কোন ধরনের কাজে নিযুক্ত ছিলেন?",
+      "gold_answer": "প্রশাসক, সেনাধ্যক্ষ, এবং অন্যান্য নেতৃত্বসূচক কাজে"
+    },
+    {
+      "item_id": "A:702281#1:91",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "পল হ্যারিসের জন্ম কোথায় হয়েছিল?",
+      "gold_answer": "রোডেশিয়ায়"
+    },
+    {
+      "item_id": "A:70229#1:171",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "এম্পায়ার অব দ্য সান চলচ্চিত্রে প্রধান চরিত্রের নাম কী ছিল?",
+      "gold_answer": "জেমস গ্রাহাম"
+    },
+    {
+      "item_id": "A:710772#3:135",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "থর কোথায় ভূপাতিত হয়?",
+      "gold_answer": "নিউ মেক্সিকোতে"
+    },
+    {
+      "item_id": "A:93412#0:59",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "ইন্দিরা গান্ধী কত সালে নিহত হন?",
+      "gold_answer": "১৯৮৪"
+    },
+    {
+      "item_id": "B:497796#2:19",
+      "category": "naturally_unanswerable",
+      "stratum": "hand_written",
+      "question": "নারায়ণোপনিষদ্‌ গ্রন্থটি রচনার সঠিক সাল বা তারিখ কোনটি?",
+      "gold_answer": ""
+    },
+    {
+      "item_id": "C:tydi_047419282580880c:23",
+      "category": "removed_evidence",
+      "stratum": "removal_based",
+      "question": "আর্নেস্ট মিলার হেমিংওয়ে রচিত প্রথম গ্রন্থের নাম কী ?",
+      "gold_answer": "দ্য সান অলসো রাইজেস"
+    },
+    {
+      "item_id": "C:tydi_1e4611d476c7870f:150",
+      "category": "removed_evidence",
+      "stratum": "removal_based",
+      "question": "বাংলার ছিয়াত্তরের মন্বন্তরে মোট কত জন মানুষের মৃত্যু হয় ?",
+      "gold_answer": "বাংলার মােট জনসাধারণের এক তৃতীয়াংশের"
+    },
+    {
+      "item_id": "C:tydi_2de507543699e749:6",
+      "category": "removed_evidence",
+      "stratum": "removal_based",
+      "question": "প্রাচীন মিশরের প্রধান ভাষা কী ছিল ?",
+      "gold_answer": "প্রাচীন মিশরিয় ভাষা"
+    },
+    {
+      "item_id": "C:tydi_343b74f4d87f7717:135",
+      "category": "removed_evidence",
+      "stratum": "removal_based",
+      "question": "কাতারের সরকারি মুদ্রা কী ?",
+      "gold_answer": "আরবি"
+    },
+    {
+      "item_id": "C:tydi_3b59b407581ea9d0:1",
+      "category": "removed_evidence",
+      "stratum": "removal_based",
+      "question": "ভারতীয় যোগী ও অদ্বৈত বেদান্তের গুরু সোহং স্বামীর বাবার নাম কী ?",
+      "gold_answer": "শশীভূষণ বন্দ্যোপাধ্যায়"
+    },
+    {
+      "item_id": "C:tydi_43e201823fa85ba3:112",
+      "category": "removed_evidence",
+      "stratum": "removal_based",
+      "question": "একটি বাসা পরজীবী মাছের নাম কী ?",
+      "gold_answer": "কোকিল মাছ"
+    },
+    {
+      "item_id": "C:tydi_4841055b42cf460f:54",
+      "category": "removed_evidence",
+      "stratum": "removal_based",
+      "question": "বর্তমানে সারা বিশ্বে বাহাই ধর্মাবলম্বী লোকের সংখ্যা কত ?",
+      "gold_answer": "প্রায় ৬০ লক্ষ"
+    },
+    {
+      "item_id": "C:tydi_6a17f65925900fdd:33",
+      "category": "removed_evidence",
+      "stratum": "removal_based",
+      "question": "সত্যজিৎ রায় পরিচালিত জন অরণ্য চলচ্চিত্রটি কবে মুক্তি পায় ?",
+      "gold_answer": "১৯৭৫"
+    },
+    {
+      "item_id": "C:tydi_6b51bb64c7457c7e:83",
+      "category": "removed_evidence",
+      "stratum": "removal_based",
+      "question": "হালাকু খান কোন দ্বীপে মারা গিয়েছিলেন ?",
+      "gold_answer": "উর্মিয়া হ্রদের শাহি"
+    },
+    {
+      "item_id": "C:tydi_6d85366a0dcac0ff:148",
+      "category": "removed_evidence",
+      "stratum": "removal_based",
+      "question": "ফোর্ট উইলিয়াম কলেজের প্রথম অধ্যক্ষ কে ছিলেন ?",
+      "gold_answer": "মৃত্যুঞ্জয় তর্কালঙ্কার"
+    },
+    {
+      "item_id": "C:tydi_997baf24e26672d3:103",
+      "category": "removed_evidence",
+      "stratum": "removal_based",
+      "question": "সর্বপ্রথম আইসিসি বিশ্ব টুয়েন্টি২০ ফাইনাল খেলা কোথায় অনুষ্ঠিত হয়েছিল ?",
+      "gold_answer": "দক্ষিণ আফ্রিকা এবং ইংল্যান্ড"
+    },
+    {
+      "item_id": "C:tydi_adcd029b317d14f4:109",
+      "category": "removed_evidence",
+      "stratum": "removal_based",
+      "question": "ভারতের সর্বপ্রথম এক্সপ্রেসওয়েটির দৈর্ঘ্য কত ?",
+      "gold_answer": "মুম্বই-পুনে এক্সপ্রেসওয়ে"
+    },
+    {
+      "item_id": "C:tydi_f390fc7e87390cd4:127",
+      "category": "removed_evidence",
+      "stratum": "removal_based",
+      "question": "মার্কিন অভিনেতা ক্রিস্টোফার রবার্ট \"ক্রিস\" ইভানস অভিনীত প্রথম চলচ্চিত্রটির নাম কী ?",
+      "gold_answer": "দ্য নিউকামার্স"
+    },
+    {
+      "item_id": "cd_0006",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "২০০৬ সালের নির্বাচনে সমর হাজরা কীভাবে জামালপুর কেন্দ্র থেকে বিজয়ী হয়েছিলেন?",
+      "gold_answer": "তার নিকটতম প্রতিদ্বন্দ্বী তৃণমূল কংগ্রেসের শঙ্করচন্দ্র মল্লিককে পরাজিত করেন"
+    },
+    {
+      "item_id": "cd_0008",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "থিন সিন কত সালে মায়ানমারের উপ-নির্বাচনের আয়োজন করেছিলেন?",
+      "gold_answer": "১ এপ্রিল, ২০১২"
+    },
+    {
+      "item_id": "cd_0010",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "ইসলামি নীতিশাস্ত্রের প্রধান অংশ হিসেবে পুণ্য বা সওয়াবের ধারণাটি কোন ধর্মীয় গ্রন্থে সংজ্ঞায়িত করা হয়েছে?",
+      "gold_answer": "কুরআনে"
+    },
+    {
+      "item_id": "cd_0021",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "২০১১ সালের আদমশুমারি অনুযায়ী চাঁদপুর পৌরসভায় কতজন মানুষ বসবাস করে?",
+      "gold_answer": "১,৫৯,০২১ জন"
+    },
+    {
+      "item_id": "cd_0023",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "স্পেনীয় ফুটবলার ফার্নান্দো তরেস কোন শহরে জন্মগ্রহণ করেন?",
+      "gold_answer": "মাদ্রিদ"
+    },
+    {
+      "item_id": "cd_0033",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "পাকিস্তানের থাট্টা শহরে আনুমানিক কতজন মানুষ বাস করে?",
+      "gold_answer": "২২০,০০০"
+    },
+    {
+      "item_id": "cd_0038",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "বাংলাদেশের স্বাধীনতা যুদ্ধে বীর প্রতীক খেতাবপ্রাপ্ত আবদুল হামিদ খান কত সালে জন্মগ্রহণ করেন?",
+      "gold_answer": "১৯৩৫"
+    },
+    {
+      "item_id": "cd_0051",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "হিন্দুদের অন্ত্যেষ্টী ক্রিয়া কোন সময়কাল থেকে একইভাবে চলে আসছে?",
+      "gold_answer": "ঋগ্বৈদিক যুগ"
+    },
+    {
+      "item_id": "cd_0052",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "বিশ্বের বৃহত্তম জাতীয় অর্থনীতির অধিকারী রাষ্ট্র কোনটি?",
+      "gold_answer": "মার্কিন যুক্তরাষ্ট্র"
+    },
+    {
+      "item_id": "cd_0060",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "ওভিডের মেটামরফসিস কাব্যে বর্ণিত পাইরামাস চরিত্রটি কোন কারণে তার প্রেমিকাকে লাভ করতে ব্যর্থ হয়?",
+      "gold_answer": "পারিবারিক দ্বন্দ্বের"
+    },
+    {
+      "item_id": "cd_0063",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "মোহাম্মদ ওয়াহিদ হাসান কোন পরিস্থিতির প্রেক্ষাপটে রাষ্ট্রপতির দায়িত্ব গ্রহণ করেন?",
+      "gold_answer": "সাবেক রাষ্ট্রপতি মোহাম্মদ নাশিদের পদত্যাগজনিত কারণে"
+    },
+    {
+      "item_id": "cd_0065",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "সেনা হোটেল ম্যানেজমেন্ট ইন্সটিটিউটে খাদ্য ও পানীয় ব্যবস্থা কোর্সে ভর্তির জন্য ন্যূনতম শিক্ষাগত যোগ্যতা কী?",
+      "gold_answer": "উচ্চ মাধ্যমিক বা ও-লেভেল পাশ"
+    },
+    {
+      "item_id": "cd_0067",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "বাংলা পঞ্জিকার ১৫ই বৈশাখ থেকে বছর শেষ হতে কতগুলো দিন বাকি থাকে?",
+      "gold_answer": "৩৫০ দিন"
+    },
+    {
+      "item_id": "cd_0074",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "ক্রিস্টোফার কলাম্বাস কত সালে অ্যান্টিগুয়া এবং বার্বুডা দ্বীপপুঞ্জে পৌঁছান?",
+      "gold_answer": "১৪৯৩"
+    },
+    {
+      "item_id": "cd_0077",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "হিমালয়ের দক্ষিণে অবস্থিত ভারতীয় উপমহাদেশ এশিয়ার কোন দিকে বিস্তৃত?",
+      "gold_answer": "দক্ষিণ অঞ্চলে"
+    },
+    {
+      "item_id": "cd_0080",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "আগা খান বিশ্ববিদ্যালয় মূলত কী ধরনের প্রতিষ্ঠান?",
+      "gold_answer": "আন্তর্জাতিক বিশ্ববিদ্যালয়"
+    },
+    {
+      "item_id": "cd_0083",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "সিলেট নগরী থেকে কত দূরত্বে টিলাগড় ইকোপার্ক অবস্থিত?",
+      "gold_answer": "৮ কিলোমিটার"
+    },
+    {
+      "item_id": "cd_0088",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "বাংলা পঞ্জিকা অনুযায়ী ফাল্গুন মাসের ১৭ তারিখ বছর শেষ হতে কতগুলো দিন বাকি থাকে?",
+      "gold_answer": "৪৩ দিন"
+    },
+    {
+      "item_id": "cd_0092",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "ব্র্যাড পিট এবং অ্যাঞ্জেলিনা জোলি কোন কোন ভৌগোলিক অবস্থানে বিভিন্ন সামাজিক কর্মকাণ্ডে অংশগ্রহণ করেছেন?",
+      "gold_answer": "যুক্তরাষ্ট্র ও যুক্তরাষ্ট্রের বাইরে"
+    },
+    {
+      "item_id": "cd_0093",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "বিমূর্ত বীজগণিতের গ্যালোয়া তত্ত্ব মূলত কোন দুটি বিষয়ের মধ্যে সংযোগ স্থাপন করে?",
+      "gold_answer": "ফিল্ড তত্ত্ব ও গ্রুপ তত্ত্বর"
+    },
+    {
+      "item_id": "cd_0094",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "ফরাসি নাট্যকার মলিয়ের কত সালে শারীরিক অসুস্থতার কারণে অভিনয় থেকে সাময়িক বিরতি নিয়েছিলেন?",
+      "gold_answer": "১৬৬৭"
+    },
+    {
+      "item_id": "cd_0096",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "চিকিৎসক ও বাবা-মায়েরা কোন ধরনের শারীরিক সমস্যার আশঙ্কায় শিশুদের খৎনা করানোর পক্ষে মত দেন?",
+      "gold_answer": "পেনাইল ইনফেকশন"
+    },
+    {
+      "item_id": "cd_0106",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "বাংলাদেশের কোন উপজেলায় ধনভাণ্ডার ঢিবি নামক প্রত্নতাত্ত্বিক স্থাপনাটি অবস্থিত?",
+      "gold_answer": "শিবগঞ্জ"
+    },
+    {
+      "item_id": "cd_0111",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "কোন সরকারি সংস্থা ভাদাই নদীর পরিচিতি নম্বর প্রদান করেছে?",
+      "gold_answer": "বাংলাদেশ পানি উন্নয়ন বোর্ড"
+    },
+    {
+      "item_id": "cd_0116",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "এসওএস হারম্যান মেইনার কলেজ বাংলাদেশের কোন এলাকায় অবস্থিত?",
+      "gold_answer": "মিরপুরে"
+    },
+    {
+      "item_id": "cd_0119",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "আলেপ্পো শহরকে ৪২০ বর্গ কিলোমিটার এলাকা পর্যন্ত সম্প্রসারণের পরিকল্পনাটি কোন সালে গ্রহণ করা হয়েছিল?",
+      "gold_answer": "২০০১"
+    },
+    {
+      "item_id": "cd_0120",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "এডিনবরার কোন আইনজীবী তার নামের সাথে ম্যাক্সওয়েল পদবিটি যুক্ত করেছিলেন?",
+      "gold_answer": "তার আইনজীবী বাবা"
+    },
+    {
+      "item_id": "cd_0124",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "নায়েফ বিন আবদুল আজিজ কোন শহরে জন্মগ্রহণ করেন?",
+      "gold_answer": "তাইফে"
+    },
+    {
+      "item_id": "cd_0126",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "ঝাড়খণ্ডের রামগড় জেলায় অবস্থিত বিখ্যাত উপাসনালয়টির নাম কী?",
+      "gold_answer": "ছিন্নমস্তা মন্দির"
+    },
+    {
+      "item_id": "cd_0133",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "বাদশাহী আংটি চলচ্চিত্রটি কোন তারিখে মুক্তি দেওয়া হয়েছিল?",
+      "gold_answer": "১৯ ডিসেম্বর, ২০১৪"
+    },
+    {
+      "item_id": "cd_0135",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "২০০১ সালের ভারতের আদমশুমারি অনুযায়ী জালনাম শহরের মোট জনসংখ্যা কত?",
+      "gold_answer": "৩১১৯ জন"
+    },
+    {
+      "item_id": "cd_0142",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "২০০০ সালে পদার্থবিজ্ঞানে নোবেল পুরস্কার প্রাপ্ত হার্বার্ট ক্রোয়েমারের সহকর্মী কারা ছিলেন?",
+      "gold_answer": "ইভানোভিচ আলফারভ এবং জ্যাক কিলবি"
+    },
+    {
+      "item_id": "cd_0144",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "হিন্দু পুরাণ অনুসারে পিতৃলোকের শাসনভার কার হাতে ন্যস্ত?",
+      "gold_answer": "যম"
+    },
+    {
+      "item_id": "cd_0145",
+      "category": "answerable",
+      "stratum": "answerable",
+      "question": "কাজাখস্তানের সাফল্যের পর কোন দেশের বিজ্ঞানীরা আরাল সাগর পুনরুদ্ধারের কাজে যুক্ত হয়েছিলেন?",
+      "gold_answer": "উজবেকিস্তানের"
+    },
+    {
+      "item_id": "cd_0156",
+      "category": "naturally_unanswerable",
+      "stratum": "hand_written",
+      "question": "ফক্স মুভিজ প্রিমিয়াম চ্যানেলটি সম্প্রচারের জন্য কীভাবে প্রযুক্তিগত সংকেত ব্যবহার করে?",
+      "gold_answer": ""
+    },
+    {
+      "item_id": "cd_0157",
+      "category": "naturally_unanswerable",
+      "stratum": "hand_written",
+      "question": "পাহাড়ি বাঁশবনের তিতির সংরক্ষণের জন্য কোন সরকারি সংস্থাটি প্রথম উদ্যোগ গ্রহণ করেছিল?",
+      "gold_answer": ""
+    },
+    {
+      "item_id": "cd_0168",
+      "category": "naturally_unanswerable",
+      "stratum": "hand_written",
+      "question": "তাহেরপুর শহরের প্রধান শিল্পকারখানা হিসেবে কোন পণ্যটি উৎপাদিত হয়?",
+      "gold_answer": ""
+    },
+    {
+      "item_id": "cd_0171",
+      "category": "naturally_unanswerable",
+      "stratum": "hand_written",
+      "question": "বুদ্ধ্যঙ্ক পরিমাপের জন্য প্রথম আন্তর্জাতিক সম্মেলনটি কোন মনোবিজ্ঞানী আয়োজন করেছিলেন?",
+      "gold_answer": ""
+    }
+  ],
+  "created_at_utc": "2026-12-05T08:43:25.817176+00:00"
+}

@@ -1,0 +1,1020 @@
+{
+  "generated_at_utc": "2026-12-04T04:01:00.454217+00:00",
+  "mode": "pilot",
+  "counts": {
+    "generation_rows": 45,
+    "generation_ok": 45,
+    "generation_failed": 0,
+    "generation_reasoning_tokens_zero": 0,
+    "generation_reasoning_tokens_positive": 0,
+    "generation_reasoning_tokens_missing": 45,
+    "generation_had_think_block": 0,
+    "judge_rows": 45,
+    "judge_ok": 45,
+    "judge_failed": 0,
+    "judge_parse_valid": 45,
+    "judge_parse_invalid": 0,
+    "judge_reasoning_tokens_zero": 0,
+    "judge_reasoning_tokens_positive": 0,
+    "judge_reasoning_tokens_missing": 45,
+    "judge_had_think_block": 0
+  },
+  "by_experiment": {
+    "exp1_rawtrunc": {
+      "generation": 5,
+      "judge": 5,
+      "ok": 10,
+      "failed": 0
+    },
+    "exp2_m1_m2": {
+      "generation": 20,
+      "judge": 20,
+      "ok": 40,
+      "failed": 0
+    },
+    "exp3_groq_subset": {
+      "generation": 20,
+      "judge": 20,
+      "ok": 40,
+      "failed": 0
+    }
+  },
+  "row_table": [
+    {
+      "call_id": "exp1_rawtrunc|RawTrunc_B512|A:10799#0:161|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp1_rawtrunc|RawTrunc_B512|A:108887#27:51|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp1_rawtrunc|RawTrunc_B512|A:113472#3:3|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp1_rawtrunc|RawTrunc_B512|A:113566#0:56|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp1_rawtrunc|RawTrunc_B512|A:114486#2:25|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M1_B256|A:10799#0:161|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M1_B256|A:108887#27:51|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M1_B256|A:113472#3:3|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M1_B256|A:113566#0:56|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M1_B256|A:114486#2:25|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M2_B256|A:10799#0:161|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M2_B256|A:108887#27:51|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M2_B256|A:113472#3:3|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M2_B256|A:113566#0:56|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M2_B256|A:114486#2:25|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M1_B1024|A:10799#0:161|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M1_B1024|A:108887#27:51|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M1_B1024|A:113472#3:3|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M1_B1024|A:113566#0:56|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M1_B1024|A:114486#2:25|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M2_B1024|A:10799#0:161|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M2_B1024|A:108887#27:51|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M2_B1024|A:113472#3:3|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M2_B1024|A:113566#0:56|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M2_B1024|A:114486#2:25|generation",
+      "kind": "generation",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|C0|A:1181#3:163|generation",
+      "kind": "generation",
+      "provider": "groq",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|C0|A:12092#6:195|generation",
+      "kind": "generation",
+      "provider": "groq",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|C0|A:17053#1:187|generation",
+      "kind": "generation",
+      "provider": "groq",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|C0|A:249190#3:8|generation",
+      "kind": "generation",
+      "provider": "groq",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|C0|A:259820#1:137|generation",
+      "kind": "generation",
+      "provider": "groq",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|dense_top5_C1|A:1181#3:163|generation",
+      "kind": "generation",
+      "provider": "groq",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|dense_top5_C1|A:12092#6:195|generation",
+      "kind": "generation",
+      "provider": "groq",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|dense_top5_C1|A:17053#1:187|generation",
+      "kind": "generation",
+      "provider": "groq",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|dense_top5_C1|A:249190#3:8|generation",
+      "kind": "generation",
+      "provider": "groq",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|dense_top5_C1|A:259820#1:137|generation",
+      "kind": "generation",
+      "provider": "groq",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|M1_B512|A:1181#3:163|generation",
+      "kind": "generation",
+      "provider": "groq",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|M1_B512|A:12092#6:195|generation",
+      "kind": "generation",
+      "provider": "groq",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|M1_B512|A:17053#1:187|generation",
+      "kind": "generation",
+      "provider": "groq",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|M1_B512|A:249190#3:8|generation",
+      "kind": "generation",
+      "provider": "groq",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|M1_B512|A:259820#1:137|generation",
+      "kind": "generation",
+      "provider": "groq",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|M2_B512|A:1181#3:163|generation",
+      "kind": "generation",
+      "provider": "groq",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|M2_B512|A:12092#6:195|generation",
+      "kind": "generation",
+      "provider": "groq",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|M2_B512|A:17053#1:187|generation",
+      "kind": "generation",
+      "provider": "groq",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|M2_B512|A:249190#3:8|generation",
+      "kind": "generation",
+      "provider": "groq",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|M2_B512|A:259820#1:137|generation",
+      "kind": "generation",
+      "provider": "groq",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": null,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp1_rawtrunc|RawTrunc_B512|A:10799#0:161|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp1_rawtrunc|RawTrunc_B512|A:108887#27:51|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp1_rawtrunc|RawTrunc_B512|A:113472#3:3|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp1_rawtrunc|RawTrunc_B512|A:113566#0:56|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp1_rawtrunc|RawTrunc_B512|A:114486#2:25|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M1_B256|A:10799#0:161|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M1_B256|A:108887#27:51|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M1_B256|A:113472#3:3|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M1_B256|A:113566#0:56|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M1_B256|A:114486#2:25|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M2_B256|A:10799#0:161|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M2_B256|A:108887#27:51|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M2_B256|A:113472#3:3|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M2_B256|A:113566#0:56|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M2_B256|A:114486#2:25|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M1_B1024|A:10799#0:161|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M1_B1024|A:108887#27:51|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M1_B1024|A:113472#3:3|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M1_B1024|A:113566#0:56|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M1_B1024|A:114486#2:25|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M2_B1024|A:10799#0:161|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M2_B1024|A:108887#27:51|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M2_B1024|A:113472#3:3|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M2_B1024|A:113566#0:56|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp2_m1_m2|M2_B1024|A:114486#2:25|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|C0|A:1181#3:163|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|C0|A:12092#6:195|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|C0|A:17053#1:187|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|C0|A:249190#3:8|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|C0|A:259820#1:137|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|dense_top5_C1|A:1181#3:163|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|dense_top5_C1|A:12092#6:195|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|dense_top5_C1|A:17053#1:187|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|dense_top5_C1|A:249190#3:8|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|dense_top5_C1|A:259820#1:137|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|M1_B512|A:1181#3:163|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|M1_B512|A:12092#6:195|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|M1_B512|A:17053#1:187|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|M1_B512|A:249190#3:8|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|M1_B512|A:259820#1:137|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|M2_B512|A:1181#3:163|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|M2_B512|A:12092#6:195|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|M2_B512|A:17053#1:187|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|M2_B512|A:249190#3:8|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    },
+    {
+      "call_id": "exp3_groq_subset|M2_B512|A:259820#1:137|judge",
+      "kind": "judge",
+      "provider": "gemini",
+      "status": "ok",
+      "failure_reason": "",
+      "judge_parse_ok": true,
+      "reasoning_tokens": null,
+      "had_think_block": false
+    }
+  ],
+  "usage": {
+    "generation": {
+      "input_tokens": 27296,
+      "output_tokens": 486,
+      "thinking_tokens": 0
+    },
+    "judge": {
+      "input_tokens": 42120,
+      "output_tokens": 2588,
+      "thinking_tokens": 0
+    },
+    "total_input_tokens": 69416,
+    "total_output_tokens": 3074,
+    "total_thinking_tokens": 0
+  },
+  "full_run_call_estimates": {
+    "gemini_generation": 1375,
+    "gemini_judge": 1775,
+    "gemini_total": 3150,
+    "groq_generation": 400,
+    "pilot_gemini_generation": 25,
+    "pilot_gemini_judge": 45,
+    "pilot_gemini_total": 70,
+    "pilot_groq_generation": 20,
+    "remaining_gemini_generation": 1350,
+    "remaining_gemini_judge": 1730,
+    "remaining_gemini_total": 3080,
+    "remaining_groq_generation": 380
+  },
+  "daily_quota_estimates": {
+    "gemini_guard_requests_per_day": 900,
+    "gemini_generation_days_at_900": 2,
+    "gemini_judge_days_at_900": 2,
+    "gemini_serialized_days_at_900": 4,
+    "frozen_model_cap_requests_per_day": 480,
+    "gemini_generation_days_at_480": 3,
+    "gemini_judge_days_at_480": 4,
+    "groq_tpm_limit": 6500,
+    "groq_tpd_limit": 185000,
+    "groq_full_token_estimate": 301000,
+    "groq_full_token_estimate_source": "pilot groq rows",
+    "groq_minutes_at_tpm": 46.31,
+    "groq_days_at_tpd": 2
+  },
+  "subset": {
+    "path": "results/mdpi_revision/groq_subset_100_ids.json",
+    "n_items": 100,
+    "strata": {
+      "answerable": {
+        "available": 224,
+        "quota": 82
+      },
+      "hand_written": {
+        "available": 15,
+        "quota": 5
+      },
+      "removal_based": {
+        "available": 36,
+        "quota": 13
+      }
+    },
+    "category_counts": {
+      "answerable": 82,
+      "naturally_unanswerable": 5,
+      "removed_evidence": 13
+    }
+  },
+  "prompt_hashes": {
+    "c0_prompt": "157c1101e0498ac3466d9360a1527bbbe0b98230e3904d921485231d7a56251b",
+    "context_prompt": "a17f04ae9872505fd3d993b0a36e8147186da633c532a811a730261afe71ca4b",
+    "judge_prompt": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607"
+  },
+  "secret_scan": {
+    "ok": true,
+    "scanned_root": "results/mdpi_revision"
+  }
+}

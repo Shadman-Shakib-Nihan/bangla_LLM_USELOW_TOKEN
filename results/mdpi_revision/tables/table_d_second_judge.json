@@ -1,0 +1,121 @@
+{
+  "generated_at_utc": "2026-12-04T06:49:15.089701+00:00",
+  "seed": 20261110,
+  "bootstrap_resamples": 10000,
+  "paired_rows": 0,
+  "by_generator": {
+    "gemini-3.1-flash-lite": {
+      "n": 0,
+      "correct": {
+        "observed_agreement": 0.0,
+        "agreement_ci_low": 0.0,
+        "agreement_ci_high": 0.0,
+        "observed_kappa": 0.0,
+        "kappa_ci_low": 0.0,
+        "kappa_ci_high": 0.0
+      }
+    },
+    "qwen/qwen3.8-27b": {
+      "n": 0,
+      "correct": {
+        "observed_agreement": 0.0,
+        "agreement_ci_low": 0.0,
+        "agreement_ci_high": 0.0,
+        "observed_kappa": 0.0,
+        "kappa_ci_low": 0.0,
+        "kappa_ci_high": 0.0
+      }
+    }
+  },
+  "overall": {
+    "n": 0,
+    "correct": {
+      "observed_agreement": 0.0,
+      "agreement_ci_low": 0.0,
+      "agreement_ci_high": 0.0,
+      "observed_kappa": 0.0,
+      "kappa_ci_low": 0.0,
+      "kappa_ci_high": 0.0
+    }
+  },
+  "strict_accuracy_by_arm": {
+    "gemini-3.1-flash-lite": {
+      "C0": {
+        "n": 0,
+        "gemini_judge_strict_accuracy": 0.0,
+        "second_judge_strict_accuracy": 0.0
+      },
+      "dense_top5_C1": {
+        "n": 0,
+        "gemini_judge_strict_accuracy": 0.0,
+        "second_judge_strict_accuracy": 0.0
+      },
+      "M1_B512": {
+        "n": 0,
+        "gemini_judge_strict_accuracy": 0.0,
+        "second_judge_strict_accuracy": 0.0
+      },
+      "M2_B512": {
+        "n": 0,
+        "gemini_judge_strict_accuracy": 0.0,
+        "second_judge_strict_accuracy": 0.0
+      }
+    },
+    "qwen/qwen3.8-27b": {
+      "C0": {
+        "n": 0,
+        "gemini_judge_strict_accuracy": 0.0,
+        "second_judge_strict_accuracy": 0.0
+      },
+      "dense_top5_C1": {
+        "n": 0,
+        "gemini_judge_strict_accuracy": 0.0,
+        "second_judge_strict_accuracy": 0.0
+      },
+      "M1_B512": {
+        "n": 0,
+        "gemini_judge_strict_accuracy": 0.0,
+        "second_judge_strict_accuracy": 0.0
+      },
+      "M2_B512": {
+        "n": 0,
+        "gemini_judge_strict_accuracy": 0.0,
+        "second_judge_strict_accuracy": 0.0
+      }
+    }
+  },
+  "arm_rankings": {
+    "gemini-3.1-flash-lite": {
+      "gemini_judge": [
+        "C0",
+        "M1_B512",
+        "M2_B512",
+        "dense_top5_C1"
+      ],
+      "second_judge": [
+        "C0",
+        "M1_B512",
+        "M2_B512",
+        "dense_top5_C1"
+      ]
+    },
+    "qwen/qwen3.8-27b": {
+      "gemini_judge": [
+        "C0",
+        "M1_B512",
+        "M2_B512",
+        "dense_top5_C1"
+      ],
+      "second_judge": [
+        "C0",
+        "M1_B512",
+        "M2_B512",
+        "dense_top5_C1"
+      ]
+    }
+  },
+  "arm_rankings_invariant": {
+    "gemini-3.1-flash-lite": true,
+    "qwen/qwen3.8-27b": true
+  }
+}

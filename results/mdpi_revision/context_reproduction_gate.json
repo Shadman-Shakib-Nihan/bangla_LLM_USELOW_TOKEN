@@ -1,0 +1,47 @@
+{
+  "status": "pass",
+  "checked_at_utc": "2026-12-04T02:54:21.438756+00:00",
+  "n_test_items": 275,
+  "n_context_rows": 2475,
+  "by_arm": {
+    "C0": 275,
+    "M1_B1024": 275,
+    "M1_B256": 275,
+    "M1_B512": 275,
+    "M2_B1024": 275,
+    "M2_B256": 275,
+    "M2_B512": 275,
+    "RawTrunc_B512": 275,
+    "dense_top5_C1": 275
+  },
+  "b512_arm_item_hashes_checked": 550,
+  "b512_exact_matches": 550,
+  "mismatches": [],
+  "token_budget_violations": [],
+  "raw_trunc_rules": {
+    "strict_utf8_decode_step_back": 275
+  },
+  "meta": {
+    "generated_at_utc": "2026-12-04T02:54:20.857216+00:00",
+    "n_items": 275,
+    "arms": [
+      "C0",
+      "dense_top5_C1",
+      "RawTrunc_B512",
+      "M1_B256",
+      "M1_B512",
+      "M1_B1024",
+      "M2_B256",
+      "M2_B512",
+      "M2_B1024"
+    ],
+    "budgets": [
+      256,
+      512,
+      1024
+    ],
+    "raw_trunc_rules": {
+      "strict_utf8_decode_step_back": 275
+    }
+  }
+}
