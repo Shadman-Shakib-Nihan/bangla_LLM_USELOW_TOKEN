@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T15:18:55.472821+00:00",
+  "generated_at_utc": "2026-12-06T17:44:15.652733+00:00",
   "seed": 20261110,
   "mode": "sample_200",
   "sample_manifest": "/Users/shadmanshakib/All work/bangla_LLM/results/mdpi_revision/second_judge_sample_200.json",
@@ -11,7 +11,7 @@
   ],
   "answers_available": {
     "gemini-3.1-flash-lite": 400,
-    "qwen/qwen3.8-27b": 20
+    "qwen/qwen3.8-27b": 287
   },
   "selected": 200,
   "hard_rows": 90,
@@ -19,10 +19,10 @@
     "gemini-3.1-flash-lite": 100,
     "qwen/qwen3.8-27b": 100
   },
-  "cached_at_start": 20,
-  "missing_answer_rows_at_start": 95,
+  "cached_at_start": 135,
+  "missing_answer_rows_at_start": 24,
   "model_verification": {
-    "verified_at_utc": "2026-12-05T15:00:45.298776+00:00",
+    "verified_at_utc": "2026-12-06T17:44:14.639748+00:00",
     "requested_model": "openai/gpt-oss-120b",
     "resolved_model": "openai/gpt-oss-120b",
     "fallback_used": false,
@@ -83,24 +83,24 @@
     "additionalProperties": false
   },
   "metrics": {
-    "processed": 52,
-    "skipped": 11,
-    "missing_answer": 48,
-    "ok": 52,
+    "processed": 0,
+    "skipped": 128,
+    "missing_answer": 16,
+    "ok": 0,
     "failed": 0,
-    "parse_ok": 52
+    "parse_ok": 0
   },
-  "remaining": 128,
+  "remaining": 65,
   "quota_stop": {
-    "at_utc": "2026-12-05T15:18:54.742109+00:00",
-    "message": "groq daily token guard reached: used=182315 request=4167 limit=185000",
-    "row_key": "A:476044#6:58|dense_top5_C1|gemini-3.1-flash-lite|openai/gpt-oss-120b"
+    "at_utc": "2026-12-06T17:44:14.821001+00:00",
+    "message": "groq daily token guard reached: used=184428 request=2061 limit=185000",
+    "row_key": "A:4985#1:4|M1_B512|qwen/qwen3.8-27b|openai/gpt-oss-120b"
   },
   "resume_command": "bangla-rag/.venv/bin/python experiments/mdpi_revision/run_second_judge.py --sample-per-arm 25 --arms C0,dense_top5_C1,M1_B512,M2_B512 --max-groq-tokens-per-day 185000",
   "token_estimate": {
-    "observed_total_tokens": 101429,
-    "tokens_per_completed_row": 1408.74,
-    "target_row_token_estimate": 281747,
+    "observed_total_tokens": 192284,
+    "tokens_per_completed_row": 1424.33,
+    "target_row_token_estimate": 284865,
     "max_tokens_per_day": 185000,
     "estimated_target_days": 2
   },
