@@ -753,13 +753,21 @@ def load_original_judges(
             if row.get("parse_ok") is not True or str(row.get("model_returned") or "") != ORIGINAL_JUDGE:
                 continue
             original[(item_id, arm, GEN_GEMINI)] = row
+    qwen_call_ids = {
+        str(row.get("call_id") or "")
+        for row in read_jsonl(GENERATION_PATH)
+        if row.get("status") == "ok" and str(row.get("model") or "") == GEN_QWEN
+    }
     for row in read_jsonl(JUDGE_PATH):
         arm = str(row.get("arm_id") or "")
         item_id = str(row.get("item_id") or "")
         model = str(row.get("model") or row.get("model_returned") or "")
+        call_id = str(row.get("generation_call_id") or "")
         if arm not in arms or item_id not in subset:
             continue
         if model != ORIGINAL_JUDGE or row.get("status") != "ok":
+            continue
+        if call_id not in qwen_call_ids:
             continue
         original[(item_id, arm, GEN_QWEN)] = row
     return original
@@ -1105,7 +1113,17 @@ def analyze(rows: list[dict[str, Any]], *, arms: list[str]) -> dict[str, Any]:
             "Arm-ranking invariance compares rankings from the second judge with the frozen Gemini-3.5-flash-lite rankings on this sample only.",
         ],
     }
-    export_human_tiebreak(paired)
+    preserve_human = False
+    if HUMAN_TIEBREAK_CSV.exists():
+        import csv
+
+        with HUMAN_TIEBREAK_CSV.open(encoding="utf-8-sig", newline="") as fh:
+            preserve_human = any(
+                str(row.get("human_correct") or "").strip()
+                for row in csv.DictReader(fh)
+            )
+    if not preserve_human:
+        export_human_tiebreak(paired)
     TABLE_DIR.mkdir(parents=True, exist_ok=True)
     write_json(TABLE_PATHS["json"], result)
     TABLE_PATHS["md"].write_text(markdown_table(result, arms), encoding="utf-8")

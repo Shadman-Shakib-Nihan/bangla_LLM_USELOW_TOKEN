@@ -1,21 +1,12 @@
-\begin{table}[t]
+\begin{table}[htbp]
 \centering
-\caption{Second-judge agreement and family self-preference diagnostics.}
-\label{tab:second-judge}
-\begin{tabular}{llrr}
+\caption{Second-judge agreement and accuracy consistency.}
+\begin{tabular}{lrrrr}
 \toprule
-Generator family & Arm & Gemini judge & Second judge \\
+Generator & n & Agreement & Cohen's $\kappa$ & IPW agreement \\
 \midrule
-\multicolumn{4}{l}{Gemini answers: agreement 0.0000, $\kappa$ 0.0000} \\
-Gemini answers & C0 & 0.0000 & 0.0000 \\
-Gemini answers & dense\_top5\_C1 & 0.0000 & 0.0000 \\
-Gemini answers & M1\_B512 & 0.0000 & 0.0000 \\
-Gemini answers & M2\_B512 & 0.0000 & 0.0000 \\
-\multicolumn{4}{l}{Qwen answers: agreement 0.0000, $\kappa$ 0.0000} \\
-Qwen answers & C0 & 0.0000 & 0.0000 \\
-Qwen answers & dense\_top5\_C1 & 0.0000 & 0.0000 \\
-Qwen answers & M1\_B512 & 0.0000 & 0.0000 \\
-Qwen answers & M2\_B512 & 0.0000 & 0.0000 \\
+Gemini answers & 100 & 0.9100 & 0.8708 & 0.9712 \\
+Qwen answers & 100 & 0.9900 & 0.9835 & 0.9972 \\
 \bottomrule
 \end{tabular}
 \end{table}

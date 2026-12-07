@@ -1,0 +1,270 @@
+{
+  "title": "Translated versus naturally occurring Bangla subset",
+  "scope": "exp3_gemini_subset; 48 translated and 34 natural answerable items; frozen Gemini-3.5-flash-lite judge",
+  "rows": [
+    {
+      "subset": "translated",
+      "arm": "C0",
+      "n": 48,
+      "strict": {
+        "k": 23,
+        "n": 48,
+        "rate": 0.479167,
+        "wilson95": [
+          0.344713,
+          0.616708
+        ]
+      },
+      "lenient": {
+        "k": 24,
+        "n": 48,
+        "rate": 0.5,
+        "wilson95": [
+          0.363893,
+          0.636107
+        ]
+      },
+      "abstained": {
+        "k": 0,
+        "n": 48,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0741
+        ]
+      },
+      "mean_prompt_tokens": 49.46
+    },
+    {
+      "subset": "translated",
+      "arm": "dense_top5_C1",
+      "n": 48,
+      "strict": {
+        "k": 39,
+        "n": 48,
+        "rate": 0.8125,
+        "wilson95": [
+          0.680601,
+          0.898086
+        ]
+      },
+      "lenient": {
+        "k": 41,
+        "n": 48,
+        "rate": 0.854167,
+        "wilson95": [
+          0.728328,
+          0.927518
+        ]
+      },
+      "abstained": {
+        "k": 6,
+        "n": 48,
+        "rate": 0.125,
+        "wilson95": [
+          0.058571,
+          0.247005
+        ]
+      },
+      "mean_prompt_tokens": 924.33
+    },
+    {
+      "subset": "translated",
+      "arm": "M1_B512",
+      "n": 48,
+      "strict": {
+        "k": 36,
+        "n": 48,
+        "rate": 0.75,
+        "wilson95": [
+          0.612156,
+          0.850794
+        ]
+      },
+      "lenient": {
+        "k": 39,
+        "n": 48,
+        "rate": 0.8125,
+        "wilson95": [
+          0.680601,
+          0.898086
+        ]
+      },
+      "abstained": {
+        "k": 9,
+        "n": 48,
+        "rate": 0.1875,
+        "wilson95": [
+          0.101914,
+          0.319399
+        ]
+      },
+      "mean_prompt_tokens": 430.52
+    },
+    {
+      "subset": "translated",
+      "arm": "M2_B512",
+      "n": 48,
+      "strict": {
+        "k": 36,
+        "n": 48,
+        "rate": 0.75,
+        "wilson95": [
+          0.612156,
+          0.850794
+        ]
+      },
+      "lenient": {
+        "k": 36,
+        "n": 48,
+        "rate": 0.75,
+        "wilson95": [
+          0.612156,
+          0.850794
+        ]
+      },
+      "abstained": {
+        "k": 10,
+        "n": 48,
+        "rate": 0.208333,
+        "wilson95": [
+          0.117303,
+          0.342589
+        ]
+      },
+      "mean_prompt_tokens": 424.77
+    },
+    {
+      "subset": "natural",
+      "arm": "C0",
+      "n": 34,
+      "strict": {
+        "k": 17,
+        "n": 34,
+        "rate": 0.5,
+        "wilson95": [
+          0.340693,
+          0.659307
+        ]
+      },
+      "lenient": {
+        "k": 20,
+        "n": 34,
+        "rate": 0.588235,
+        "wilson95": [
+          0.422216,
+          0.73634
+        ]
+      },
+      "abstained": {
+        "k": 0,
+        "n": 34,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.101515
+        ]
+      },
+      "mean_prompt_tokens": 54.79
+    },
+    {
+      "subset": "natural",
+      "arm": "dense_top5_C1",
+      "n": 34,
+      "strict": {
+        "k": 28,
+        "n": 34,
+        "rate": 0.823529,
+        "wilson95": [
+          0.664863,
+          0.91651
+        ]
+      },
+      "lenient": {
+        "k": 28,
+        "n": 34,
+        "rate": 0.823529,
+        "wilson95": [
+          0.664863,
+          0.91651
+        ]
+      },
+      "abstained": {
+        "k": 5,
+        "n": 34,
+        "rate": 0.147059,
+        "wilson95": [
+          0.064494,
+          0.301281
+        ]
+      },
+      "mean_prompt_tokens": 704.59
+    },
+    {
+      "subset": "natural",
+      "arm": "M1_B512",
+      "n": 34,
+      "strict": {
+        "k": 28,
+        "n": 34,
+        "rate": 0.823529,
+        "wilson95": [
+          0.664863,
+          0.91651
+        ]
+      },
+      "lenient": {
+        "k": 28,
+        "n": 34,
+        "rate": 0.823529,
+        "wilson95": [
+          0.664863,
+          0.91651
+        ]
+      },
+      "abstained": {
+        "k": 5,
+        "n": 34,
+        "rate": 0.147059,
+        "wilson95": [
+          0.064494,
+          0.301281
+        ]
+      },
+      "mean_prompt_tokens": 424.29
+    },
+    {
+      "subset": "natural",
+      "arm": "M2_B512",
+      "n": 34,
+      "strict": {
+        "k": 24,
+        "n": 34,
+        "rate": 0.705882,
+        "wilson95": [
+          0.538311,
+          0.831654
+        ]
+      },
+      "lenient": {
+        "k": 26,
+        "n": 34,
+        "rate": 0.764706,
+        "wilson95": [
+          0.600039,
+          0.87563
+        ]
+      },
+      "abstained": {
+        "k": 7,
+        "n": 34,
+        "rate": 0.205882,
+        "wilson95": [
+          0.103495,
+          0.367984
+        ]
+      },
+      "mean_prompt_tokens": 422.44
+    }
+  ]
+}

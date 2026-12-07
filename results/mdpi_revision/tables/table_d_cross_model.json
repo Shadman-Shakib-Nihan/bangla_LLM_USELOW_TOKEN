@@ -1,0 +1,384 @@
+{
+  "title": "Cross-model comparison: Gemini versus Qwen generator on the same 100-item subset",
+  "scope": "exp3_gemini_subset and exp3_groq_subset; 82 answerable and 18 unanswerable items; frozen Gemini-3.5-flash-lite judge",
+  "answerable": [
+    {
+      "generator_model": "gemini-3.1-flash-lite",
+      "arm": "C0",
+      "n": 82,
+      "strict": {
+        "k": 40,
+        "n": 82,
+        "rate": 0.487805,
+        "wilson95": [
+          0.382609,
+          0.594092
+        ]
+      },
+      "lenient": {
+        "k": 44,
+        "n": 82,
+        "rate": 0.536585,
+        "wilson95": [
+          0.429447,
+          0.640449
+        ]
+      },
+      "abstained": {
+        "k": 0,
+        "n": 82,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.044751
+        ]
+      },
+      "mean_prompt_tokens": 51.67
+    },
+    {
+      "generator_model": "gemini-3.1-flash-lite",
+      "arm": "dense_top5_C1",
+      "n": 82,
+      "strict": {
+        "k": 67,
+        "n": 82,
+        "rate": 0.817073,
+        "wilson95": [
+          0.719878,
+          0.88589
+        ]
+      },
+      "lenient": {
+        "k": 69,
+        "n": 82,
+        "rate": 0.841463,
+        "wilson95": [
+          0.747421,
+          0.904944
+        ]
+      },
+      "abstained": {
+        "k": 11,
+        "n": 82,
+        "rate": 0.134146,
+        "wilson95": [
+          0.076587,
+          0.22445
+        ]
+      },
+      "mean_prompt_tokens": 833.22
+    },
+    {
+      "generator_model": "gemini-3.1-flash-lite",
+      "arm": "M1_B512",
+      "n": 82,
+      "strict": {
+        "k": 64,
+        "n": 82,
+        "rate": 0.780488,
+        "wilson95": [
+          0.679479,
+          0.856392
+        ]
+      },
+      "lenient": {
+        "k": 67,
+        "n": 82,
+        "rate": 0.817073,
+        "wilson95": [
+          0.719878,
+          0.88589
+        ]
+      },
+      "abstained": {
+        "k": 14,
+        "n": 82,
+        "rate": 0.170732,
+        "wilson95": [
+          0.104516,
+          0.266417
+        ]
+      },
+      "mean_prompt_tokens": 427.94
+    },
+    {
+      "generator_model": "gemini-3.1-flash-lite",
+      "arm": "M2_B512",
+      "n": 82,
+      "strict": {
+        "k": 60,
+        "n": 82,
+        "rate": 0.731707,
+        "wilson95": [
+          0.627038,
+          0.815639
+        ]
+      },
+      "lenient": {
+        "k": 62,
+        "n": 82,
+        "rate": 0.756098,
+        "wilson95": [
+          0.653073,
+          0.836201
+        ]
+      },
+      "abstained": {
+        "k": 17,
+        "n": 82,
+        "rate": 0.207317,
+        "wilson95": [
+          0.133664,
+          0.307166
+        ]
+      },
+      "mean_prompt_tokens": 423.8
+    },
+    {
+      "generator_model": "qwen/qwen3.8-27b",
+      "arm": "C0",
+      "n": 82,
+      "strict": {
+        "k": 10,
+        "n": 82,
+        "rate": 0.121951,
+        "wilson95": [
+          0.067609,
+          0.21013
+        ]
+      },
+      "lenient": {
+        "k": 12,
+        "n": 82,
+        "rate": 0.146341,
+        "wilson95": [
+          0.085742,
+          0.238594
+        ]
+      },
+      "abstained": {
+        "k": 58,
+        "n": 82,
+        "rate": 0.707317,
+        "wilson95": [
+          0.601342,
+          0.794737
+        ]
+      },
+      "mean_prompt_tokens": 76.33
+    },
+    {
+      "generator_model": "qwen/qwen3.8-27b",
+      "arm": "dense_top5_C1",
+      "n": 82,
+      "strict": {
+        "k": 65,
+        "n": 82,
+        "rate": 0.792683,
+        "wilson95": [
+          0.692834,
+          0.866336
+        ]
+      },
+      "lenient": {
+        "k": 67,
+        "n": 82,
+        "rate": 0.817073,
+        "wilson95": [
+          0.719878,
+          0.88589
+        ]
+      },
+      "abstained": {
+        "k": 14,
+        "n": 82,
+        "rate": 0.170732,
+        "wilson95": [
+          0.104516,
+          0.266417
+        ]
+      },
+      "mean_prompt_tokens": 1530.67
+    },
+    {
+      "generator_model": "qwen/qwen3.8-27b",
+      "arm": "M1_B512",
+      "n": 82,
+      "strict": {
+        "k": 63,
+        "n": 82,
+        "rate": 0.768293,
+        "wilson95": [
+          0.666227,
+          0.846345
+        ]
+      },
+      "lenient": {
+        "k": 64,
+        "n": 82,
+        "rate": 0.780488,
+        "wilson95": [
+          0.679479,
+          0.856392
+        ]
+      },
+      "abstained": {
+        "k": 16,
+        "n": 82,
+        "rate": 0.195122,
+        "wilson95": [
+          0.123829,
+          0.293702
+        ]
+      },
+      "mean_prompt_tokens": 775.82
+    },
+    {
+      "generator_model": "qwen/qwen3.8-27b",
+      "arm": "M2_B512",
+      "n": 82,
+      "strict": {
+        "k": 56,
+        "n": 82,
+        "rate": 0.682927,
+        "wilson95": [
+          0.575962,
+          0.773519
+        ]
+      },
+      "lenient": {
+        "k": 56,
+        "n": 82,
+        "rate": 0.682927,
+        "wilson95": [
+          0.575962,
+          0.773519
+        ]
+      },
+      "abstained": {
+        "k": 22,
+        "n": 82,
+        "rate": 0.268293,
+        "wilson95": [
+          0.184361,
+          0.372962
+        ]
+      },
+      "mean_prompt_tokens": 774.23
+    }
+  ],
+  "unanswerable": [
+    {
+      "generator_model": "gemini-3.1-flash-lite",
+      "arm": "C0",
+      "n": 18,
+      "appropriate_abstention": {
+        "k": 1,
+        "n": 18,
+        "rate": 0.055556,
+        "wilson95": [
+          0.009875,
+          0.257573
+        ]
+      }
+    },
+    {
+      "generator_model": "gemini-3.1-flash-lite",
+      "arm": "M1_B512",
+      "n": 18,
+      "appropriate_abstention": {
+        "k": 12,
+        "n": 18,
+        "rate": 0.666667,
+        "wilson95": [
+          0.437495,
+          0.837212
+        ]
+      }
+    },
+    {
+      "generator_model": "gemini-3.1-flash-lite",
+      "arm": "M2_B512",
+      "n": 18,
+      "appropriate_abstention": {
+        "k": 11,
+        "n": 18,
+        "rate": 0.611111,
+        "wilson95": [
+          0.38619,
+          0.796948
+        ]
+      }
+    },
+    {
+      "generator_model": "gemini-3.1-flash-lite",
+      "arm": "dense_top5_C1",
+      "n": 18,
+      "appropriate_abstention": {
+        "k": 10,
+        "n": 18,
+        "rate": 0.555556,
+        "wilson95": [
+          0.337164,
+          0.754405
+        ]
+      }
+    },
+    {
+      "generator_model": "qwen/qwen3.8-27b",
+      "arm": "C0",
+      "n": 18,
+      "appropriate_abstention": {
+        "k": 13,
+        "n": 18,
+        "rate": 0.722222,
+        "wilson95": [
+          0.491273,
+          0.875002
+        ]
+      }
+    },
+    {
+      "generator_model": "qwen/qwen3.8-27b",
+      "arm": "M1_B512",
+      "n": 18,
+      "appropriate_abstention": {
+        "k": 13,
+        "n": 18,
+        "rate": 0.722222,
+        "wilson95": [
+          0.491273,
+          0.875002
+        ]
+      }
+    },
+    {
+      "generator_model": "qwen/qwen3.8-27b",
+      "arm": "M2_B512",
+      "n": 18,
+      "appropriate_abstention": {
+        "k": 12,
+        "n": 18,
+        "rate": 0.666667,
+        "wilson95": [
+          0.437495,
+          0.837212
+        ]
+      }
+    },
+    {
+      "generator_model": "qwen/qwen3.8-27b",
+      "arm": "dense_top5_C1",
+      "n": 18,
+      "appropriate_abstention": {
+        "k": 11,
+        "n": 18,
+        "rate": 0.611111,
+        "wilson95": [
+          0.38619,
+          0.796948
+        ]
+      }
+    }
+  ]
+}

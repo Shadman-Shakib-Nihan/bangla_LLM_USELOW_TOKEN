@@ -1,0 +1,599 @@
+{
+  "title": "40-row human audit of hard judge cases",
+  "generated_at_utc": "2026-12-07T12:19:56.305239+00:00",
+  "n": 40,
+  "judge_disagreement_n": 9,
+  "judge_agreement_n": 31,
+  "overall": {
+    "human_vs_gemini": {
+      "n": 40,
+      "agrees": 32,
+      "observed_agreement": 0.8,
+      "agreement_wilson95": [
+        0.652427,
+        0.895
+      ],
+      "cohen_kappa": 0.678715,
+      "kappa_bootstrap95": [
+        0.512195,
+        0.843137
+      ]
+    },
+    "human_vs_second": {
+      "n": 40,
+      "agrees": 34,
+      "observed_agreement": 0.85,
+      "agreement_wilson95": [
+        0.709277,
+        0.929388
+      ],
+      "cohen_kappa": 0.759036,
+      "kappa_bootstrap95": [
+        0.59854,
+        0.912664
+      ]
+    }
+  },
+  "disagreement_subset": {
+    "human_vs_gemini": {
+      "n": 9,
+      "agrees": 2,
+      "observed_agreement": 0.222222,
+      "agreement_wilson95": [
+        0.063225,
+        0.547411
+      ],
+      "cohen_kappa": -0.235294,
+      "kappa_bootstrap95": [
+        -0.446429,
+        0.0
+      ]
+    },
+    "human_vs_second": {
+      "n": 9,
+      "agrees": 4,
+      "observed_agreement": 0.444444,
+      "agreement_wilson95": [
+        0.188779,
+        0.733349
+      ],
+      "cohen_kappa": 0.285714,
+      "kappa_bootstrap95": [
+        0.0,
+        0.647059
+      ]
+    }
+  },
+  "agreement_subset": {
+    "human_vs_gemini": {
+      "n": 31,
+      "agrees": 30,
+      "observed_agreement": 0.967742,
+      "agreement_wilson95": [
+        0.838059,
+        0.994283
+      ],
+      "cohen_kappa": 0.926014,
+      "kappa_bootstrap95": [
+        0.7675,
+        1.0
+      ]
+    },
+    "human_vs_second": {
+      "n": 31,
+      "agrees": 30,
+      "observed_agreement": 0.967742,
+      "agreement_wilson95": [
+        0.838059,
+        0.994283
+      ],
+      "cohen_kappa": 0.926014,
+      "kappa_bootstrap95": [
+        0.7675,
+        1.0
+      ]
+    }
+  },
+  "by_generator": {
+    "gemini-3.1-flash-lite": {
+      "human_vs_gemini": {
+        "n": 8,
+        "agrees": 2,
+        "observed_agreement": 0.25,
+        "agreement_wilson95": [
+          0.071479,
+          0.590725
+        ],
+        "cohen_kappa": -0.263158,
+        "kappa_bootstrap95": [
+          -0.473684,
+          0.0
+        ]
+      },
+      "human_vs_second": {
+        "n": 8,
+        "agrees": 4,
+        "observed_agreement": 0.5,
+        "agreement_wilson95": [
+          0.215216,
+          0.784784
+        ],
+        "cohen_kappa": 0.333333,
+        "kappa_bootstrap95": [
+          0.0,
+          0.771429
+        ]
+      }
+    },
+    "qwen/qwen3.8-27b": {
+      "human_vs_gemini": {
+        "n": 32,
+        "agrees": 30,
+        "observed_agreement": 0.9375,
+        "agreement_wilson95": [
+          0.798529,
+          0.982689
+        ],
+        "cohen_kappa": 0.865263,
+        "kappa_bootstrap95": [
+          0.690522,
+          1.0
+        ]
+      },
+      "human_vs_second": {
+        "n": 32,
+        "agrees": 30,
+        "observed_agreement": 0.9375,
+        "agreement_wilson95": [
+          0.798529,
+          0.982689
+        ],
+        "cohen_kappa": 0.864979,
+        "kappa_bootstrap95": [
+          0.690522,
+          1.0
+        ]
+      }
+    }
+  },
+  "by_generator_disagreement_subset": {
+    "gemini-3.1-flash-lite": {
+      "human_vs_gemini": {
+        "n": 8,
+        "agrees": 2,
+        "observed_agreement": 0.25,
+        "agreement_wilson95": [
+          0.071479,
+          0.590725
+        ],
+        "cohen_kappa": -0.263158,
+        "kappa_bootstrap95": [
+          -0.473684,
+          0.0
+        ]
+      },
+      "human_vs_second": {
+        "n": 8,
+        "agrees": 4,
+        "observed_agreement": 0.5,
+        "agreement_wilson95": [
+          0.215216,
+          0.784784
+        ],
+        "cohen_kappa": 0.333333,
+        "kappa_bootstrap95": [
+          0.0,
+          0.771429
+        ]
+      }
+    },
+    "qwen/qwen3.8-27b": {
+      "human_vs_gemini": {
+        "n": 1,
+        "agrees": 0,
+        "observed_agreement": 0.0,
+        "agreement_wilson95": [
+          0.0,
+          0.793451
+        ],
+        "cohen_kappa": 0.0,
+        "kappa_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "human_vs_second": {
+        "n": 1,
+        "agrees": 0,
+        "observed_agreement": 0.0,
+        "agreement_wilson95": [
+          0.0,
+          0.793451
+        ],
+        "cohen_kappa": 0.0,
+        "kappa_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "by_generator_agreement_subset": {
+    "gemini-3.1-flash-lite": {
+      "human_vs_gemini": {
+        "n": 0,
+        "agrees": 0,
+        "observed_agreement": 0.0,
+        "agreement_wilson95": [
+          0.0,
+          0.0
+        ],
+        "cohen_kappa": 0.0,
+        "kappa_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "human_vs_second": {
+        "n": 0,
+        "agrees": 0,
+        "observed_agreement": 0.0,
+        "agreement_wilson95": [
+          0.0,
+          0.0
+        ],
+        "cohen_kappa": 0.0,
+        "kappa_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "qwen/qwen3.8-27b": {
+      "human_vs_gemini": {
+        "n": 31,
+        "agrees": 30,
+        "observed_agreement": 0.967742,
+        "agreement_wilson95": [
+          0.838059,
+          0.994283
+        ],
+        "cohen_kappa": 0.926014,
+        "kappa_bootstrap95": [
+          0.7675,
+          1.0
+        ]
+      },
+      "human_vs_second": {
+        "n": 31,
+        "agrees": 30,
+        "observed_agreement": 0.967742,
+        "agreement_wilson95": [
+          0.838059,
+          0.994283
+        ],
+        "cohen_kappa": 0.926014,
+        "kappa_bootstrap95": [
+          0.7675,
+          1.0
+        ]
+      }
+    }
+  },
+  "by_arm": {
+    "C0": {
+      "human_vs_gemini": {
+        "n": 19,
+        "agrees": 19,
+        "observed_agreement": 1.0,
+        "agreement_wilson95": [
+          0.831821,
+          1.0
+        ],
+        "cohen_kappa": 1.0,
+        "kappa_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "human_vs_second": {
+        "n": 19,
+        "agrees": 18,
+        "observed_agreement": 0.947368,
+        "agreement_wilson95": [
+          0.753613,
+          0.990648
+        ],
+        "cohen_kappa": 0.732394,
+        "kappa_bootstrap95": [
+          0.457143,
+          1.0
+        ]
+      }
+    },
+    "dense_top5_C1": {
+      "human_vs_gemini": {
+        "n": 8,
+        "agrees": 4,
+        "observed_agreement": 0.5,
+        "agreement_wilson95": [
+          0.215216,
+          0.784784
+        ],
+        "cohen_kappa": 0.238095,
+        "kappa_bootstrap95": [
+          -0.090909,
+          0.636364
+        ]
+      },
+      "human_vs_second": {
+        "n": 8,
+        "agrees": 6,
+        "observed_agreement": 0.75,
+        "agreement_wilson95": [
+          0.409275,
+          0.928521
+        ],
+        "cohen_kappa": 0.578947,
+        "kappa_bootstrap95": [
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "M1_B512": {
+      "human_vs_gemini": {
+        "n": 7,
+        "agrees": 5,
+        "observed_agreement": 0.714286,
+        "agreement_wilson95": [
+          0.358934,
+          0.917781
+        ],
+        "cohen_kappa": 0.6,
+        "kappa_bootstrap95": [
+          0.125,
+          1.0
+        ]
+      },
+      "human_vs_second": {
+        "n": 7,
+        "agrees": 5,
+        "observed_agreement": 0.714286,
+        "agreement_wilson95": [
+          0.358934,
+          0.917781
+        ],
+        "cohen_kappa": 0.588235,
+        "kappa_bootstrap95": [
+          0.054054,
+          1.0
+        ]
+      }
+    },
+    "M2_B512": {
+      "human_vs_gemini": {
+        "n": 6,
+        "agrees": 4,
+        "observed_agreement": 0.666667,
+        "agreement_wilson95": [
+          0.299993,
+          0.903229
+        ],
+        "cohen_kappa": 0.538462,
+        "kappa_bootstrap95": [
+          -0.111111,
+          1.0
+        ]
+      },
+      "human_vs_second": {
+        "n": 6,
+        "agrees": 5,
+        "observed_agreement": 0.833333,
+        "agreement_wilson95": [
+          0.436497,
+          0.969947
+        ],
+        "cohen_kappa": 0.777778,
+        "kappa_bootstrap95": [
+          0.333333,
+          1.0
+        ]
+      }
+    }
+  },
+  "label_mismatches_csv_vs_checkpoints": [
+    {
+      "blind_id": "T001",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "no",
+      "checkpoint": "abstained"
+    },
+    {
+      "blind_id": "T002",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "no",
+      "checkpoint": "abstained"
+    },
+    {
+      "blind_id": "T005",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "no",
+      "checkpoint": "abstained"
+    },
+    {
+      "blind_id": "T006",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "no",
+      "checkpoint": "abstained"
+    },
+    {
+      "blind_id": "T007",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "partly",
+      "checkpoint": "yes"
+    },
+    {
+      "blind_id": "T008",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "no",
+      "checkpoint": "abstained"
+    },
+    {
+      "blind_id": "T009",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "partly",
+      "checkpoint": "abstained"
+    },
+    {
+      "blind_id": "T010",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "partly",
+      "checkpoint": "yes"
+    },
+    {
+      "blind_id": "T011",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "partly",
+      "checkpoint": "yes"
+    },
+    {
+      "blind_id": "T013",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "partly",
+      "checkpoint": "no"
+    },
+    {
+      "blind_id": "T014",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "no",
+      "checkpoint": "abstained"
+    },
+    {
+      "blind_id": "T016",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "no",
+      "checkpoint": "abstained"
+    },
+    {
+      "blind_id": "T017",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "yes",
+      "checkpoint": "abstained"
+    },
+    {
+      "blind_id": "T019",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "abstained",
+      "checkpoint": "no"
+    },
+    {
+      "blind_id": "T020",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "no",
+      "checkpoint": "abstained"
+    },
+    {
+      "blind_id": "T021",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "no",
+      "checkpoint": "abstained"
+    },
+    {
+      "blind_id": "T022",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "no",
+      "checkpoint": "abstained"
+    },
+    {
+      "blind_id": "T024",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "no",
+      "checkpoint": "abstained"
+    },
+    {
+      "blind_id": "T026",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "no",
+      "checkpoint": "abstained"
+    },
+    {
+      "blind_id": "T027",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "no",
+      "checkpoint": "yes"
+    },
+    {
+      "blind_id": "T028",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "partly",
+      "checkpoint": "abstained"
+    },
+    {
+      "blind_id": "T029",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "no",
+      "checkpoint": "abstained"
+    },
+    {
+      "blind_id": "T030",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "partly",
+      "checkpoint": "yes"
+    },
+    {
+      "blind_id": "T031",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "partly",
+      "checkpoint": "yes"
+    },
+    {
+      "blind_id": "T032",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "no",
+      "checkpoint": "yes"
+    },
+    {
+      "blind_id": "T034",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "no",
+      "checkpoint": "abstained"
+    },
+    {
+      "blind_id": "T035",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "no",
+      "checkpoint": "abstained"
+    },
+    {
+      "blind_id": "T036",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "partly",
+      "checkpoint": "abstained"
+    },
+    {
+      "blind_id": "T037",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "no",
+      "checkpoint": "abstained"
+    },
+    {
+      "blind_id": "T038",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "no",
+      "checkpoint": "abstained"
+    },
+    {
+      "blind_id": "T040",
+      "judge": "gemini-3.5-flash-lite",
+      "csv": "no",
+      "checkpoint": "abstained"
+    }
+  ],
+  "notes": [
+    "Human labels are the completed human_correct column in human_tiebreak_40.csv.",
+    "The key file maps blind IDs to item, arm, generator, and judge order; judge labels are verified against judges.jsonl and judges_second.jsonl.",
+    "The legacy export intended 40 judge disagreements, but the frozen checkpoint labels show 9 true disagreements and 31 agreements in this 40-row hard-row audit; the CSV's correct_A/correct_B columns are stale and are not used.",
+    "Agreement uses a 95% Wilson score interval; Cohen's kappa uses a 10,000-resample bootstrap 95% CI."
+  ]
+}

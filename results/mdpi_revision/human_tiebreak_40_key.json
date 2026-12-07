@@ -1,0 +1,365 @@
+{
+  "rows": [
+    {
+      "blind_id": "T001",
+      "item_id": "A:467702#0:82",
+      "arm": "C0",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "gemini-3.5-flash-lite",
+      "judge_B": "openai/gpt-oss-120b"
+    },
+    {
+      "blind_id": "T002",
+      "item_id": "cd_0094",
+      "arm": "C0",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "openai/gpt-oss-120b",
+      "judge_B": "gemini-3.5-flash-lite"
+    },
+    {
+      "blind_id": "T003",
+      "item_id": "A:544090#0:114",
+      "arm": "dense_top5_C1",
+      "generator_model": "gemini-3.1-flash-lite",
+      "is_hard_row": true,
+      "judge_A": "gemini-3.5-flash-lite",
+      "judge_B": "openai/gpt-oss-120b"
+    },
+    {
+      "blind_id": "T004",
+      "item_id": "cd_0116",
+      "arm": "M2_B512",
+      "generator_model": "gemini-3.1-flash-lite",
+      "is_hard_row": true,
+      "judge_A": "openai/gpt-oss-120b",
+      "judge_B": "gemini-3.5-flash-lite"
+    },
+    {
+      "blind_id": "T005",
+      "item_id": "A:536967#1:164",
+      "arm": "C0",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "gemini-3.5-flash-lite",
+      "judge_B": "openai/gpt-oss-120b"
+    },
+    {
+      "blind_id": "T006",
+      "item_id": "A:631426#2:112",
+      "arm": "C0",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "openai/gpt-oss-120b",
+      "judge_B": "gemini-3.5-flash-lite"
+    },
+    {
+      "blind_id": "T007",
+      "item_id": "A:17053#1:187",
+      "arm": "M1_B512",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "gemini-3.5-flash-lite",
+      "judge_B": "openai/gpt-oss-120b"
+    },
+    {
+      "blind_id": "T008",
+      "item_id": "C:tydi_3b59b407581ea9d0:1",
+      "arm": "C0",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "openai/gpt-oss-120b",
+      "judge_B": "gemini-3.5-flash-lite"
+    },
+    {
+      "blind_id": "T009",
+      "item_id": "cd_0051",
+      "arm": "C0",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "gemini-3.5-flash-lite",
+      "judge_B": "openai/gpt-oss-120b"
+    },
+    {
+      "blind_id": "T010",
+      "item_id": "cd_0010",
+      "arm": "C0",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "openai/gpt-oss-120b",
+      "judge_B": "gemini-3.5-flash-lite"
+    },
+    {
+      "blind_id": "T011",
+      "item_id": "A:17053#1:187",
+      "arm": "dense_top5_C1",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "gemini-3.5-flash-lite",
+      "judge_B": "openai/gpt-oss-120b"
+    },
+    {
+      "blind_id": "T012",
+      "item_id": "C:tydi_6b51bb64c7457c7e:83",
+      "arm": "dense_top5_C1",
+      "generator_model": "gemini-3.1-flash-lite",
+      "is_hard_row": true,
+      "judge_A": "openai/gpt-oss-120b",
+      "judge_B": "gemini-3.5-flash-lite"
+    },
+    {
+      "blind_id": "T013",
+      "item_id": "A:3591#3:92",
+      "arm": "M1_B512",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "gemini-3.5-flash-lite",
+      "judge_B": "openai/gpt-oss-120b"
+    },
+    {
+      "blind_id": "T014",
+      "item_id": "cd_0021",
+      "arm": "M2_B512",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "openai/gpt-oss-120b",
+      "judge_B": "gemini-3.5-flash-lite"
+    },
+    {
+      "blind_id": "T015",
+      "item_id": "A:3591#3:92",
+      "arm": "M1_B512",
+      "generator_model": "gemini-3.1-flash-lite",
+      "is_hard_row": true,
+      "judge_A": "gemini-3.5-flash-lite",
+      "judge_B": "openai/gpt-oss-120b"
+    },
+    {
+      "blind_id": "T016",
+      "item_id": "A:433819#4:78",
+      "arm": "C0",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "openai/gpt-oss-120b",
+      "judge_B": "gemini-3.5-flash-lite"
+    },
+    {
+      "blind_id": "T017",
+      "item_id": "A:608171#1:139",
+      "arm": "dense_top5_C1",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": false,
+      "judge_A": "gemini-3.5-flash-lite",
+      "judge_B": "openai/gpt-oss-120b"
+    },
+    {
+      "blind_id": "T018",
+      "item_id": "A:3591#3:92",
+      "arm": "dense_top5_C1",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "openai/gpt-oss-120b",
+      "judge_B": "gemini-3.5-flash-lite"
+    },
+    {
+      "blind_id": "T019",
+      "item_id": "A:4354#4:57",
+      "arm": "M1_B512",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": false,
+      "judge_A": "gemini-3.5-flash-lite",
+      "judge_B": "openai/gpt-oss-120b"
+    },
+    {
+      "blind_id": "T020",
+      "item_id": "C:tydi_adcd029b317d14f4:109",
+      "arm": "C0",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "openai/gpt-oss-120b",
+      "judge_B": "gemini-3.5-flash-lite"
+    },
+    {
+      "blind_id": "T021",
+      "item_id": "cd_0021",
+      "arm": "M1_B512",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "gemini-3.5-flash-lite",
+      "judge_B": "openai/gpt-oss-120b"
+    },
+    {
+      "blind_id": "T022",
+      "item_id": "A:702281#1:91",
+      "arm": "C0",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "openai/gpt-oss-120b",
+      "judge_B": "gemini-3.5-flash-lite"
+    },
+    {
+      "blind_id": "T023",
+      "item_id": "C:tydi_4841055b42cf460f:54",
+      "arm": "M2_B512",
+      "generator_model": "gemini-3.1-flash-lite",
+      "is_hard_row": true,
+      "judge_A": "gemini-3.5-flash-lite",
+      "judge_B": "openai/gpt-oss-120b"
+    },
+    {
+      "blind_id": "T024",
+      "item_id": "cd_0023",
+      "arm": "C0",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "openai/gpt-oss-120b",
+      "judge_B": "gemini-3.5-flash-lite"
+    },
+    {
+      "blind_id": "T025",
+      "item_id": "A:3591#3:92",
+      "arm": "dense_top5_C1",
+      "generator_model": "gemini-3.1-flash-lite",
+      "is_hard_row": true,
+      "judge_A": "gemini-3.5-flash-lite",
+      "judge_B": "openai/gpt-oss-120b"
+    },
+    {
+      "blind_id": "T026",
+      "item_id": "cd_0006",
+      "arm": "C0",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "openai/gpt-oss-120b",
+      "judge_B": "gemini-3.5-flash-lite"
+    },
+    {
+      "blind_id": "T027",
+      "item_id": "A:544090#0:114",
+      "arm": "M2_B512",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "gemini-3.5-flash-lite",
+      "judge_B": "openai/gpt-oss-120b"
+    },
+    {
+      "blind_id": "T028",
+      "item_id": "cd_0008",
+      "arm": "C0",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "openai/gpt-oss-120b",
+      "judge_B": "gemini-3.5-flash-lite"
+    },
+    {
+      "blind_id": "T029",
+      "item_id": "A:67845#3:183",
+      "arm": "C0",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "gemini-3.5-flash-lite",
+      "judge_B": "openai/gpt-oss-120b"
+    },
+    {
+      "blind_id": "T030",
+      "item_id": "A:544090#0:114",
+      "arm": "M1_B512",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "openai/gpt-oss-120b",
+      "judge_B": "gemini-3.5-flash-lite"
+    },
+    {
+      "blind_id": "T031",
+      "item_id": "C:tydi_6b51bb64c7457c7e:83",
+      "arm": "dense_top5_C1",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "gemini-3.5-flash-lite",
+      "judge_B": "openai/gpt-oss-120b"
+    },
+    {
+      "blind_id": "T032",
+      "item_id": "A:544090#0:114",
+      "arm": "dense_top5_C1",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "openai/gpt-oss-120b",
+      "judge_B": "gemini-3.5-flash-lite"
+    },
+    {
+      "blind_id": "T033",
+      "item_id": "cd_0051",
+      "arm": "C0",
+      "generator_model": "gemini-3.1-flash-lite",
+      "is_hard_row": true,
+      "judge_A": "gemini-3.5-flash-lite",
+      "judge_B": "openai/gpt-oss-120b"
+    },
+    {
+      "blind_id": "T034",
+      "item_id": "cd_0096",
+      "arm": "C0",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "openai/gpt-oss-120b",
+      "judge_B": "gemini-3.5-flash-lite"
+    },
+    {
+      "blind_id": "T035",
+      "item_id": "C:tydi_047419282580880c:23",
+      "arm": "M1_B512",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "gemini-3.5-flash-lite",
+      "judge_B": "openai/gpt-oss-120b"
+    },
+    {
+      "blind_id": "T036",
+      "item_id": "C:tydi_4841055b42cf460f:54",
+      "arm": "M2_B512",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "openai/gpt-oss-120b",
+      "judge_B": "gemini-3.5-flash-lite"
+    },
+    {
+      "blind_id": "T037",
+      "item_id": "cd_0021",
+      "arm": "C0",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "gemini-3.5-flash-lite",
+      "judge_B": "openai/gpt-oss-120b"
+    },
+    {
+      "blind_id": "T038",
+      "item_id": "cd_0060",
+      "arm": "C0",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "openai/gpt-oss-120b",
+      "judge_B": "gemini-3.5-flash-lite"
+    },
+    {
+      "blind_id": "T039",
+      "item_id": "A:544090#0:114",
+      "arm": "M2_B512",
+      "generator_model": "gemini-3.1-flash-lite",
+      "is_hard_row": true,
+      "judge_A": "gemini-3.5-flash-lite",
+      "judge_B": "openai/gpt-oss-120b"
+    },
+    {
+      "blind_id": "T040",
+      "item_id": "C:tydi_047419282580880c:23",
+      "arm": "C0",
+      "generator_model": "qwen/qwen3.8-27b",
+      "is_hard_row": true,
+      "judge_A": "openai/gpt-oss-120b",
+      "judge_B": "gemini-3.5-flash-lite"
+    }
+  ],
+  "count": 40
+}

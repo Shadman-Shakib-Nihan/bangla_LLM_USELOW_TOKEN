@@ -1,121 +1,160 @@
 {
-  "generated_at_utc": "2026-12-04T06:49:15.089701+00:00",
+  "title": "Second-judge agreement and bias",
+  "generated_at_utc": "2026-12-07T12:19:54.681858+00:00",
   "seed": 20261110,
   "bootstrap_resamples": 10000,
-  "paired_rows": 0,
+  "sample_manifest": "/Users/shadmanshakib/All work/bangla_LLM/results/mdpi_revision/second_judge_sample_200.json",
+  "paired_rows": 200,
+  "missing_rows": [],
   "by_generator": {
     "gemini-3.1-flash-lite": {
-      "n": 0,
-      "correct": {
-        "observed_agreement": 0.0,
-        "agreement_ci_low": 0.0,
-        "agreement_ci_high": 0.0,
-        "observed_kappa": 0.0,
-        "kappa_ci_low": 0.0,
-        "kappa_ci_high": 0.0
-      }
+      "n": 100,
+      "agrees": 91,
+      "observed_agreement": 0.91,
+      "agreement_wilson95": [
+        0.837738,
+        0.951927
+      ],
+      "cohen_kappa": 0.870782,
+      "kappa_bootstrap95": [
+        0.785745,
+        0.942578
+      ],
+      "ipw_weighted_agreement": 0.971236
     },
     "qwen/qwen3.8-27b": {
-      "n": 0,
-      "correct": {
-        "observed_agreement": 0.0,
-        "agreement_ci_low": 0.0,
-        "agreement_ci_high": 0.0,
-        "observed_kappa": 0.0,
-        "kappa_ci_low": 0.0,
-        "kappa_ci_high": 0.0
-      }
+      "n": 100,
+      "agrees": 99,
+      "observed_agreement": 0.99,
+      "agreement_wilson95": [
+        0.945514,
+        0.998233
+      ],
+      "cohen_kappa": 0.983485,
+      "kappa_bootstrap95": [
+        0.948962,
+        1.0
+      ],
+      "ipw_weighted_agreement": 0.997191
     }
   },
   "overall": {
-    "n": 0,
-    "correct": {
-      "observed_agreement": 0.0,
-      "agreement_ci_low": 0.0,
-      "agreement_ci_high": 0.0,
-      "observed_kappa": 0.0,
-      "kappa_ci_low": 0.0,
-      "kappa_ci_high": 0.0
-    }
+    "n": 200,
+    "agrees": 190,
+    "observed_agreement": 0.95,
+    "agreement_wilson95": [
+      0.910422,
+      0.972617
+    ],
+    "cohen_kappa": 0.926927,
+    "kappa_bootstrap95": [
+      0.881718,
+      0.969398
+    ],
+    "ipw_weighted_agreement": 0.984213
   },
   "strict_accuracy_by_arm": {
     "gemini-3.1-flash-lite": {
       "C0": {
-        "n": 0,
+        "n": 25,
         "gemini_judge_strict_accuracy": 0.0,
         "second_judge_strict_accuracy": 0.0
       },
       "dense_top5_C1": {
-        "n": 0,
-        "gemini_judge_strict_accuracy": 0.0,
-        "second_judge_strict_accuracy": 0.0
+        "n": 25,
+        "gemini_judge_strict_accuracy": 0.52,
+        "second_judge_strict_accuracy": 0.56
       },
       "M1_B512": {
-        "n": 0,
-        "gemini_judge_strict_accuracy": 0.0,
-        "second_judge_strict_accuracy": 0.0
+        "n": 25,
+        "gemini_judge_strict_accuracy": 0.52,
+        "second_judge_strict_accuracy": 0.52
       },
       "M2_B512": {
-        "n": 0,
-        "gemini_judge_strict_accuracy": 0.0,
-        "second_judge_strict_accuracy": 0.0
+        "n": 25,
+        "gemini_judge_strict_accuracy": 0.44,
+        "second_judge_strict_accuracy": 0.44
       }
     },
     "qwen/qwen3.8-27b": {
       "C0": {
-        "n": 0,
-        "gemini_judge_strict_accuracy": 0.0,
-        "second_judge_strict_accuracy": 0.0
+        "n": 25,
+        "gemini_judge_strict_accuracy": 0.04,
+        "second_judge_strict_accuracy": 0.04
       },
       "dense_top5_C1": {
-        "n": 0,
-        "gemini_judge_strict_accuracy": 0.0,
-        "second_judge_strict_accuracy": 0.0
+        "n": 25,
+        "gemini_judge_strict_accuracy": 0.6,
+        "second_judge_strict_accuracy": 0.6
       },
       "M1_B512": {
-        "n": 0,
-        "gemini_judge_strict_accuracy": 0.0,
-        "second_judge_strict_accuracy": 0.0
+        "n": 25,
+        "gemini_judge_strict_accuracy": 0.6,
+        "second_judge_strict_accuracy": 0.6
       },
       "M2_B512": {
-        "n": 0,
-        "gemini_judge_strict_accuracy": 0.0,
-        "second_judge_strict_accuracy": 0.0
+        "n": 25,
+        "gemini_judge_strict_accuracy": 0.44,
+        "second_judge_strict_accuracy": 0.44
       }
     }
   },
   "arm_rankings": {
     "gemini-3.1-flash-lite": {
       "gemini_judge": [
-        "C0",
         "M1_B512",
+        "dense_top5_C1",
         "M2_B512",
-        "dense_top5_C1"
+        "C0"
       ],
       "second_judge": [
-        "C0",
+        "dense_top5_C1",
         "M1_B512",
         "M2_B512",
-        "dense_top5_C1"
+        "C0"
       ]
     },
     "qwen/qwen3.8-27b": {
       "gemini_judge": [
-        "C0",
         "M1_B512",
+        "dense_top5_C1",
         "M2_B512",
-        "dense_top5_C1"
+        "C0"
       ],
       "second_judge": [
-        "C0",
         "M1_B512",
+        "dense_top5_C1",
         "M2_B512",
-        "dense_top5_C1"
+        "C0"
       ]
     }
   },
   "arm_rankings_invariant": {
-    "gemini-3.1-flash-lite": true,
+    "gemini-3.1-flash-lite": false,
     "qwen/qwen3.8-27b": true
-  }
+  },
+  "label_pairs": {
+    "gemini-3.1-flash-lite": {
+      "abstained -> abstained": 18,
+      "no -> no": 31,
+      "no -> partly": 2,
+      "partly -> no": 6,
+      "partly -> partly": 5,
+      "partly -> yes": 1,
+      "yes -> yes": 37
+    },
+    "qwen/qwen3.8-27b": {
+      "abstained -> abstained": 45,
+      "no -> no": 12,
+      "partly -> no": 1,
+      "yes -> yes": 42
+    }
+  },
+  "notes": [
+    "Each second-judge row is paired with the original Gemini-3.5-flash-lite judgment for the same generator, item, arm, and exact answer text.",
+    "Gemini answers are resolved from the frozen final_run stage0/stage1 answer and judgment files; Qwen answers are resolved from the revision checkpoint.",
+    "Agreement uses a 95% Wilson score interval; Cohen's kappa uses a 10,000-resample bootstrap 95% CI.",
+    "IPW restores population weights after hard-row oversampling using the frozen sample manifest.",
+    "This table supersedes the earlier table that keyed original judgments only by item and arm and therefore compared some Qwen answers with Gemini answers."
+  ]
 }

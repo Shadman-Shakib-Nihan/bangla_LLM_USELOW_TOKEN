@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T17:44:15.652733+00:00",
+  "generated_at_utc": "2026-12-07T09:27:28.137866+00:00",
   "seed": 20261110,
   "mode": "sample_200",
   "sample_manifest": "/Users/shadmanshakib/All work/bangla_LLM/results/mdpi_revision/second_judge_sample_200.json",
@@ -11,7 +11,7 @@
   ],
   "answers_available": {
     "gemini-3.1-flash-lite": 400,
-    "qwen/qwen3.8-27b": 287
+    "qwen/qwen3.8-27b": 400
   },
   "selected": 200,
   "hard_rows": 90,
@@ -19,10 +19,10 @@
     "gemini-3.1-flash-lite": 100,
     "qwen/qwen3.8-27b": 100
   },
-  "cached_at_start": 135,
-  "missing_answer_rows_at_start": 24,
+  "cached_at_start": 197,
+  "missing_answer_rows_at_start": 0,
   "model_verification": {
-    "verified_at_utc": "2026-12-06T17:44:14.639748+00:00",
+    "verified_at_utc": "2026-12-07T09:27:23.405601+00:00",
     "requested_model": "openai/gpt-oss-120b",
     "resolved_model": "openai/gpt-oss-120b",
     "fallback_used": false,
@@ -83,30 +83,155 @@
     "additionalProperties": false
   },
   "metrics": {
-    "processed": 0,
-    "skipped": 128,
-    "missing_answer": 16,
-    "ok": 0,
+    "processed": 3,
+    "skipped": 197,
+    "missing_answer": 0,
+    "ok": 3,
     "failed": 0,
-    "parse_ok": 0
+    "parse_ok": 3
   },
-  "remaining": 65,
-  "quota_stop": {
-    "at_utc": "2026-12-06T17:44:14.821001+00:00",
-    "message": "groq daily token guard reached: used=184428 request=2061 limit=185000",
-    "row_key": "A:4985#1:4|M1_B512|qwen/qwen3.8-27b|openai/gpt-oss-120b"
-  },
-  "resume_command": "bangla-rag/.venv/bin/python experiments/mdpi_revision/run_second_judge.py --sample-per-arm 25 --arms C0,dense_top5_C1,M1_B512,M2_B512 --max-groq-tokens-per-day 185000",
+  "remaining": 0,
+  "quota_stop": null,
+  "resume_command": null,
   "token_estimate": {
-    "observed_total_tokens": 192284,
-    "tokens_per_completed_row": 1424.33,
-    "target_row_token_estimate": 284865,
-    "max_tokens_per_day": 185000,
+    "observed_total_tokens": 283750,
+    "tokens_per_completed_row": 1418.75,
+    "target_row_token_estimate": 283750,
+    "max_tokens_per_day": 198000,
     "estimated_target_days": 2
   },
   "secret_scan": {
     "ok": true,
     "scanned_root": "results/mdpi_revision"
   },
-  "analysis": null
+  "analysis": {
+    "generated_at_utc": "2026-12-07T09:27:27.284731+00:00",
+    "seed": 20261110,
+    "bootstrap_resamples": 10000,
+    "paired_rows": 200,
+    "by_generator": {
+      "gemini-3.1-flash-lite": {
+        "n": 100,
+        "sample_observed": {
+          "observed_agreement": 0.91,
+          "agreement_wilson_ci_low": 0.837738,
+          "agreement_wilson_ci_high": 0.951927,
+          "observed_kappa": 0.870782,
+          "kappa_bootstrap_ci_low": 0.785898,
+          "kappa_bootstrap_ci_high": 0.94223
+        },
+        "ipw_weighted_agreement": 0.971236
+      },
+      "qwen/qwen3.8-27b": {
+        "n": 100,
+        "sample_observed": {
+          "observed_agreement": 0.6,
+          "agreement_wilson_ci_low": 0.502003,
+          "agreement_wilson_ci_high": 0.690599,
+          "observed_kappa": 0.444984,
+          "kappa_bootstrap_ci_low": 0.340108,
+          "kappa_bootstrap_ci_high": 0.555351
+        },
+        "ipw_weighted_agreement": 0.772959
+      }
+    },
+    "overall": {
+      "n": 200,
+      "sample_observed": {
+        "observed_agreement": 0.755,
+        "agreement_wilson_ci_low": 0.690958,
+        "agreement_wilson_ci_high": 0.809431,
+        "observed_kappa": 0.654248,
+        "kappa_bootstrap_ci_low": 0.572545,
+        "kappa_bootstrap_ci_high": 0.731026
+      },
+      "ipw_weighted_agreement": 0.872098
+    },
+    "strict_accuracy_by_arm": {
+      "gemini-3.1-flash-lite": {
+        "C0": {
+          "n": 25,
+          "gemini_judge_strict_accuracy": 0.0,
+          "second_judge_strict_accuracy": 0.0
+        },
+        "dense_top5_C1": {
+          "n": 25,
+          "gemini_judge_strict_accuracy": 0.52,
+          "second_judge_strict_accuracy": 0.56
+        },
+        "M1_B512": {
+          "n": 25,
+          "gemini_judge_strict_accuracy": 0.52,
+          "second_judge_strict_accuracy": 0.52
+        },
+        "M2_B512": {
+          "n": 25,
+          "gemini_judge_strict_accuracy": 0.44,
+          "second_judge_strict_accuracy": 0.44
+        }
+      },
+      "qwen/qwen3.8-27b": {
+        "C0": {
+          "n": 25,
+          "gemini_judge_strict_accuracy": 0.0,
+          "second_judge_strict_accuracy": 0.04
+        },
+        "dense_top5_C1": {
+          "n": 25,
+          "gemini_judge_strict_accuracy": 0.52,
+          "second_judge_strict_accuracy": 0.6
+        },
+        "M1_B512": {
+          "n": 25,
+          "gemini_judge_strict_accuracy": 0.52,
+          "second_judge_strict_accuracy": 0.6
+        },
+        "M2_B512": {
+          "n": 25,
+          "gemini_judge_strict_accuracy": 0.44,
+          "second_judge_strict_accuracy": 0.44
+        }
+      }
+    },
+    "arm_rankings": {
+      "gemini-3.1-flash-lite": {
+        "gemini_judge": [
+          "M1_B512",
+          "dense_top5_C1",
+          "M2_B512",
+          "C0"
+        ],
+        "second_judge": [
+          "dense_top5_C1",
+          "M1_B512",
+          "M2_B512",
+          "C0"
+        ]
+      },
+      "qwen/qwen3.8-27b": {
+        "gemini_judge": [
+          "M1_B512",
+          "dense_top5_C1",
+          "M2_B512",
+          "C0"
+        ],
+        "second_judge": [
+          "M1_B512",
+          "dense_top5_C1",
+          "M2_B512",
+          "C0"
+        ]
+      }
+    },
+    "arm_rankings_invariant": {
+      "gemini-3.1-flash-lite": false,
+      "qwen/qwen3.8-27b": true
+    },
+    "notes": [
+      "Agreement is reported with a 95% Wilson score interval; Cohen's kappa uses a 10,000-resample paired bootstrap 95% CI.",
+      "Sample-observed values reflect hard-row oversampling; IPW-weighted agreement restores population weights using manifest inclusion probabilities.",
+      "Per-arm accuracy is a secondary consistency check on the sampled answer set; full arm rankings rest on the 275-item frozen Gemini-3.5-flash-lite judge.",
+      "Arm-ranking invariance compares rankings from the second judge with the frozen Gemini-3.5-flash-lite rankings on this sample only."
+    ]
+  }
 }
