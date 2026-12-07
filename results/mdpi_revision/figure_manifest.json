@@ -1,0 +1,93 @@
+{
+  "generated_at_utc": "2026-12-07T12:40:32.910264+00:00",
+  "seed": 20261110,
+  "bootstrap_resamples": 10000,
+  "palette": {
+    "C0": "#7F7F7F",
+    "dense_top5_C1": "#0072B2",
+    "RawTrunc_B512": "#D55E00",
+    "M1": "#009E73",
+    "M2": "#E69F00",
+    "highlight": "#CC79A7"
+  },
+  "figures": [
+    {
+      "stem": "fig1_pipeline",
+      "pdf": "results/mdpi_revision/figures/fig1_pipeline.pdf",
+      "png": "results/mdpi_revision/figures/fig1_pipeline.png",
+      "dpi": 300
+    },
+    {
+      "stem": "fig2_tokenizer_ratio",
+      "pdf": "results/mdpi_revision/figures/fig2_tokenizer_ratio.pdf",
+      "png": "results/mdpi_revision/figures/fig2_tokenizer_ratio.png",
+      "dpi": 300
+    },
+    {
+      "stem": "fig3_budget_curve",
+      "pdf": "results/mdpi_revision/figures/fig3_budget_curve.pdf",
+      "png": "results/mdpi_revision/figures/fig3_budget_curve.png",
+      "dpi": 300
+    },
+    {
+      "stem": "fig4_pareto_frontier",
+      "pdf": "results/mdpi_revision/figures/fig4_pareto_frontier.pdf",
+      "png": "results/mdpi_revision/figures/fig4_pareto_frontier.png",
+      "dpi": 300
+    },
+    {
+      "stem": "fig5_sankey_outcomes",
+      "pdf": "results/mdpi_revision/figures/fig5_sankey_outcomes.pdf",
+      "png": "results/mdpi_revision/figures/fig5_sankey_outcomes.png",
+      "dpi": 300
+    },
+    {
+      "stem": "fig6_error_decomposition",
+      "pdf": "results/mdpi_revision/figures/fig6_error_decomposition.pdf",
+      "png": "results/mdpi_revision/figures/fig6_error_decomposition.png",
+      "dpi": 300
+    },
+    {
+      "stem": "fig7_abstention_panels",
+      "pdf": "results/mdpi_revision/figures/fig7_abstention_panels.pdf",
+      "png": "results/mdpi_revision/figures/fig7_abstention_panels.png",
+      "dpi": 300
+    },
+    {
+      "stem": "fig8_judge_reliability",
+      "pdf": "results/mdpi_revision/figures/fig8_judge_reliability.pdf",
+      "png": "results/mdpi_revision/figures/fig8_judge_reliability.png",
+      "dpi": 300
+    },
+    {
+      "stem": "figA1_dataset_funnel",
+      "pdf": "results/mdpi_revision/figures/figA1_dataset_funnel.pdf",
+      "png": "results/mdpi_revision/figures/figA1_dataset_funnel.png",
+      "dpi": 300
+    },
+    {
+      "stem": "figA2_forest_plot",
+      "pdf": "results/mdpi_revision/figures/figA2_forest_plot.pdf",
+      "png": "results/mdpi_revision/figures/figA2_forest_plot.png",
+      "dpi": 300
+    },
+    {
+      "stem": "figA3_dumbbell_replication",
+      "pdf": "results/mdpi_revision/figures/figA3_dumbbell_replication.pdf",
+      "png": "results/mdpi_revision/figures/figA3_dumbbell_replication.png",
+      "dpi": 300
+    },
+    {
+      "stem": "figA4_subgroup_multiples",
+      "pdf": "results/mdpi_revision/figures/figA4_subgroup_multiples.pdf",
+      "png": "results/mdpi_revision/figures/figA4_subgroup_multiples.png",
+      "dpi": 300
+    },
+    {
+      "stem": "figA5_radar_summary",
+      "pdf": "results/mdpi_revision/figures/figA5_radar_summary.pdf",
+      "png": "results/mdpi_revision/figures/figA5_radar_summary.png",
+      "dpi": 300
+    }
+  ]
+}
