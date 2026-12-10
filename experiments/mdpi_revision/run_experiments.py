@@ -64,10 +64,12 @@ EXP2_ARMS = (
     "M2_B1024",
 )
 EXP3_ARMS = ("C0", "dense_top5_C1", "M1_B512", "M2_B512")
+EXP4_ARMS = ("M3_BGERerank_B512", "M4_LLMLingua2_B512")
 EXP1_NAME = "exp1_rawtrunc"
 EXP2_NAME = "exp2_m1_m2"
 EXP3_GROQ_NAME = "exp3_groq_subset"
 EXP3_GEMINI_NAME = "exp3_gemini_subset"
+EXP4_NAME = "exp4_gemini_baselines"
 EXP12_ANSWERABLE_LIMIT = 224
 MAX_ROW_ATTEMPTS = 3
 JUDGE_EXPECTED = {
@@ -162,8 +164,14 @@ def build_subset(rows: list[dict[str, Any]]) -> dict[str, Any]:
 
 def load_contexts() -> dict[tuple[str, str], dict[str, Any]]:
     rows = read_jsonl(CONTEXTS_PATH)
-    if len(rows) != 2475:
-        raise SystemExit(f"[stop] expected 2475 context rows, found {len(rows)}")
+    item_ids = {str(row["item_id"]) for row in rows}
+    arm_ids = {str(row["arm_id"]) for row in rows}
+    expected = len(item_ids) * len(arm_ids)
+    if len(item_ids) != 275 or len(rows) != expected:
+        raise SystemExit(
+            "[stop] expected a complete 275-item context matrix, found "
+            f"{len(rows)} rows for {len(item_ids)} items and {len(arm_ids)} arms"
+        )
     return {(row["arm_id"], row["item_id"]): row for row in rows}
 
 
@@ -580,6 +588,7 @@ def run_generation(
     path: Path,
     seed: int,
     max_output_tokens: int,
+    max_row_attempts: int = MAX_ROW_ATTEMPTS,
 ) -> dict[str, Any]:
     call_id = call_id_for(experiment, arm_id, item["item_id"], "generation")
     existing_row = existing.get(call_id)
@@ -587,7 +596,7 @@ def run_generation(
         print(f"[skip] {call_id}")
         return existing_row
     attempt = int((existing_row or {}).get("attempt") or 0) + 1
-    if existing_row is not None and attempt > MAX_ROW_ATTEMPTS:
+    if existing_row is not None and attempt > max_row_attempts:
         print(f"[skip] {call_id}: failed attempt limit reached")
         return existing_row
     if existing_row is not None:
@@ -700,6 +709,7 @@ def run_judge(
     schema: dict[str, Any],
     seed: int,
     max_output_tokens: int,
+    max_row_attempts: int = MAX_ROW_ATTEMPTS,
 ) -> dict[str, Any] | None:
     call_id = call_id_for(experiment, arm_id, item["item_id"], "judge")
     existing_row = existing.get(call_id)
@@ -707,7 +717,7 @@ def run_judge(
         print(f"[skip] {call_id}")
         return existing_row
     attempt = int((existing_row or {}).get("attempt") or 0) + 1
-    if existing_row is not None and attempt > MAX_ROW_ATTEMPTS:
+    if existing_row is not None and attempt > max_row_attempts:
         print(f"[skip] {call_id}: failed attempt limit reached")
         return existing_row
     if existing_row is not None:

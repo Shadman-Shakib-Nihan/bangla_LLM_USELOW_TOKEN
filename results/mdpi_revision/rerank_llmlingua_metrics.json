@@ -1,0 +1,406 @@
+{
+  "generated_at_utc": "2026-12-09T10:06:02.518528+00:00",
+  "experiment": "exp4_gemini_baselines",
+  "scope": {
+    "test_items": 275,
+    "answerable_test_items": 224,
+    "heldout_items": 1390,
+    "arms": [
+      "M1_B512",
+      "M3_BGERerank_B512",
+      "M4_LLMLingua2_B512"
+    ],
+    "new_arms": [
+      "M3_BGERerank_B512",
+      "M4_LLMLingua2_B512"
+    ],
+    "expected_arm_item_pairs": 550
+  },
+  "counts": {
+    "records": 825,
+    "generation_counts": {
+      "generations": {
+        "M1_B512": 275,
+        "M3_BGERerank_B512": 275,
+        "M4_LLMLingua2_B512": 275
+      },
+      "judgments": {
+        "M1_B512": 275,
+        "M3_BGERerank_B512": 275,
+        "M4_LLMLingua2_B512": 275
+      }
+    },
+    "heldout": {
+      "n_heldout": 1390,
+      "cache_rows": {
+        "M3_BGERerank_B512": 1390,
+        "M4_LLMLingua2_B512": 1390
+      },
+      "m1_rows": 1390
+    }
+  },
+  "answer_evidence_recall": {
+    "test_224_answerable": {
+      "M1_B512": {
+        "k": 193,
+        "n": 224,
+        "rate": 0.861607,
+        "wilson95": [
+          0.81026,
+          0.900761
+        ],
+        "missing_contexts": 0,
+        "mean_context_tokens": 509.902
+      },
+      "M3_BGERerank_B512": {
+        "k": 203,
+        "n": 224,
+        "rate": 0.90625,
+        "wilson95": [
+          0.860938,
+          0.937863
+        ],
+        "missing_contexts": 0,
+        "mean_context_tokens": 509.884
+      },
+      "M4_LLMLingua2_B512": {
+        "k": 132,
+        "n": 224,
+        "rate": 0.589286,
+        "wilson95": [
+          0.523883,
+          0.651678
+        ],
+        "missing_contexts": 0,
+        "mean_context_tokens": 496.277
+      }
+    },
+    "heldout_1390": {
+      "M1_B512": {
+        "k": 1065,
+        "n": 1390,
+        "rate": 0.766187,
+        "wilson95": [
+          0.743221,
+          0.787685
+        ],
+        "missing_contexts": 0,
+        "mean_context_tokens": 511.996
+      },
+      "M3_BGERerank_B512": {
+        "k": 1190,
+        "n": 1390,
+        "rate": 0.856115,
+        "wilson95": [
+          0.836682,
+          0.873585
+        ],
+        "missing_contexts": 0,
+        "mean_context_tokens": 511.996
+      },
+      "M4_LLMLingua2_B512": {
+        "k": 897,
+        "n": 1390,
+        "rate": 0.645324,
+        "wilson95": [
+          0.619804,
+          0.670042
+        ],
+        "missing_contexts": 0,
+        "mean_context_tokens": 507.12
+      }
+    }
+  },
+  "judged_answers": {
+    "answerable": {
+      "M1_B512": {
+        "n": 224,
+        "strict": {
+          "k": 181,
+          "n": 224,
+          "rate": 0.808036,
+          "wilson95": [
+            0.75144,
+            0.854245
+          ]
+        },
+        "lenient": {
+          "k": 188,
+          "n": 224,
+          "rate": 0.839286,
+          "wilson95": [
+            0.785535,
+            0.881596
+          ]
+        },
+        "exact_containment": {
+          "k": 159,
+          "n": 224,
+          "rate": 0.709821,
+          "wilson95": [
+            0.647247,
+            0.76532
+          ]
+        }
+      },
+      "M3_BGERerank_B512": {
+        "n": 224,
+        "strict": {
+          "k": 184,
+          "n": 224,
+          "rate": 0.821429,
+          "wilson95": [
+            0.765984,
+            0.866034
+          ]
+        },
+        "lenient": {
+          "k": 192,
+          "n": 224,
+          "rate": 0.857143,
+          "wilson95": [
+            0.805287,
+            0.896956
+          ]
+        },
+        "exact_containment": {
+          "k": 163,
+          "n": 224,
+          "rate": 0.727679,
+          "wilson95": [
+            0.665911,
+            0.781769
+          ]
+        }
+      },
+      "M4_LLMLingua2_B512": {
+        "n": 224,
+        "strict": {
+          "k": 137,
+          "n": 224,
+          "rate": 0.611607,
+          "wilson95": [
+            0.546412,
+            0.673039
+          ]
+        },
+        "lenient": {
+          "k": 149,
+          "n": 224,
+          "rate": 0.665179,
+          "wilson95": [
+            0.601052,
+            0.723735
+          ]
+        },
+        "exact_containment": {
+          "k": 104,
+          "n": 224,
+          "rate": 0.464286,
+          "wilson95": [
+            0.400127,
+            0.529648
+          ]
+        }
+      }
+    },
+    "unanswerable": {
+      "M1_B512": {
+        "n": 51,
+        "appropriate_abstention": {
+          "k": 39,
+          "n": 51,
+          "rate": 0.764706,
+          "wilson95": [
+            0.632378,
+            0.859951
+          ]
+        },
+        "abstained": {
+          "k": 39,
+          "n": 51,
+          "rate": 0.764706,
+          "wilson95": [
+            0.632378,
+            0.859951
+          ]
+        }
+      },
+      "M3_BGERerank_B512": {
+        "n": 51,
+        "appropriate_abstention": {
+          "k": 32,
+          "n": 51,
+          "rate": 0.627451,
+          "wilson95": [
+            0.490252,
+            0.746795
+          ]
+        },
+        "abstained": {
+          "k": 32,
+          "n": 51,
+          "rate": 0.627451,
+          "wilson95": [
+            0.490252,
+            0.746795
+          ]
+        }
+      },
+      "M4_LLMLingua2_B512": {
+        "n": 51,
+        "appropriate_abstention": {
+          "k": 36,
+          "n": 51,
+          "rate": 0.705882,
+          "wilson95": [
+            0.570009,
+            0.812913
+          ]
+        },
+        "abstained": {
+          "k": 36,
+          "n": 51,
+          "rate": 0.705882,
+          "wilson95": [
+            0.570009,
+            0.812913
+          ]
+        }
+      }
+    },
+    "paired_vs_M1_B512": {
+      "answerable": {
+        "strict": {
+          "M3_BGERerank_B512": {
+            "n": 224,
+            "delta": 0.013393,
+            "delta_pp": 1.339,
+            "bootstrap95": [
+              -0.026786,
+              0.053571
+            ],
+            "p_value": 0.575342,
+            "holm_adjusted_p": 0.575342
+          },
+          "M4_LLMLingua2_B512": {
+            "n": 224,
+            "delta": -0.196429,
+            "delta_pp": -19.643,
+            "bootstrap95": [
+              -0.254464,
+              -0.142857
+            ],
+            "p_value": 0.0002,
+            "holm_adjusted_p": 0.0004
+          }
+        },
+        "lenient": {
+          "M3_BGERerank_B512": {
+            "n": 224,
+            "delta": 0.017857,
+            "delta_pp": 1.786,
+            "bootstrap95": [
+              -0.017857,
+              0.053571
+            ],
+            "p_value": 0.376562,
+            "holm_adjusted_p": 0.376562
+          },
+          "M4_LLMLingua2_B512": {
+            "n": 224,
+            "delta": -0.174107,
+            "delta_pp": -17.411,
+            "bootstrap95": [
+              -0.227679,
+              -0.125
+            ],
+            "p_value": 0.0002,
+            "holm_adjusted_p": 0.0004
+          }
+        },
+        "exact_containment": {
+          "M3_BGERerank_B512": {
+            "n": 224,
+            "delta": 0.017857,
+            "delta_pp": 1.786,
+            "bootstrap95": [
+              -0.017857,
+              0.053571
+            ],
+            "p_value": 0.39736,
+            "holm_adjusted_p": 0.39736
+          },
+          "M4_LLMLingua2_B512": {
+            "n": 224,
+            "delta": -0.245536,
+            "delta_pp": -24.554,
+            "bootstrap95": [
+              -0.308036,
+              -0.1875
+            ],
+            "p_value": 0.0002,
+            "holm_adjusted_p": 0.0004
+          }
+        }
+      },
+      "unanswerable": {
+        "appropriate_abstention": {
+          "M3_BGERerank_B512": {
+            "n": 51,
+            "delta": -0.137255,
+            "delta_pp": -13.725,
+            "bootstrap95": [
+              -0.254902,
+              -0.039216
+            ],
+            "p_value": 0.012599,
+            "holm_adjusted_p": 0.025198
+          },
+          "M4_LLMLingua2_B512": {
+            "n": 51,
+            "delta": -0.058824,
+            "delta_pp": -5.882,
+            "bootstrap95": [
+              -0.156863,
+              0.039216
+            ],
+            "p_value": 0.327967,
+            "holm_adjusted_p": 0.327967
+          }
+        },
+        "abstained": {
+          "M3_BGERerank_B512": {
+            "n": 51,
+            "delta": -0.137255,
+            "delta_pp": -13.725,
+            "bootstrap95": [
+              -0.254902,
+              -0.039216
+            ],
+            "p_value": 0.012599,
+            "holm_adjusted_p": 0.025198
+          },
+          "M4_LLMLingua2_B512": {
+            "n": 51,
+            "delta": -0.058824,
+            "delta_pp": -5.882,
+            "bootstrap95": [
+              -0.156863,
+              0.039216
+            ],
+            "p_value": 0.327967,
+            "holm_adjusted_p": 0.327967
+          }
+        }
+      }
+    },
+    "holm_family_size": 2,
+    "resamples": 10000
+  },
+  "complete": true,
+  "notes": {
+    "recall_definition": "Normalized exact substring match of the gold answer in the final context; sources use src.compression.contains_answer.",
+    "holm": "Holm adjustment is applied across M3/M4 separately for each metric and answerability split; family size is 2."
+  }
+}

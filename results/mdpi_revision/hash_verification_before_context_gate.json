@@ -1,7 +1,23 @@
 {
   "label": "before_context_gate",
-  "checked_at_utc": "2026-12-04T02:53:14.198790+00:00",
+  "checked_at_utc": "2026-12-08T21:27:11.667992+00:00",
   "n_checked": 735,
-  "ok": true,
-  "mismatches": []
+  "ok": false,
+  "mismatches": [
+    {
+      "path": "bangla-rag/data/cache/huggingface/.agent_harnesses.json",
+      "expected": "fce17fe375f6d857126d31f6a3e3ae5697c44d530b1bc652aaeb43fe8d7b357c",
+      "actual": "6b9243071c605c41a973720cb3b09dd8419eb0c4a5de23d31ccc1ef8ca665017"
+    },
+    {
+      "path": "bangla-rag/data/cache/huggingface/hub/blobs/8b/8b03b9e079abc849bdd27d0942fa6a77f9e7836db188512be97e4b3d52f415a8.refs",
+      "expected": "27bc7e4ebf7772f8a0cebfa5a73388f93e1e104ce808a4a53497e49a34f105fb",
+      "actual": "ff0d84d90fdc072f8a4f18f1e92393719a48a15bd3b597a796d2415157303d3e"
+    },
+    {
+      "path": "bangla-rag/data/cache/huggingface/xet/logs/xet_20261108T004436738+0600_46181.log",
+      "expected": "d885c6bb8b0cc508aa48cf13328f8c01547df7df96c383dcbcf71c1e166573dd",
+      "actual": "MISSING"
+    }
+  ]
 }

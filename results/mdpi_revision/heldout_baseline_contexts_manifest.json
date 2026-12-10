@@ -1,0 +1,20 @@
+{
+  "n_items_requested": 1390,
+  "n_heldout_total": 1390,
+  "shard_index": 0,
+  "shard_count": 1,
+  "arms": [
+    "M3_BGERerank_B512",
+    "M4_LLMLingua2_B512"
+  ],
+  "missing": 0,
+  "mean_context_tokens": {
+    "M3_BGERerank_B512": 511.996,
+    "M4_LLMLingua2_B512": 507.12
+  },
+  "cache_path": "/Users/shadmanshakib/All work/bangla_LLM/experiments/mdpi_revision/cache/baseline_contexts.jsonl",
+  "devices": [
+    "cpu"
+  ],
+  "complete": true
+}

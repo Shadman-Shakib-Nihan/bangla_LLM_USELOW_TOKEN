@@ -1,0 +1,91 @@
+{
+  "experiment": "exp3_groq_full275",
+  "started_at_utc": "2026-12-10T01:06:32.606936+00:00",
+  "finished_at_utc": "2026-12-10T01:06:38.481891+00:00",
+  "scope": {
+    "n_items": 275,
+    "arms": [
+      "C0",
+      "dense_top5_C1",
+      "M1_B512",
+      "M2_B512"
+    ],
+    "cells": 1100
+  },
+  "judge": {
+    "prompt_path": "/Users/shadmanshakib/All work/bangla_LLM/results/judge_validation/model_judge_v1/judge_prompt_FROZEN.md",
+    "prompt_sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607",
+    "model": "gemini-3.5-flash-lite",
+    "seed": 20261112,
+    "max_output_tokens": 256
+  },
+  "groq": {
+    "model": "qwen/qwen3.8-27b",
+    "tpm_limit": 6500,
+    "tpd_limit": 185000,
+    "rpm_limit": 30,
+    "max_attempts": 6,
+    "verification": {
+      "verified_at_utc": "2026-12-10T01:06:32.181118+00:00",
+      "configured_model": "qwen/qwen3.8-27b",
+      "model_available": true,
+      "active_model_ids": [
+        "allam-2-7b",
+        "canopylabs/orpheus-arabic-saudi",
+        "canopylabs/orpheus-v1-english",
+        "meta-llama/llama-prompt-guard-2-22m",
+        "meta-llama/llama-prompt-guard-2-86m",
+        "openai/gpt-oss-120b",
+        "openai/gpt-oss-20b",
+        "openai/gpt-oss-safeguard-20b",
+        "qwen/qwen3.8-27b",
+        "whisper-large-v3",
+        "whisper-large-v3-turbo"
+      ]
+    }
+  },
+  "plan": {
+    "cells": 1100,
+    "reused_generations": 741,
+    "new_generations": 359,
+    "reused_judgments": 740,
+    "new_judgments": 360,
+    "api_cells": 360
+  },
+  "execution": {
+    "processed_api_cells": 1,
+    "new_generations": {
+      "rows": 0,
+      "ok": 0,
+      "failed": 0,
+      "other": 0
+    },
+    "new_judgments": {
+      "rows": 0,
+      "ok": 0,
+      "failed": 0,
+      "other": 0
+    },
+    "total_full275_generations": {
+      "rows": 341,
+      "ok": 341,
+      "failed": 0,
+      "other": 0
+    },
+    "total_full275_judgments": {
+      "rows": 340,
+      "ok": 340,
+      "failed": 0,
+      "other": 0
+    },
+    "quota_stop": {
+      "at_utc": "2026-12-10T01:06:36.626707+00:00",
+      "message": "Gemini API HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+    },
+    "secret_scan": {
+      "ok": true,
+      "scanned_root": "results/mdpi_revision"
+    }
+  },
+  "resume_command": "bangla-rag/.venv/bin/python experiments/mdpi_revision/run_qwen_full.py --confirm-run"
+}

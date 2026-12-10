@@ -27,6 +27,7 @@ from common import (
     write_json,
 )
 
+from baselines import BaselineContextCache, build_item_contexts
 from phase4_context_compression import E5Encoder, O200k
 from src.batch2_text import E5_QUERY_PREFIX
 from src.compression import build_candidates, m1_hard_budget, m2_e5
@@ -49,6 +50,8 @@ ARM_ORDER = (
     "M2_B256",
     "M2_B512",
     "M2_B1024",
+    "M3_BGERerank_B512",
+    "M4_LLMLingua2_B512",
 )
 
 
@@ -111,6 +114,7 @@ def build_all_contexts() -> tuple[list[dict[str, Any]], dict[str, Any]]:
 
     contexts: list[dict[str, Any]] = []
     raw_trunc_meta: Counter[str] = Counter()
+    baseline_cache = BaselineContextCache()
     for i, row in enumerate(rows):
         if i and i % 25 == 0:
             print(f"[contexts] {i}/{len(rows)} items", flush=True)
@@ -141,8 +145,21 @@ def build_all_contexts() -> tuple[list[dict[str, Any]], dict[str, Any]]:
             for budget in BUDGETS:
                 values[f"M2_B{budget}"] = ""
 
+        baseline_rows = build_item_contexts(
+            split="test",
+            item_id=rid,
+            question=row["question"],
+            passages=dense_top10,
+            o200k=o200k,
+            strict_truncate=strict_truncate,
+            cache=baseline_cache,
+        )
+        for arm_id, baseline_row in baseline_rows.items():
+            values[arm_id] = str(baseline_row.get("context_sent") or "")
+
         for arm_id in ARM_ORDER:
             context = values[arm_id]
+            baseline_row = baseline_rows.get(arm_id)
             contexts.append(
                 {
                     "item_id": rid,
@@ -156,6 +173,9 @@ def build_all_contexts() -> tuple[list[dict[str, Any]], dict[str, Any]]:
                     "context_tokens": o200k.count(context),
                     "dense_top10_sha256": sha256_text("\n\n".join(dense_top10)),
                     "raw_trunc": raw_meta if arm_id == "RawTrunc_B512" else None,
+                    "context_meta": (
+                        baseline_row.get("metadata") if baseline_row else None
+                    ),
                 }
             )
 
@@ -232,7 +252,7 @@ def run_gate(skip_hash_check: bool = False) -> dict[str, Any]:
             "tokens": row["context_tokens"],
         }
         for row in contexts
-        if row["arm_id"].startswith(("M1_B", "M2_B", "RawTrunc_B"))
+        if row["arm_id"].startswith(("M1_B", "M2_B", "M3_", "M4_", "RawTrunc_B"))
         and row["context_tokens"] > int(row["arm_id"].rsplit("B", 1)[-1])
     ]
     gate = {

@@ -27,3 +27,6 @@ logs/
 results/final_run/state/*.lock
 
 /papers/
+
+# Runtime supervisor locks
+results/mdpi_revision/*.lock

@@ -1,8 +1,8 @@
 {
   "status": "pass",
-  "checked_at_utc": "2026-12-04T02:54:21.438756+00:00",
+  "checked_at_utc": "2026-12-09T01:12:40.176794+00:00",
   "n_test_items": 275,
-  "n_context_rows": 2475,
+  "n_context_rows": 3025,
   "by_arm": {
     "C0": 275,
     "M1_B1024": 275,
@@ -11,6 +11,8 @@
     "M2_B1024": 275,
     "M2_B256": 275,
     "M2_B512": 275,
+    "M3_BGERerank_B512": 275,
+    "M4_LLMLingua2_B512": 275,
     "RawTrunc_B512": 275,
     "dense_top5_C1": 275
   },
@@ -22,7 +24,7 @@
     "strict_utf8_decode_step_back": 275
   },
   "meta": {
-    "generated_at_utc": "2026-12-04T02:54:20.857216+00:00",
+    "generated_at_utc": "2026-12-09T01:12:29.669353+00:00",
     "n_items": 275,
     "arms": [
       "C0",
@@ -33,7 +35,9 @@
       "M1_B1024",
       "M2_B256",
       "M2_B512",
-      "M2_B1024"
+      "M2_B1024",
+      "M3_BGERerank_B512",
+      "M4_LLMLingua2_B512"
     ],
     "budgets": [
       256,

@@ -388,6 +388,40 @@ class _SlidingWindowLimiter:
             return self._total(self._day)
 
 
+class _RequestRateLimiter:
+    """Sliding-window request limiter for an RPM constraint."""
+
+    def __init__(
+        self,
+        rpm_limit: int,
+        *,
+        clock: Callable[[], float] = time.monotonic,
+        sleep: Callable[[float], None] = time.sleep,
+    ) -> None:
+        if rpm_limit <= 0:
+            raise ValueError("rpm limit must be positive")
+        self.rpm_limit = int(rpm_limit)
+        self._clock = clock
+        self._sleep = sleep
+        self._requests: deque[float] = deque()
+        self._lock = threading.Lock()
+
+    def _prune(self, now: float) -> None:
+        while self._requests and now - self._requests[0] >= 60.0:
+            self._requests.popleft()
+
+    def wait(self) -> None:
+        with self._lock:
+            while True:
+                now = self._clock()
+                self._prune(now)
+                if len(self._requests) < self.rpm_limit:
+                    self._requests.append(now)
+                    return
+                delay = max(0.01, self._requests[0] + 60.0 - now)
+                self._sleep(delay)
+
+
 def _as_dict(value: Any) -> dict[str, Any]:
     if value is None:
         return {}
@@ -477,6 +511,37 @@ def _is_retryable_error(exc: BaseException) -> bool:
     )
 
 
+def _is_daily_quota_error(exc: BaseException) -> bool:
+    lowered = str(exc).lower()
+    return any(
+        marker in lowered
+        for marker in (
+            "tokens per day",
+            "per day (tpd",
+            "tpd limit",
+            "requests per day",
+            "per day (rpd",
+            "rpd limit",
+            "daily limit",
+            "daily quota",
+        )
+    )
+
+
+def _retry_after_seconds(exc: BaseException) -> float | None:
+    response = getattr(exc, "response", None)
+    headers = getattr(response, "headers", None)
+    if headers is None:
+        return None
+    value = headers.get("retry-after") if hasattr(headers, "get") else None
+    if value is None:
+        return None
+    try:
+        return max(0.0, float(value))
+    except (TypeError, ValueError):
+        return None
+
+
 _TOKEN_ENCODER: Any = None
 
 
@@ -515,6 +580,8 @@ class GroqCaller:
         base_url: str | None = None,
         tpm_limit: int = 6500,
         tpd_limit: int = 185000,
+        rpm_limit: int | None = None,
+        max_attempts: int = 4,
         timeout: float = 90.0,
         raw_cache: RawCache | None = None,
         seed: int = DEFAULT_SEED,
@@ -531,10 +598,17 @@ class GroqCaller:
         if not self.api_key:
             raise ConfigurationError("GROQ_API_KEY is not set")
         self.seed = seed
+        self.max_attempts = max(1, int(max_attempts))
         self.raw_cache = raw_cache if raw_cache is not None else RawCache()
         self._limiter = _SlidingWindowLimiter(
             tpm_limit, tpd_limit, clock=clock, sleep=sleep
         )
+        self._rpm = (
+            _RequestRateLimiter(rpm_limit, clock=clock, sleep=sleep)
+            if rpm_limit is not None
+            else None
+        )
+        self._sleep = sleep
         self._client = OpenAI(
             api_key=self.api_key,
             base_url=self.base_url,
@@ -614,34 +688,54 @@ class GroqCaller:
         if cached is not None:
             return self._result_from_raw(cached, latency_ms=0.0)
 
-        self._limiter.consume(
-            _estimate_messages_tokens(messages) + max(0, int(max_tokens))
+        estimated_tokens = _estimate_messages_tokens(messages) + max(
+            0, int(max_tokens)
         )
-        started = time.perf_counter()
-        try:
-            response = self._client.chat.completions.create(**request)
-        except Exception as exc:
-            latency_ms = (time.perf_counter() - started) * 1000.0
-            raise CallFailure(
-                error=sanitize(str(exc)),
-                raw={
-                    "error_type": type(exc).__name__,
-                    "latency_ms": latency_ms,
-                },
-                retryable=_is_retryable_error(exc),
-            ) from exc
+        for attempt in range(1, self.max_attempts + 1):
+            self._limiter.consume(estimated_tokens)
+            if self._rpm is not None:
+                self._rpm.wait()
+            started = time.perf_counter()
+            try:
+                response = self._client.chat.completions.create(**request)
+            except Exception as exc:
+                latency_ms = (time.perf_counter() - started) * 1000.0
+                if _is_daily_quota_error(exc):
+                    raise DailyQuotaExceeded(sanitize(str(exc))) from exc
+                retryable = _is_retryable_error(exc)
+                if retryable and attempt < self.max_attempts:
+                    delay = compute_backoff(
+                        attempt, _retry_after_seconds(exc)
+                    )
+                    self._sleep(delay)
+                    continue
+                raise CallFailure(
+                    error=sanitize(str(exc)),
+                    raw={
+                        "error_type": type(exc).__name__,
+                        "latency_ms": latency_ms,
+                    },
+                    retryable=retryable,
+                ) from exc
 
-        latency_ms = (time.perf_counter() - started) * 1000.0
-        raw = _as_dict(response)
-        text, had_think_block, reasoning_tokens = _groq_text(raw)
-        if not text:
-            raise CallFailure(error="empty response", raw=raw, retryable=True)
-        self.raw_cache.put(cache_key, raw)
-        return CallResult(
-            text=text,
-            raw=raw,
-            model=str(raw.get("model") or self.model),
-            latency_ms=latency_ms,
-            had_think_block=had_think_block,
-            reasoning_tokens=reasoning_tokens,
-        )
+            latency_ms = (time.perf_counter() - started) * 1000.0
+            raw = _as_dict(response)
+            text, had_think_block, reasoning_tokens = _groq_text(raw)
+            if not text:
+                if attempt < self.max_attempts:
+                    self._sleep(compute_backoff(attempt))
+                    continue
+                raise CallFailure(
+                    error="empty response", raw=raw, retryable=True
+                )
+            self.raw_cache.put(cache_key, raw)
+            return CallResult(
+                text=text,
+                raw=raw,
+                model=str(raw.get("model") or self.model),
+                latency_ms=latency_ms,
+                had_think_block=had_think_block,
+                reasoning_tokens=reasoning_tokens,
+            )
+
+        raise CallFailure(error="groq call failed", retryable=True)

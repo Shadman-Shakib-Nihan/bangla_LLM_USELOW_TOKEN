@@ -1,0 +1,69 @@
+{
+  "experiment": "exp4_gemini_baselines",
+  "started_at_utc": "2026-12-09T08:14:45.653550+00:00",
+  "finished_at_utc": "2026-12-09T09:12:55.554485+00:00",
+  "scope": {
+    "n_items": 275,
+    "arms": [
+      "M3_BGERerank_B512",
+      "M4_LLMLingua2_B512"
+    ],
+    "cells": 550
+  },
+  "judge": {
+    "prompt_path": "/Users/shadmanshakib/All work/bangla_LLM/results/judge_validation/model_judge_v1/judge_prompt_FROZEN.md",
+    "prompt_sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607",
+    "model": "gemini-3.5-flash-lite",
+    "seed": 20261112,
+    "max_output_tokens": 256
+  },
+  "generator": {
+    "model": "gemini-3.1-flash-lite",
+    "seed": 20261110,
+    "max_output_tokens": 512
+  },
+  "plan": {
+    "cells": 550,
+    "reused_generations": 320,
+    "new_generations": 230,
+    "reused_judgments": 319,
+    "new_judgments": 231
+  },
+  "progress": {
+    "cells": 550,
+    "reused_generations": 550,
+    "new_generations": 0,
+    "reused_judgments": 550,
+    "new_judgments": 0
+  },
+  "execution": {
+    "processed_api_cells": 461,
+    "new_generations": {
+      "rows": 230,
+      "ok": 230,
+      "failed": 0
+    },
+    "new_judgments": {
+      "rows": 231,
+      "ok": 231,
+      "failed": 0
+    },
+    "total_generations": {
+      "rows": 550,
+      "ok": 550,
+      "failed": 0
+    },
+    "total_judgments": {
+      "rows": 550,
+      "ok": 550,
+      "failed": 0
+    },
+    "quota_stop": null,
+    "secret_scan": {
+      "ok": true,
+      "scanned_root": "results/mdpi_revision"
+    }
+  },
+  "complete": true,
+  "resume_command": null
+}

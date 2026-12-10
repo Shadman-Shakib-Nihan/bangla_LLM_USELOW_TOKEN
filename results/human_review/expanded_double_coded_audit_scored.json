@@ -1,0 +1,1241 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-09T17:12:49.122510+00:00",
+  "status": "pending",
+  "n_rows": 80,
+  "n_complete": 0,
+  "n_pending": 80,
+  "pending_audit_ids": [
+    "E001",
+    "E002",
+    "E003",
+    "E004",
+    "E005",
+    "E006",
+    "E007",
+    "E008",
+    "E009",
+    "E010",
+    "E011",
+    "E012",
+    "E013",
+    "E014",
+    "E015",
+    "E016",
+    "E017",
+    "E018",
+    "E019",
+    "E020",
+    "E021",
+    "E022",
+    "E023",
+    "E024",
+    "E025",
+    "E026",
+    "E027",
+    "E028",
+    "E029",
+    "E030",
+    "E031",
+    "E032",
+    "E033",
+    "E034",
+    "E035",
+    "E036",
+    "E037",
+    "E038",
+    "E039",
+    "E040",
+    "E041",
+    "E042",
+    "E043",
+    "E044",
+    "E045",
+    "E046",
+    "E047",
+    "E048",
+    "E049",
+    "E050",
+    "E051",
+    "E052",
+    "E053",
+    "E054",
+    "E055",
+    "E056",
+    "E057",
+    "E058",
+    "E059",
+    "E060",
+    "E061",
+    "E062",
+    "E063",
+    "E064",
+    "E065",
+    "E066",
+    "E067",
+    "E068",
+    "E069",
+    "E070",
+    "E071",
+    "E072",
+    "E073",
+    "E074",
+    "E075",
+    "E076",
+    "E077",
+    "E078",
+    "E079",
+    "E080"
+  ],
+  "n_adjudication": 0,
+  "adjudication_rows": [],
+  "consistency_flags": [],
+  "annotation_counts": {
+    "correctness_annotator_1": {
+      "missing": 80
+    },
+    "correctness_annotator_2": {
+      "missing": 80
+    },
+    "supported_annotator_1": {
+      "missing": 80
+    },
+    "supported_annotator_2": {
+      "missing": 80
+    }
+  },
+  "consensus_counts": {
+    "correctness": {
+      "none": 80
+    },
+    "supported": {
+      "none": 80
+    }
+  },
+  "inter_annotator_agreement": {
+    "definition": "Exact-label agreement on the same annotation scale. Cohen's kappa uses 10,000 bootstrap resamples.",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20261110,
+    "correctness_all": {
+      "n": 0,
+      "agrees": 0,
+      "observed_agreement": null,
+      "agreement_wilson95": null,
+      "cohen_kappa": null,
+      "kappa_bootstrap95": null
+    },
+    "correctness_answered": {
+      "n": 0,
+      "agrees": 0,
+      "observed_agreement": null,
+      "agreement_wilson95": null,
+      "cohen_kappa": null,
+      "kappa_bootstrap95": null
+    },
+    "supported_all": {
+      "n": 0,
+      "agrees": 0,
+      "observed_agreement": null,
+      "agreement_wilson95": null,
+      "cohen_kappa": null,
+      "kappa_bootstrap95": null
+    },
+    "supported_answered": {
+      "n": 0,
+      "agrees": 0,
+      "observed_agreement": null,
+      "agreement_wilson95": null,
+      "cohen_kappa": null,
+      "kappa_bootstrap95": null
+    }
+  },
+  "judge_vs_consensus": {
+    "n_correctness": 0,
+    "n_supported": 0,
+    "correctness_exact": {
+      "metric": "judge_correctness_exact",
+      "n": 0,
+      "agrees": 0,
+      "accuracy": null,
+      "wilson95": null
+    },
+    "correctness_strict_binary": {
+      "metric": "judge_correctness_strict_binary",
+      "n": 0,
+      "agrees": 0,
+      "accuracy": null,
+      "wilson95": null
+    },
+    "correctness_lenient_binary": {
+      "metric": "judge_correctness_lenient_binary",
+      "n": 0,
+      "agrees": 0,
+      "accuracy": null,
+      "wilson95": null
+    },
+    "supported_exact": {
+      "metric": "judge_supported_exact",
+      "n": 0,
+      "agrees": 0,
+      "accuracy": null,
+      "wilson95": null
+    },
+    "supported_binary": {
+      "metric": "judge_supported_binary",
+      "n": 0,
+      "agrees": 0,
+      "accuracy": null,
+      "wilson95": null
+    },
+    "by_pool": {
+      "borderline": {
+        "n_correctness": 0,
+        "n_supported": 0,
+        "correctness_exact": {
+          "metric": "judge_correctness_exact",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "correctness_strict_binary": {
+          "metric": "judge_correctness_strict_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "correctness_lenient_binary": {
+          "metric": "judge_correctness_lenient_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "supported_exact": {
+          "metric": "judge_supported_exact",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "supported_binary": {
+          "metric": "judge_supported_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        }
+      },
+      "calibration": {
+        "n_correctness": 0,
+        "n_supported": 0,
+        "correctness_exact": {
+          "metric": "judge_correctness_exact",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "correctness_strict_binary": {
+          "metric": "judge_correctness_strict_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "correctness_lenient_binary": {
+          "metric": "judge_correctness_lenient_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "supported_exact": {
+          "metric": "judge_supported_exact",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "supported_binary": {
+          "metric": "judge_supported_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        }
+      },
+      "disagreement": {
+        "n_correctness": 0,
+        "n_supported": 0,
+        "correctness_exact": {
+          "metric": "judge_correctness_exact",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "correctness_strict_binary": {
+          "metric": "judge_correctness_strict_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "correctness_lenient_binary": {
+          "metric": "judge_correctness_lenient_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "supported_exact": {
+          "metric": "judge_supported_exact",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "supported_binary": {
+          "metric": "judge_supported_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        }
+      }
+    },
+    "by_generator": {
+      "gemini-3.1-flash-lite": {
+        "n_correctness": 0,
+        "n_supported": 0,
+        "correctness_exact": {
+          "metric": "judge_correctness_exact",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "correctness_strict_binary": {
+          "metric": "judge_correctness_strict_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "correctness_lenient_binary": {
+          "metric": "judge_correctness_lenient_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "supported_exact": {
+          "metric": "judge_supported_exact",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "supported_binary": {
+          "metric": "judge_supported_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        }
+      },
+      "qwen/qwen3.8-27b": {
+        "n_correctness": 0,
+        "n_supported": 0,
+        "correctness_exact": {
+          "metric": "judge_correctness_exact",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "correctness_strict_binary": {
+          "metric": "judge_correctness_strict_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "correctness_lenient_binary": {
+          "metric": "judge_correctness_lenient_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "supported_exact": {
+          "metric": "judge_supported_exact",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "supported_binary": {
+          "metric": "judge_supported_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        }
+      }
+    },
+    "by_selection_stratum": {
+      "borderline": {
+        "n_correctness": 0,
+        "n_supported": 0,
+        "correctness_exact": {
+          "metric": "judge_correctness_exact",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "correctness_strict_binary": {
+          "metric": "judge_correctness_strict_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "correctness_lenient_binary": {
+          "metric": "judge_correctness_lenient_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "supported_exact": {
+          "metric": "judge_supported_exact",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "supported_binary": {
+          "metric": "judge_supported_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        }
+      },
+      "calibration": {
+        "n_correctness": 0,
+        "n_supported": 0,
+        "correctness_exact": {
+          "metric": "judge_correctness_exact",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "correctness_strict_binary": {
+          "metric": "judge_correctness_strict_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "correctness_lenient_binary": {
+          "metric": "judge_correctness_lenient_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "supported_exact": {
+          "metric": "judge_supported_exact",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "supported_binary": {
+          "metric": "judge_supported_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        }
+      },
+      "disagreement": {
+        "n_correctness": 0,
+        "n_supported": 0,
+        "correctness_exact": {
+          "metric": "judge_correctness_exact",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "correctness_strict_binary": {
+          "metric": "judge_correctness_strict_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "correctness_lenient_binary": {
+          "metric": "judge_correctness_lenient_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "supported_exact": {
+          "metric": "judge_supported_exact",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "supported_binary": {
+          "metric": "judge_supported_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        }
+      },
+      "shortfall_fill": {
+        "n_correctness": 0,
+        "n_supported": 0,
+        "correctness_exact": {
+          "metric": "judge_correctness_exact",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "correctness_strict_binary": {
+          "metric": "judge_correctness_strict_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "correctness_lenient_binary": {
+          "metric": "judge_correctness_lenient_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "supported_exact": {
+          "metric": "judge_supported_exact",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        },
+        "supported_binary": {
+          "metric": "judge_supported_binary",
+          "n": 0,
+          "agrees": 0,
+          "accuracy": null,
+          "wilson95": null
+        }
+      }
+    }
+  },
+  "unsupported_detection": {
+    "eligible_n": 0,
+    "human_unsupported_n": 0,
+    "human_supported_n": 0,
+    "judge_flagged_n": 0,
+    "judge_not_flagged_n": 0,
+    "sensitivity": {
+      "n": 0,
+      "successes": 0,
+      "rate": null,
+      "cp95": null
+    },
+    "miss_rate": {
+      "n": 0,
+      "successes": 0,
+      "rate": null,
+      "cp95": null
+    },
+    "specificity": {
+      "n": 0,
+      "successes": 0,
+      "rate": null,
+      "cp95": null
+    },
+    "false_positive_rate": {
+      "n": 0,
+      "successes": 0,
+      "rate": null,
+      "cp95": null
+    },
+    "ppv": {
+      "n": 0,
+      "successes": 0,
+      "rate": null,
+      "cp95": null
+    },
+    "npv": {
+      "n": 0,
+      "successes": 0,
+      "rate": null,
+      "cp95": null
+    },
+    "confusion": {
+      "human_unsupported": {
+        "judge_flagged": 0,
+        "judge_not_flagged": 0
+      },
+      "human_supported": {
+        "judge_flagged": 0,
+        "judge_not_flagged": 0
+      }
+    },
+    "primary_scale": "lenient",
+    "definition": "Eligible rows have context, a non-abstained correctness consensus, a supported consensus in {yes, partly, no}, and a judge supported label in {yes, partly, no}. Unsupported means consensus supported in {no, partly}; judge flagged means judge supported in {no, partly}.",
+    "strict_definition": "Strict scale restricts both human and judge labels to {yes, no}; unsupported means human supported no and judge flagged means judge supported no.",
+    "strict": {
+      "eligible_n": 0,
+      "human_unsupported_n": 0,
+      "human_supported_n": 0,
+      "judge_flagged_n": 0,
+      "judge_not_flagged_n": 0,
+      "sensitivity": {
+        "n": 0,
+        "successes": 0,
+        "rate": null,
+        "cp95": null
+      },
+      "miss_rate": {
+        "n": 0,
+        "successes": 0,
+        "rate": null,
+        "cp95": null
+      },
+      "specificity": {
+        "n": 0,
+        "successes": 0,
+        "rate": null,
+        "cp95": null
+      },
+      "false_positive_rate": {
+        "n": 0,
+        "successes": 0,
+        "rate": null,
+        "cp95": null
+      },
+      "ppv": {
+        "n": 0,
+        "successes": 0,
+        "rate": null,
+        "cp95": null
+      },
+      "npv": {
+        "n": 0,
+        "successes": 0,
+        "rate": null,
+        "cp95": null
+      },
+      "confusion": {
+        "human_unsupported": {
+          "judge_flagged": 0,
+          "judge_not_flagged": 0
+        },
+        "human_supported": {
+          "judge_flagged": 0,
+          "judge_not_flagged": 0
+        }
+      }
+    },
+    "by_pool": {
+      "borderline": {
+        "eligible_n": 0,
+        "human_unsupported_n": 0,
+        "human_supported_n": 0,
+        "judge_flagged_n": 0,
+        "judge_not_flagged_n": 0,
+        "sensitivity": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "miss_rate": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "specificity": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "false_positive_rate": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "ppv": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "npv": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "confusion": {
+          "human_unsupported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 0
+          },
+          "human_supported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 0
+          }
+        }
+      },
+      "calibration": {
+        "eligible_n": 0,
+        "human_unsupported_n": 0,
+        "human_supported_n": 0,
+        "judge_flagged_n": 0,
+        "judge_not_flagged_n": 0,
+        "sensitivity": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "miss_rate": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "specificity": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "false_positive_rate": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "ppv": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "npv": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "confusion": {
+          "human_unsupported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 0
+          },
+          "human_supported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 0
+          }
+        }
+      },
+      "disagreement": {
+        "eligible_n": 0,
+        "human_unsupported_n": 0,
+        "human_supported_n": 0,
+        "judge_flagged_n": 0,
+        "judge_not_flagged_n": 0,
+        "sensitivity": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "miss_rate": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "specificity": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "false_positive_rate": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "ppv": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "npv": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "confusion": {
+          "human_unsupported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 0
+          },
+          "human_supported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 0
+          }
+        }
+      }
+    },
+    "strict_by_pool": {
+      "borderline": {
+        "eligible_n": 0,
+        "human_unsupported_n": 0,
+        "human_supported_n": 0,
+        "judge_flagged_n": 0,
+        "judge_not_flagged_n": 0,
+        "sensitivity": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "miss_rate": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "specificity": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "false_positive_rate": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "ppv": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "npv": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "confusion": {
+          "human_unsupported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 0
+          },
+          "human_supported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 0
+          }
+        }
+      },
+      "calibration": {
+        "eligible_n": 0,
+        "human_unsupported_n": 0,
+        "human_supported_n": 0,
+        "judge_flagged_n": 0,
+        "judge_not_flagged_n": 0,
+        "sensitivity": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "miss_rate": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "specificity": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "false_positive_rate": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "ppv": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "npv": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "confusion": {
+          "human_unsupported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 0
+          },
+          "human_supported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 0
+          }
+        }
+      },
+      "disagreement": {
+        "eligible_n": 0,
+        "human_unsupported_n": 0,
+        "human_supported_n": 0,
+        "judge_flagged_n": 0,
+        "judge_not_flagged_n": 0,
+        "sensitivity": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "miss_rate": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "specificity": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "false_positive_rate": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "ppv": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "npv": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "confusion": {
+          "human_unsupported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 0
+          },
+          "human_supported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 0
+          }
+        }
+      }
+    },
+    "by_generator": {
+      "gemini-3.1-flash-lite": {
+        "eligible_n": 0,
+        "human_unsupported_n": 0,
+        "human_supported_n": 0,
+        "judge_flagged_n": 0,
+        "judge_not_flagged_n": 0,
+        "sensitivity": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "miss_rate": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "specificity": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "false_positive_rate": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "ppv": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "npv": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "confusion": {
+          "human_unsupported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 0
+          },
+          "human_supported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 0
+          }
+        }
+      },
+      "qwen/qwen3.8-27b": {
+        "eligible_n": 0,
+        "human_unsupported_n": 0,
+        "human_supported_n": 0,
+        "judge_flagged_n": 0,
+        "judge_not_flagged_n": 0,
+        "sensitivity": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "miss_rate": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "specificity": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "false_positive_rate": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "ppv": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "npv": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "confusion": {
+          "human_unsupported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 0
+          },
+          "human_supported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 0
+          }
+        }
+      }
+    },
+    "strict_by_generator": {
+      "gemini-3.1-flash-lite": {
+        "eligible_n": 0,
+        "human_unsupported_n": 0,
+        "human_supported_n": 0,
+        "judge_flagged_n": 0,
+        "judge_not_flagged_n": 0,
+        "sensitivity": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "miss_rate": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "specificity": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "false_positive_rate": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "ppv": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "npv": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "confusion": {
+          "human_unsupported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 0
+          },
+          "human_supported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 0
+          }
+        }
+      },
+      "qwen/qwen3.8-27b": {
+        "eligible_n": 0,
+        "human_unsupported_n": 0,
+        "human_supported_n": 0,
+        "judge_flagged_n": 0,
+        "judge_not_flagged_n": 0,
+        "sensitivity": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "miss_rate": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "specificity": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "false_positive_rate": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "ppv": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "npv": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "confusion": {
+          "human_unsupported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 0
+          },
+          "human_supported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 0
+          }
+        }
+      }
+    },
+    "excluded": {
+      "no_context_n": 0,
+      "abstained_n": 0,
+      "supported_na_n": 0,
+      "supported_partly_n": 0,
+      "missing_judge_supported_n": 0
+    }
+  },
+  "selection_summary": {
+    "key_csv_path": "results/human_review/expanded_double_coded_audit.csv",
+    "key_seed": 20261110,
+    "requested_quota": {
+      "disagreement": 30,
+      "borderline": 30,
+      "calibration": 20
+    },
+    "selected_quota": {
+      "shortfall_fill": 21,
+      "borderline": 30,
+      "calibration": 20,
+      "disagreement": 9
+    },
+    "pool_counts": {
+      "borderline": 51,
+      "calibration": 20,
+      "disagreement": 9
+    },
+    "shortfall": {
+      "disagreement": 21,
+      "borderline": 0,
+      "calibration": 0
+    },
+    "shortfall_policy": "fill-borderline",
+    "fill_n": 21,
+    "fill_sources": {
+      "borderline": 21
+    },
+    "include_no_context": false
+  },
+  "notes": [
+    "Inter-annotator agreement uses every row where both annotators supplied the field.",
+    "Judge-vs-consensus metrics use unanimous annotator rows; adjudication rows are excluded.",
+    "Unsupported detection uses answered with-context rows and Clopper-Pearson 95% intervals."
+  ],
+  "annotations_path": "results/human_review/expanded_double_coded_audit.csv",
+  "key_path": "results/human_review/expanded_double_coded_audit_key.json",
+  "output_path": "results/human_review/expanded_double_coded_audit_scored.json"
+}
