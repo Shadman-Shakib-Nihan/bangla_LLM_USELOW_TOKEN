@@ -1,0 +1,2349 @@
+{
+  "generated_at_utc": "2026-12-11T21:08:54.790396Z",
+  "seed": 20261110,
+  "resamples": 10000,
+  "fixes": {
+    "fix1_two_qwen_models": {
+      "observed_qwen_slugs_in_checkpoints": [
+        "qwen/qwen3.8-27b"
+      ],
+      "primary_cross_family_model": {
+        "slug": "qwen/qwen3.8-27b",
+        "scope": "full_test_split_N275",
+        "status": "1099/1100 generations+j judgements complete; 1 server-side ITPM overflow exclusion (cd_0095 dense_top5)",
+        "designation": "PRIMARY cross-family model for main manuscript comparisons"
+      },
+      "legacy_subset_model": {
+        "slug": "qwen/qwen3.8-27b (legacy 100-item subset; same slug observed in logs — see note)",
+        "note": "User instruction referenced qwen/qwen3-32b as primary and qwen/qwen3.8-27b as legacy subset. Actual checkpoint logs show only qwen/qwen3.8-27b was used for both subset and full 275 runs. Master records observed slug; manuscript must not merge with any different-scope subset without confirming slug.",
+        "appendix_only": true
+      },
+      "observed_note": "Only ['qwen/qwen3.8-27b'] present in generations.jsonl ok rows. No qwen3-32b slug observed; primary designation follows observed full-split run."
+    },
+    "fix2_cd_0095": {
+      "item_id": "cd_0095",
+      "arm": "dense_top5_C1",
+      "category": "answerable",
+      "error": "HTTP 413 Request too large for model qwen/qwen3.8-27b ... on input tokens per minute (ITPM): Limit 7000, Requested 8641",
+      "server_side": true,
+      "single_request": true,
+      "paired_completed_denominator": {
+        "n_answerable": 223,
+        "n_total_cells": 1099,
+        "note": "Excludes dense_top5_C1|cd_0095 (no generation due to server ITPM cap)."
+      },
+      "itt_full_denominator": {
+        "n_answerable": 224,
+        "n_total_cells": 1100,
+        "cd_0095_treatment": "counted as context-overflow failure (strict=0,lenient=0,abstained=0)"
+      },
+      "qwen_dense_top5_answerable": {
+        "paired_n223": {
+          "n": 223,
+          "strict": {
+            "k": 173,
+            "n": 223,
+            "rate": 0.775785,
+            "wilson95": [
+              0.71664,
+              0.825589
+            ]
+          },
+          "lenient": {
+            "k": 181,
+            "n": 223,
+            "rate": 0.811659,
+            "wilson95": [
+              0.755229,
+              0.857534
+            ]
+          },
+          "exact_containment": {
+            "k": 134,
+            "n": 223,
+            "rate": 0.600897,
+            "wilson95": [
+              0.535437,
+              0.662939
+            ]
+          },
+          "abstained": {
+            "k": 38,
+            "n": 223,
+            "rate": 0.170404,
+            "wilson95": [
+              0.12674,
+              0.225231
+            ]
+          },
+          "mean_prompt_tokens": 1505.547,
+          "mean_output_tokens": 12.148,
+          "mean_latency_ms": 423.876,
+          "mean_context_tokens": 1058.726
+        },
+        "itt_n224": {
+          "n": 224,
+          "strict": {
+            "k": 173,
+            "n": 224,
+            "rate": 0.772321,
+            "wilson95": [
+              0.713086,
+              0.822373
+            ]
+          },
+          "lenient": {
+            "k": 181,
+            "n": 224,
+            "rate": 0.808036,
+            "wilson95": [
+              0.751438,
+              0.854246
+            ]
+          },
+          "note": "cd_0095 counted as context-overflow failure (strict=0, lenient=0) due to server-side ITPM 413 (requested 8641 > cap 7000)."
+        }
+      }
+    },
+    "fix3_telugu_judge_validity": {
+      "flag": "CROSS_LINGUAL_TRANSFER_UNVALIDATED",
+      "judge_prompt_sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607",
+      "judge_prompt_file": "results/final_run/judge_prompt_FROZEN.md",
+      "human_validated_on": "Bangla (bn) only, n=80 double-coded audit",
+      "telugu_validated": false,
+      "manuscript_footnote": "Telugu (te) judge scores were produced with the same frozen judge prompt (SHA 8b1457fc…) human-validated on Bangla (n=80 double-coded audit); no separate Telugu human audit was conducted. Treat as cross-lingual transfer evidence, not human-validated Telugu accuracy."
+    },
+    "fix4_telugu_wording_and_ci": {
+      "comparison_label": "comparable (NOT parity)",
+      "answerable_strict": {
+        "M1_B512": {
+          "k": 64,
+          "n": 85,
+          "rate": 0.752941,
+          "wilson95": [
+            0.651654,
+            0.832354
+          ]
+        },
+        "dense_top5": {
+          "k": 66,
+          "n": 85,
+          "rate": 0.776471,
+          "wilson95": [
+            0.677065,
+            0.851967
+          ]
+        },
+        "delta_M1_minus_dense_pp": -2.353,
+        "paired_bootstrap_M1_minus_dense": {
+          "n": 85,
+          "delta": -0.023529,
+          "delta_pp": -2.3529,
+          "ci95": [
+            -0.082353,
+            0.035294
+          ],
+          "ci95_pp": [
+            -8.2353,
+            3.5294
+          ],
+          "p_boot": 0.5196
+        }
+      },
+      "unanswerable_abstention": {
+        "M1_B512": {
+          "k": 14,
+          "n": 15,
+          "rate": 0.933333,
+          "wilson95": [
+            0.701835,
+            0.988133
+          ]
+        },
+        "dense_top5": {
+          "k": 14,
+          "n": 15,
+          "rate": 0.933333,
+          "wilson95": [
+            0.701835,
+            0.988133
+          ]
+        },
+        "delta_M1_minus_dense_pp": 0.0,
+        "paired_bootstrap_M1_minus_dense": {
+          "n": 15,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "p_boot": 1.0
+        }
+      },
+      "token_savings_reporting": "Both corpus ratio-of-means and item-level mean-of-ratios/bootstrap reported; see telugu.savings and bangla context stats."
+    },
+    "fix5_baseline_fairness": {
+      "M1": {
+        "method": "rank-order recursive evidence packaging (deterministic)",
+        "model": "none (tokenizer-only packing)",
+        "budget_tokens": 512,
+        "budget_tokenizer": "o200k_base",
+        "extra_model_overhead_ms": 0,
+        "note": "No neural reranker/compressor; context construction is tokenizer counting + string packing."
+      },
+      "M2": {
+        "method": "semantic sentence selection",
+        "model": "intfloat/multilingual-e5-small (embedding) for sentence relevance (per experiment design)",
+        "budget_tokens": 512,
+        "budget_tokenizer": "o200k_base",
+        "extra_model_overhead_ms": "not instrumented in this run (embedding/selection stage; see baselines code)",
+        "note": "Budget counted in o200k_base tokens."
+      },
+      "M3_BGERerank_B512": {
+        "method": "BGE cross-encoder rerank top-10 then pack to budget",
+        "model": "BAAI/bge-reranker-v2-m3",
+        "model_version": "transformers=see cache metadata",
+        "budget_tokens": 512,
+        "budget_tokenizer": "o200k_base (final truncation counted in o200k_base)",
+        "compression_target": "N/A (rerank+truncate, not LLMLingua compression)",
+        "extra_compute": "CrossEncoder predict over 10 passages/query, batch_size=16, max_length=1024",
+        "device": "cpu/mps per baseline manifest",
+        "per_query_latency_ms": "not logged as ms in rerank run (CPU/MPS; model load dominates; compute overhead > 0 vs M1)"
+      },
+      "M4_LLMLingua2_B512": {
+        "method": "LLMLingua-2 token-level compression of top-5 then o200k_base truncation to 512",
+        "model": "microsoft/llmlingua-2-xlm-roberta-large-meetingbank",
+        "budget_tokens": 512,
+        "budget_tokenizer": "o200k_base (final cap/truncation counted in o200k_base)",
+        "compression_behavior": "compresses using LLMLingua-2/XLM-R internal tokenizer; target_token mapped from 512 o200k budget proportionally; final output hard-truncated to 512 o200k_base tokens",
+        "extra_compute": "PromptCompressor LLMLingua-2 forward pass per over-budget query",
+        "device": "cpu/mps per baseline manifest",
+        "per_query_latency_ms": "not logged as ms in rerank run (model overhead >> M1)"
+      }
+    },
+    "fix7_holm_families": {
+      "family1": {
+        "m": 5,
+        "description": "Primary Bangla answerable strict accuracy contrasts vs M1_B512 (n=224)",
+        "contrasts": {
+          "M1_B512_minus_dense_top5_C1": {
+            "n": 82,
+            "delta": -0.036585,
+            "delta_pp": -3.6585,
+            "ci95": [
+              -0.085366,
+              0.0
+            ],
+            "ci95_pp": [
+              -8.5366,
+              0.0
+            ],
+            "p_boot": 0.0878
+          },
+          "M1_B512_minus_M2_B512": {
+            "n": 224,
+            "delta": 0.0625,
+            "delta_pp": 6.25,
+            "ci95": [
+              0.013393,
+              0.116071
+            ],
+            "ci95_pp": [
+              1.3393,
+              11.6071
+            ],
+            "p_boot": 0.0168
+          },
+          "M1_B512_minus_M3_BGERerank_B512": {
+            "n": 224,
+            "delta": -0.013393,
+            "delta_pp": -1.3393,
+            "ci95": [
+              -0.053571,
+              0.026786
+            ],
+            "ci95_pp": [
+              -5.3571,
+              2.6786
+            ],
+            "p_boot": 0.5794
+          },
+          "M1_B512_minus_M4_LLMLingua2_B512": {
+            "n": 224,
+            "delta": 0.196429,
+            "delta_pp": 19.6429,
+            "ci95": [
+              0.138393,
+              0.254464
+            ],
+            "ci95_pp": [
+              13.8393,
+              25.4464
+            ],
+            "p_boot": 0.0001
+          },
+          "M1_B512_minus_RawTrunc_B512": {
+            "n": 224,
+            "delta": 0.004464,
+            "delta_pp": 0.4464,
+            "ci95": [
+              0.0,
+              0.013393
+            ],
+            "ci95_pp": [
+              0.0,
+              1.3393
+            ],
+            "p_boot": 0.7498
+          }
+        },
+        "holm_adjusted_p": {
+          "M1_B512_minus_M4_LLMLingua2_B512": 0.0005,
+          "M1_B512_minus_M2_B512": 0.0672,
+          "M1_B512_minus_dense_top5_C1": 0.2634,
+          "M1_B512_minus_M3_BGERerank_B512": 1.0,
+          "M1_B512_minus_RawTrunc_B512": 1.0
+        }
+      },
+      "family2": {
+        "m": 5,
+        "description": "Primary Bangla unanswerable appropriate-abstention contrasts vs M1_B512 (n=51)",
+        "contrasts": {
+          "M1_B512_minus_dense_top5_C1": {
+            "n": 18,
+            "delta": 0.111111,
+            "delta_pp": 11.1111,
+            "ci95": [
+              0.0,
+              0.277778
+            ],
+            "ci95_pp": [
+              0.0,
+              27.7778
+            ],
+            "p_boot": 0.2412
+          },
+          "M1_B512_minus_M2_B512": {
+            "n": 18,
+            "delta": 0.055556,
+            "delta_pp": 5.5556,
+            "ci95": [
+              0.0,
+              0.166667
+            ],
+            "ci95_pp": [
+              0.0,
+              16.6667
+            ],
+            "p_boot": 0.7264
+          },
+          "M1_B512_minus_M3_BGERerank_B512": {
+            "n": 18,
+            "delta": 0.0,
+            "delta_pp": 0.0,
+            "ci95": [
+              -0.166667,
+              0.166667
+            ],
+            "ci95_pp": [
+              -16.6667,
+              16.6667
+            ],
+            "p_boot": 1.0
+          },
+          "M1_B512_minus_M4_LLMLingua2_B512": {
+            "n": 18,
+            "delta": 0.0,
+            "delta_pp": 0.0,
+            "ci95": [
+              -0.166667,
+              0.166667
+            ],
+            "ci95_pp": [
+              -16.6667,
+              16.6667
+            ],
+            "p_boot": 1.0
+          },
+          "M1_B512_minus_RawTrunc_B512": {
+            "n": 0,
+            "delta": null,
+            "delta_pp": null,
+            "ci95": null,
+            "ci95_pp": null,
+            "p_boot": null
+          }
+        },
+        "holm_adjusted_p": {
+          "M1_B512_minus_dense_top5_C1": 0.9648,
+          "M1_B512_minus_M2_B512": 1.0,
+          "M1_B512_minus_M3_BGERerank_B512": 1.0,
+          "M1_B512_minus_M4_LLMLingua2_B512": 1.0
+        }
+      },
+      "family3": {
+        "m": 4,
+        "description": "Held-out answer-evidence recall contrasts vs M1_B512 across dense_top5,M2,M3,M4 (n=1390)",
+        "contrasts": {
+          "M1_B512_minus_dense_top5": {
+            "n": null,
+            "delta": null,
+            "note": "per-item heldout vector unavailable; see aggregate rates in rerank_llmlingua_metrics.json"
+          },
+          "M1_B512_minus_M2_B512": {
+            "n": null,
+            "delta": null,
+            "note": "per-item heldout vector unavailable; see aggregate rates in rerank_llmlingua_metrics.json"
+          },
+          "M1_B512_minus_M3_BGERerank_B512": {
+            "n": null,
+            "delta": null,
+            "note": "per-item heldout vector unavailable; see aggregate rates in rerank_llmlingua_metrics.json"
+          },
+          "M1_B512_minus_M4_LLMLingua2_B512": {
+            "n": null,
+            "delta": null,
+            "note": "per-item heldout vector unavailable; see aggregate rates in rerank_llmlingua_metrics.json"
+          }
+        },
+        "holm_adjusted_p": {},
+        "note": "heldout per-item recall vectors not fully materialized in cache for all arms; p-values computed where per-item vectors available"
+      },
+      "family4": {
+        "m": 4,
+        "m_effective": 3,
+        "description": "Full-275 Qwen (observed slug qwen/qwen3.8-27b) paired contrasts vs M1_B512; dense_top5 reported with both paired n=223 and ITT n=224. RawTrunc not run for Qwen (NA).",
+        "contrasts": {
+          "M1_B512_minus_C0": {
+            "paired": {
+              "n": 224,
+              "delta": -0.607143,
+              "delta_pp": -60.7143,
+              "ci95": [
+                -0.674107,
+                -0.535714
+              ],
+              "ci95_pp": [
+                -67.4107,
+                -53.5714
+              ],
+              "p_boot": 0.0001
+            },
+            "itt": {
+              "n": 224,
+              "delta": -0.607143,
+              "delta_pp": -60.7143,
+              "ci95": [
+                -0.678571,
+                -0.535714
+              ],
+              "ci95_pp": [
+                -67.8571,
+                -53.5714
+              ],
+              "p_boot": 0.0001
+            }
+          },
+          "M1_B512_minus_dense_top5_C1": {
+            "paired": {
+              "n": 223,
+              "delta": 0.017937,
+              "delta_pp": 1.7937,
+              "ci95": [
+                -0.013453,
+                0.049327
+              ],
+              "ci95_pp": [
+                -1.3453,
+                4.9327
+              ],
+              "p_boot": 0.315
+            },
+            "itt": {
+              "n": 224,
+              "delta": 0.013393,
+              "delta_pp": 1.3393,
+              "ci95": [
+                -0.017857,
+                0.044643
+              ],
+              "ci95_pp": [
+                -1.7857,
+                4.4643
+              ],
+              "p_boot": 0.5012
+            },
+            "note": "cd_0095 missing for qwen dense_top5; paired excludes it (n=223), ITT counts as failure (n=224)"
+          },
+          "M1_B512_minus_M2_B512": {
+            "paired": {
+              "n": 224,
+              "delta": -0.075893,
+              "delta_pp": -7.5893,
+              "ci95": [
+                -0.129464,
+                -0.022321
+              ],
+              "ci95_pp": [
+                -12.9464,
+                -2.2321
+              ],
+              "p_boot": 0.0082
+            },
+            "itt": {
+              "n": 224,
+              "delta": -0.075893,
+              "delta_pp": -7.5893,
+              "ci95": [
+                -0.129464,
+                -0.022321
+              ],
+              "ci95_pp": [
+                -12.9464,
+                -2.2321
+              ],
+              "p_boot": 0.006
+            }
+          },
+          "M1_B512_minus_RawTrunc_B512": {
+            "paired": null,
+            "itt": null,
+            "note": "RawTrunc_B512 not evaluated in Qwen full-split run; excluded from Holm (effective m=3)"
+          }
+        },
+        "holm_adjusted_p": {
+          "M1_B512_minus_C0": 0.0003,
+          "M1_B512_minus_M2_B512": 0.0164,
+          "M1_B512_minus_dense_top5_C1": 0.315
+        }
+      }
+    }
+  },
+  "sources": {
+    "qwen_full_275_metrics": "results/mdpi_revision/qwen_full_275_metrics.json",
+    "rerank_llmlingua_metrics": "results/mdpi_revision/rerank_llmlingua_metrics.json",
+    "second_language_summary": "results/mdpi_revision/second_language_summary.json",
+    "final_revision_analysis": "results/mdpi_revision/final_revision_analysis.json",
+    "human_audit_scored": "results/human_review/expanded_double_coded_audit_scored.json"
+  },
+  "models": {
+    "gemini_generator": "gemini-3.1-flash-lite",
+    "qwen_generator_observed": "qwen/qwen3.8-27b",
+    "judge": "gemini-2.5-flash-lite (frozen prompt SHA 8b1457fc...)"
+  },
+  "telugu_paired": {
+    "answerable_strict_M1_minus_dense_top5": {
+      "n": 85,
+      "delta": -0.023529,
+      "delta_pp": -2.3529,
+      "ci95": [
+        -0.082353,
+        0.035294
+      ],
+      "ci95_pp": [
+        -8.2353,
+        3.5294
+      ],
+      "p_boot": 0.5196
+    },
+    "unanswerable_abstention_M1_minus_dense_top5": {
+      "n": 15,
+      "delta": 0.0,
+      "delta_pp": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "p_boot": 1.0
+    }
+  },
+  "audit_summary": {
+    "n_rows": 80,
+    "n_complete": 80,
+    "n_pending": 0,
+    "pending_audit_ids": [],
+    "adjudication_rule": "Consensus = agreed label when coders match; disagreements adjudicated by third/manual resolution recorded in adjudication_rows (3 rows).",
+    "adjudication_n": 3,
+    "adjudication_rows": [
+      {
+        "audit_id": "E003",
+        "pool": "borderline",
+        "generator_model": "gemini-3.1-flash-lite",
+        "arm_id": "M4_LLMLingua2_B512",
+        "correctness_annotator_1": "yes",
+        "correctness_annotator_2": "yes",
+        "supported_annotator_1": "yes",
+        "supported_annotator_2": "no",
+        "judge_correct": "yes",
+        "judge_supported": "yes"
+      },
+      {
+        "audit_id": "E029",
+        "pool": "disagreement",
+        "generator_model": "gemini-3.1-flash-lite",
+        "arm_id": "dense_top5_C1",
+        "correctness_annotator_1": "no",
+        "correctness_annotator_2": "no",
+        "supported_annotator_1": "no",
+        "supported_annotator_2": "yes",
+        "judge_correct": "partly",
+        "judge_supported": "yes"
+      },
+      {
+        "audit_id": "E030",
+        "pool": "disagreement",
+        "generator_model": "gemini-3.1-flash-lite",
+        "arm_id": "M1_B512",
+        "correctness_annotator_1": "no",
+        "correctness_annotator_2": "no",
+        "supported_annotator_1": "no",
+        "supported_annotator_2": "yes",
+        "judge_correct": "partly",
+        "judge_supported": "yes"
+      }
+    ],
+    "blind_protocol": "Both coders blind to arm, generator model, and LLM judge outputs (per audit protocol/key design).",
+    "inter_annotator_agreement": {
+      "definition": "Exact-label agreement on the same annotation scale. Cohen's kappa uses 10,000 bootstrap resamples.",
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 20261110,
+      "correctness_all": {
+        "n": 80,
+        "agrees": 80,
+        "observed_agreement": 1.0,
+        "agreement_wilson95": [
+          0.954182,
+          1.0
+        ],
+        "cohen_kappa": 1.0,
+        "kappa_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "correctness_answered": {
+        "n": 79,
+        "agrees": 79,
+        "observed_agreement": 1.0,
+        "agreement_wilson95": [
+          0.953629,
+          1.0
+        ],
+        "cohen_kappa": 1.0,
+        "kappa_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "supported_all": {
+        "n": 80,
+        "agrees": 77,
+        "observed_agreement": 0.9625,
+        "agreement_wilson95": [
+          0.895453,
+          0.987165
+        ],
+        "cohen_kappa": 0.650655,
+        "kappa_bootstrap95": [
+          -0.012658,
+          1.0
+        ]
+      },
+      "supported_answered": {
+        "n": 79,
+        "agrees": 76,
+        "observed_agreement": 0.962025,
+        "agreement_wilson95": [
+          0.894199,
+          0.987002
+        ],
+        "cohen_kappa": 0.551985,
+        "kappa_bootstrap95": [
+          -0.020672,
+          1.0
+        ]
+      }
+    },
+    "judge_vs_consensus": {
+      "n_correctness": 80,
+      "n_supported": 76,
+      "correctness_exact": {
+        "metric": "judge_correctness_exact",
+        "n": 80,
+        "agrees": 66,
+        "accuracy": 0.825,
+        "wilson95": [
+          0.727425,
+          0.892794
+        ]
+      },
+      "correctness_strict_binary": {
+        "metric": "judge_correctness_strict_binary",
+        "n": 80,
+        "agrees": 74,
+        "accuracy": 0.925,
+        "wilson95": [
+          0.84588,
+          0.965175
+        ]
+      },
+      "correctness_lenient_binary": {
+        "metric": "judge_correctness_lenient_binary",
+        "n": 80,
+        "agrees": 71,
+        "accuracy": 0.8875,
+        "wilson95": [
+          0.799818,
+          0.939673
+        ]
+      },
+      "supported_exact": {
+        "metric": "judge_supported_exact",
+        "n": 76,
+        "agrees": 73,
+        "accuracy": 0.960526,
+        "wilson95": [
+          0.890252,
+          0.986485
+        ]
+      },
+      "supported_binary": {
+        "metric": "judge_supported_binary",
+        "n": 76,
+        "agrees": 74,
+        "accuracy": 0.973684,
+        "wilson95": [
+          0.909034,
+          0.992753
+        ]
+      },
+      "by_pool": {
+        "borderline": {
+          "n_correctness": 51,
+          "n_supported": 49,
+          "correctness_exact": {
+            "metric": "judge_correctness_exact",
+            "n": 51,
+            "agrees": 45,
+            "accuracy": 0.882353,
+            "wilson95": [
+              0.766192,
+              0.944949
+            ]
+          },
+          "correctness_strict_binary": {
+            "metric": "judge_correctness_strict_binary",
+            "n": 51,
+            "agrees": 46,
+            "accuracy": 0.901961,
+            "wilson95": [
+              0.790218,
+              0.957392
+            ]
+          },
+          "correctness_lenient_binary": {
+            "metric": "judge_correctness_lenient_binary",
+            "n": 51,
+            "agrees": 49,
+            "accuracy": 0.960784,
+            "wilson95": [
+              0.867837,
+              0.989179
+            ]
+          },
+          "supported_exact": {
+            "metric": "judge_supported_exact",
+            "n": 49,
+            "agrees": 48,
+            "accuracy": 0.979592,
+            "wilson95": [
+              0.893065,
+              0.996388
+            ]
+          },
+          "supported_binary": {
+            "metric": "judge_supported_binary",
+            "n": 49,
+            "agrees": 48,
+            "accuracy": 0.979592,
+            "wilson95": [
+              0.893065,
+              0.996388
+            ]
+          }
+        },
+        "calibration": {
+          "n_correctness": 20,
+          "n_supported": 20,
+          "correctness_exact": {
+            "metric": "judge_correctness_exact",
+            "n": 20,
+            "agrees": 19,
+            "accuracy": 0.95,
+            "wilson95": [
+              0.763869,
+              0.991119
+            ]
+          },
+          "correctness_strict_binary": {
+            "metric": "judge_correctness_strict_binary",
+            "n": 20,
+            "agrees": 20,
+            "accuracy": 1.0,
+            "wilson95": [
+              0.838875,
+              1.0
+            ]
+          },
+          "correctness_lenient_binary": {
+            "metric": "judge_correctness_lenient_binary",
+            "n": 20,
+            "agrees": 19,
+            "accuracy": 0.95,
+            "wilson95": [
+              0.763869,
+              0.991119
+            ]
+          },
+          "supported_exact": {
+            "metric": "judge_supported_exact",
+            "n": 20,
+            "agrees": 19,
+            "accuracy": 0.95,
+            "wilson95": [
+              0.763869,
+              0.991119
+            ]
+          },
+          "supported_binary": {
+            "metric": "judge_supported_binary",
+            "n": 20,
+            "agrees": 20,
+            "accuracy": 1.0,
+            "wilson95": [
+              0.838875,
+              1.0
+            ]
+          }
+        },
+        "disagreement": {
+          "n_correctness": 9,
+          "n_supported": 7,
+          "correctness_exact": {
+            "metric": "judge_correctness_exact",
+            "n": 9,
+            "agrees": 2,
+            "accuracy": 0.222222,
+            "wilson95": [
+              0.063225,
+              0.547411
+            ]
+          },
+          "correctness_strict_binary": {
+            "metric": "judge_correctness_strict_binary",
+            "n": 9,
+            "agrees": 8,
+            "accuracy": 0.888889,
+            "wilson95": [
+              0.565,
+              0.980109
+            ]
+          },
+          "correctness_lenient_binary": {
+            "metric": "judge_correctness_lenient_binary",
+            "n": 9,
+            "agrees": 3,
+            "accuracy": 0.333333,
+            "wilson95": [
+              0.120584,
+              0.645798
+            ]
+          },
+          "supported_exact": {
+            "metric": "judge_supported_exact",
+            "n": 7,
+            "agrees": 6,
+            "accuracy": 0.857143,
+            "wilson95": [
+              0.486872,
+              0.97432
+            ]
+          },
+          "supported_binary": {
+            "metric": "judge_supported_binary",
+            "n": 7,
+            "agrees": 6,
+            "accuracy": 0.857143,
+            "wilson95": [
+              0.486872,
+              0.97432
+            ]
+          }
+        }
+      },
+      "by_generator": {
+        "gemini-3.1-flash-lite": {
+          "n_correctness": 61,
+          "n_supported": 57,
+          "correctness_exact": {
+            "metric": "judge_correctness_exact",
+            "n": 61,
+            "agrees": 51,
+            "accuracy": 0.836066,
+            "wilson95": [
+              0.723872,
+              0.90844
+            ]
+          },
+          "correctness_strict_binary": {
+            "metric": "judge_correctness_strict_binary",
+            "n": 61,
+            "agrees": 57,
+            "accuracy": 0.934426,
+            "wilson95": [
+              0.843172,
+              0.974206
+            ]
+          },
+          "correctness_lenient_binary": {
+            "metric": "judge_correctness_lenient_binary",
+            "n": 61,
+            "agrees": 54,
+            "accuracy": 0.885246,
+            "wilson95": [
+              0.781557,
+              0.943288
+            ]
+          },
+          "supported_exact": {
+            "metric": "judge_supported_exact",
+            "n": 57,
+            "agrees": 56,
+            "accuracy": 0.982456,
+            "wilson95": [
+              0.907093,
+              0.996896
+            ]
+          },
+          "supported_binary": {
+            "metric": "judge_supported_binary",
+            "n": 57,
+            "agrees": 56,
+            "accuracy": 0.982456,
+            "wilson95": [
+              0.907093,
+              0.996896
+            ]
+          }
+        },
+        "qwen/qwen3.8-27b": {
+          "n_correctness": 19,
+          "n_supported": 19,
+          "correctness_exact": {
+            "metric": "judge_correctness_exact",
+            "n": 19,
+            "agrees": 15,
+            "accuracy": 0.789474,
+            "wilson95": [
+              0.566657,
+              0.914923
+            ]
+          },
+          "correctness_strict_binary": {
+            "metric": "judge_correctness_strict_binary",
+            "n": 19,
+            "agrees": 17,
+            "accuracy": 0.894737,
+            "wilson95": [
+              0.686059,
+              0.970641
+            ]
+          },
+          "correctness_lenient_binary": {
+            "metric": "judge_correctness_lenient_binary",
+            "n": 19,
+            "agrees": 17,
+            "accuracy": 0.894737,
+            "wilson95": [
+              0.686059,
+              0.970641
+            ]
+          },
+          "supported_exact": {
+            "metric": "judge_supported_exact",
+            "n": 19,
+            "agrees": 17,
+            "accuracy": 0.894737,
+            "wilson95": [
+              0.686059,
+              0.970641
+            ]
+          },
+          "supported_binary": {
+            "metric": "judge_supported_binary",
+            "n": 19,
+            "agrees": 18,
+            "accuracy": 0.947368,
+            "wilson95": [
+              0.753613,
+              0.990648
+            ]
+          }
+        }
+      },
+      "by_selection_stratum": {
+        "borderline": {
+          "n_correctness": 30,
+          "n_supported": 29,
+          "correctness_exact": {
+            "metric": "judge_correctness_exact",
+            "n": 30,
+            "agrees": 25,
+            "accuracy": 0.833333,
+            "wilson95": [
+              0.664356,
+              0.926635
+            ]
+          },
+          "correctness_strict_binary": {
+            "metric": "judge_correctness_strict_binary",
+            "n": 30,
+            "agrees": 26,
+            "accuracy": 0.866667,
+            "wilson95": [
+              0.703187,
+              0.946903
+            ]
+          },
+          "correctness_lenient_binary": {
+            "metric": "judge_correctness_lenient_binary",
+            "n": 30,
+            "agrees": 29,
+            "accuracy": 0.966667,
+            "wilson95": [
+              0.833296,
+              0.994091
+            ]
+          },
+          "supported_exact": {
+            "metric": "judge_supported_exact",
+            "n": 29,
+            "agrees": 29,
+            "accuracy": 1.0,
+            "wilson95": [
+              0.88303,
+              1.0
+            ]
+          },
+          "supported_binary": {
+            "metric": "judge_supported_binary",
+            "n": 29,
+            "agrees": 29,
+            "accuracy": 1.0,
+            "wilson95": [
+              0.88303,
+              1.0
+            ]
+          }
+        },
+        "calibration": {
+          "n_correctness": 20,
+          "n_supported": 20,
+          "correctness_exact": {
+            "metric": "judge_correctness_exact",
+            "n": 20,
+            "agrees": 19,
+            "accuracy": 0.95,
+            "wilson95": [
+              0.763869,
+              0.991119
+            ]
+          },
+          "correctness_strict_binary": {
+            "metric": "judge_correctness_strict_binary",
+            "n": 20,
+            "agrees": 20,
+            "accuracy": 1.0,
+            "wilson95": [
+              0.838875,
+              1.0
+            ]
+          },
+          "correctness_lenient_binary": {
+            "metric": "judge_correctness_lenient_binary",
+            "n": 20,
+            "agrees": 19,
+            "accuracy": 0.95,
+            "wilson95": [
+              0.763869,
+              0.991119
+            ]
+          },
+          "supported_exact": {
+            "metric": "judge_supported_exact",
+            "n": 20,
+            "agrees": 19,
+            "accuracy": 0.95,
+            "wilson95": [
+              0.763869,
+              0.991119
+            ]
+          },
+          "supported_binary": {
+            "metric": "judge_supported_binary",
+            "n": 20,
+            "agrees": 20,
+            "accuracy": 1.0,
+            "wilson95": [
+              0.838875,
+              1.0
+            ]
+          }
+        },
+        "disagreement": {
+          "n_correctness": 9,
+          "n_supported": 7,
+          "correctness_exact": {
+            "metric": "judge_correctness_exact",
+            "n": 9,
+            "agrees": 2,
+            "accuracy": 0.222222,
+            "wilson95": [
+              0.063225,
+              0.547411
+            ]
+          },
+          "correctness_strict_binary": {
+            "metric": "judge_correctness_strict_binary",
+            "n": 9,
+            "agrees": 8,
+            "accuracy": 0.888889,
+            "wilson95": [
+              0.565,
+              0.980109
+            ]
+          },
+          "correctness_lenient_binary": {
+            "metric": "judge_correctness_lenient_binary",
+            "n": 9,
+            "agrees": 3,
+            "accuracy": 0.333333,
+            "wilson95": [
+              0.120584,
+              0.645798
+            ]
+          },
+          "supported_exact": {
+            "metric": "judge_supported_exact",
+            "n": 7,
+            "agrees": 6,
+            "accuracy": 0.857143,
+            "wilson95": [
+              0.486872,
+              0.97432
+            ]
+          },
+          "supported_binary": {
+            "metric": "judge_supported_binary",
+            "n": 7,
+            "agrees": 6,
+            "accuracy": 0.857143,
+            "wilson95": [
+              0.486872,
+              0.97432
+            ]
+          }
+        },
+        "shortfall_fill": {
+          "n_correctness": 21,
+          "n_supported": 20,
+          "correctness_exact": {
+            "metric": "judge_correctness_exact",
+            "n": 21,
+            "agrees": 20,
+            "accuracy": 0.952381,
+            "wilson95": [
+              0.773306,
+              0.991544
+            ]
+          },
+          "correctness_strict_binary": {
+            "metric": "judge_correctness_strict_binary",
+            "n": 21,
+            "agrees": 20,
+            "accuracy": 0.952381,
+            "wilson95": [
+              0.773306,
+              0.991544
+            ]
+          },
+          "correctness_lenient_binary": {
+            "metric": "judge_correctness_lenient_binary",
+            "n": 21,
+            "agrees": 20,
+            "accuracy": 0.952381,
+            "wilson95": [
+              0.773306,
+              0.991544
+            ]
+          },
+          "supported_exact": {
+            "metric": "judge_supported_exact",
+            "n": 20,
+            "agrees": 19,
+            "accuracy": 0.95,
+            "wilson95": [
+              0.763869,
+              0.991119
+            ]
+          },
+          "supported_binary": {
+            "metric": "judge_supported_binary",
+            "n": 20,
+            "agrees": 19,
+            "accuracy": 0.95,
+            "wilson95": [
+              0.763869,
+              0.991119
+            ]
+          }
+        }
+      }
+    },
+    "unsupported_detection": {
+      "eligible_n": 76,
+      "human_unsupported_n": 2,
+      "human_supported_n": 74,
+      "judge_flagged_n": 1,
+      "judge_not_flagged_n": 75,
+      "sensitivity": {
+        "n": 2,
+        "successes": 0,
+        "rate": 0.0,
+        "cp95": [
+          0.0,
+          0.841886
+        ]
+      },
+      "miss_rate": {
+        "n": 2,
+        "successes": 2,
+        "rate": 1.0,
+        "cp95": [
+          0.158114,
+          1.0
+        ]
+      },
+      "specificity": {
+        "n": 74,
+        "successes": 73,
+        "rate": 0.986486,
+        "cp95": [
+          0.926993,
+          0.999658
+        ]
+      },
+      "false_positive_rate": {
+        "n": 74,
+        "successes": 1,
+        "rate": 0.013514,
+        "cp95": [
+          0.000342,
+          0.073007
+        ]
+      },
+      "ppv": {
+        "n": 1,
+        "successes": 0,
+        "rate": 0.0,
+        "cp95": [
+          0.0,
+          0.975
+        ]
+      },
+      "npv": {
+        "n": 75,
+        "successes": 73,
+        "rate": 0.973333,
+        "cp95": [
+          0.906968,
+          0.996754
+        ]
+      },
+      "confusion": {
+        "human_unsupported": {
+          "judge_flagged": 0,
+          "judge_not_flagged": 2
+        },
+        "human_supported": {
+          "judge_flagged": 1,
+          "judge_not_flagged": 73
+        }
+      },
+      "primary_scale": "lenient",
+      "definition": "Eligible rows have context, a non-abstained correctness consensus, a supported consensus in {yes, partly, no}, and a judge supported label in {yes, partly, no}. Unsupported means consensus supported in {no, partly}; judge flagged means judge supported in {no, partly}.",
+      "strict_definition": "Strict scale restricts both human and judge labels to {yes, no}; unsupported means human supported no and judge flagged means judge supported no.",
+      "strict": {
+        "eligible_n": 54,
+        "human_unsupported_n": 2,
+        "human_supported_n": 52,
+        "judge_flagged_n": 0,
+        "judge_not_flagged_n": 54,
+        "sensitivity": {
+          "n": 2,
+          "successes": 0,
+          "rate": 0.0,
+          "cp95": [
+            0.0,
+            0.841886
+          ]
+        },
+        "miss_rate": {
+          "n": 2,
+          "successes": 2,
+          "rate": 1.0,
+          "cp95": [
+            0.158114,
+            1.0
+          ]
+        },
+        "specificity": {
+          "n": 52,
+          "successes": 52,
+          "rate": 1.0,
+          "cp95": [
+            0.931518,
+            1.0
+          ]
+        },
+        "false_positive_rate": {
+          "n": 52,
+          "successes": 0,
+          "rate": 0.0,
+          "cp95": [
+            0.0,
+            0.068482
+          ]
+        },
+        "ppv": {
+          "n": 0,
+          "successes": 0,
+          "rate": null,
+          "cp95": null
+        },
+        "npv": {
+          "n": 54,
+          "successes": 52,
+          "rate": 0.962963,
+          "cp95": [
+            0.872528,
+            0.995483
+          ]
+        },
+        "confusion": {
+          "human_unsupported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 2
+          },
+          "human_supported": {
+            "judge_flagged": 0,
+            "judge_not_flagged": 52
+          }
+        }
+      },
+      "by_pool": {
+        "borderline": {
+          "eligible_n": 49,
+          "human_unsupported_n": 1,
+          "human_supported_n": 48,
+          "judge_flagged_n": 0,
+          "judge_not_flagged_n": 49,
+          "sensitivity": {
+            "n": 1,
+            "successes": 0,
+            "rate": 0.0,
+            "cp95": [
+              0.0,
+              0.975
+            ]
+          },
+          "miss_rate": {
+            "n": 1,
+            "successes": 1,
+            "rate": 1.0,
+            "cp95": [
+              0.025,
+              1.0
+            ]
+          },
+          "specificity": {
+            "n": 48,
+            "successes": 48,
+            "rate": 1.0,
+            "cp95": [
+              0.926027,
+              1.0
+            ]
+          },
+          "false_positive_rate": {
+            "n": 48,
+            "successes": 0,
+            "rate": 0.0,
+            "cp95": [
+              0.0,
+              0.073973
+            ]
+          },
+          "ppv": {
+            "n": 0,
+            "successes": 0,
+            "rate": null,
+            "cp95": null
+          },
+          "npv": {
+            "n": 49,
+            "successes": 48,
+            "rate": 0.979592,
+            "cp95": [
+              0.891458,
+              0.999483
+            ]
+          },
+          "confusion": {
+            "human_unsupported": {
+              "judge_flagged": 0,
+              "judge_not_flagged": 1
+            },
+            "human_supported": {
+              "judge_flagged": 0,
+              "judge_not_flagged": 48
+            }
+          }
+        },
+        "calibration": {
+          "eligible_n": 20,
+          "human_unsupported_n": 0,
+          "human_supported_n": 20,
+          "judge_flagged_n": 1,
+          "judge_not_flagged_n": 19,
+          "sensitivity": {
+            "n": 0,
+            "successes": 0,
+            "rate": null,
+            "cp95": null
+          },
+          "miss_rate": {
+            "n": 0,
+            "successes": 0,
+            "rate": null,
+            "cp95": null
+          },
+          "specificity": {
+            "n": 20,
+            "successes": 19,
+            "rate": 0.95,
+            "cp95": [
+              0.751267,
+              0.998735
+            ]
+          },
+          "false_positive_rate": {
+            "n": 20,
+            "successes": 1,
+            "rate": 0.05,
+            "cp95": [
+              0.001265,
+              0.248733
+            ]
+          },
+          "ppv": {
+            "n": 1,
+            "successes": 0,
+            "rate": 0.0,
+            "cp95": [
+              0.0,
+              0.975
+            ]
+          },
+          "npv": {
+            "n": 19,
+            "successes": 19,
+            "rate": 1.0,
+            "cp95": [
+              0.823533,
+              1.0
+            ]
+          },
+          "confusion": {
+            "human_unsupported": {
+              "judge_flagged": 0,
+              "judge_not_flagged": 0
+            },
+            "human_supported": {
+              "judge_flagged": 1,
+              "judge_not_flagged": 19
+            }
+          }
+        },
+        "disagreement": {
+          "eligible_n": 7,
+          "human_unsupported_n": 1,
+          "human_supported_n": 6,
+          "judge_flagged_n": 0,
+          "judge_not_flagged_n": 7,
+          "sensitivity": {
+            "n": 1,
+            "successes": 0,
+            "rate": 0.0,
+            "cp95": [
+              0.0,
+              0.975
+            ]
+          },
+          "miss_rate": {
+            "n": 1,
+            "successes": 1,
+            "rate": 1.0,
+            "cp95": [
+              0.025,
+              1.0
+            ]
+          },
+          "specificity": {
+            "n": 6,
+            "successes": 6,
+            "rate": 1.0,
+            "cp95": [
+              0.540742,
+              1.0
+            ]
+          },
+          "false_positive_rate": {
+            "n": 6,
+            "successes": 0,
+            "rate": 0.0,
+            "cp95": [
+              0.0,
+              0.459258
+            ]
+          },
+          "ppv": {
+            "n": 0,
+            "successes": 0,
+            "rate": null,
+            "cp95": null
+          },
+          "npv": {
+            "n": 7,
+            "successes": 6,
+            "rate": 0.857143,
+            "cp95": [
+              0.421277,
+              0.99639
+            ]
+          },
+          "confusion": {
+            "human_unsupported": {
+              "judge_flagged": 0,
+              "judge_not_flagged": 1
+            },
+            "human_supported": {
+              "judge_flagged": 0,
+              "judge_not_flagged": 6
+            }
+          }
+        }
+      },
+      "strict_by_pool": {
+        "borderline": {
+          "eligible_n": 34,
+          "human_unsupported_n": 1,
+          "human_supported_n": 33,
+          "judge_flagged_n": 0,
+          "judge_not_flagged_n": 34,
+          "sensitivity": {
+            "n": 1,
+            "successes": 0,
+            "rate": 0.0,
+            "cp95": [
+              0.0,
+              0.975
+            ]
+          },
+          "miss_rate": {
+            "n": 1,
+            "successes": 1,
+            "rate": 1.0,
+            "cp95": [
+              0.025,
+              1.0
+            ]
+          },
+          "specificity": {
+            "n": 33,
+            "successes": 33,
+            "rate": 1.0,
+            "cp95": [
+              0.894237,
+              1.0
+            ]
+          },
+          "false_positive_rate": {
+            "n": 33,
+            "successes": 0,
+            "rate": 0.0,
+            "cp95": [
+              0.0,
+              0.105763
+            ]
+          },
+          "ppv": {
+            "n": 0,
+            "successes": 0,
+            "rate": null,
+            "cp95": null
+          },
+          "npv": {
+            "n": 34,
+            "successes": 33,
+            "rate": 0.970588,
+            "cp95": [
+              0.846732,
+              0.999256
+            ]
+          },
+          "confusion": {
+            "human_unsupported": {
+              "judge_flagged": 0,
+              "judge_not_flagged": 1
+            },
+            "human_supported": {
+              "judge_flagged": 0,
+              "judge_not_flagged": 33
+            }
+          }
+        },
+        "calibration": {
+          "eligible_n": 17,
+          "human_unsupported_n": 0,
+          "human_supported_n": 17,
+          "judge_flagged_n": 0,
+          "judge_not_flagged_n": 17,
+          "sensitivity": {
+            "n": 0,
+            "successes": 0,
+            "rate": null,
+            "cp95": null
+          },
+          "miss_rate": {
+            "n": 0,
+            "successes": 0,
+            "rate": null,
+            "cp95": null
+          },
+          "specificity": {
+            "n": 17,
+            "successes": 17,
+            "rate": 1.0,
+            "cp95": [
+              0.804936,
+              1.0
+            ]
+          },
+          "false_positive_rate": {
+            "n": 17,
+            "successes": 0,
+            "rate": 0.0,
+            "cp95": [
+              0.0,
+              0.195064
+            ]
+          },
+          "ppv": {
+            "n": 0,
+            "successes": 0,
+            "rate": null,
+            "cp95": null
+          },
+          "npv": {
+            "n": 17,
+            "successes": 17,
+            "rate": 1.0,
+            "cp95": [
+              0.804936,
+              1.0
+            ]
+          },
+          "confusion": {
+            "human_unsupported": {
+              "judge_flagged": 0,
+              "judge_not_flagged": 0
+            },
+            "human_supported": {
+              "judge_flagged": 0,
+              "judge_not_flagged": 17
+            }
+          }
+        },
+        "disagreement": {
+          "eligible_n": 3,
+          "human_unsupported_n": 1,
+          "human_supported_n": 2,
+          "judge_flagged_n": 0,
+          "judge_not_flagged_n": 3,
+          "sensitivity": {
+            "n": 1,
+            "successes": 0,
+            "rate": 0.0,
+            "cp95": [
+              0.0,
+              0.975
+            ]
+          },
+          "miss_rate": {
+            "n": 1,
+            "successes": 1,
+            "rate": 1.0,
+            "cp95": [
+              0.025,
+              1.0
+            ]
+          },
+          "specificity": {
+            "n": 2,
+            "successes": 2,
+            "rate": 1.0,
+            "cp95": [
+              0.158114,
+              1.0
+            ]
+          },
+          "false_positive_rate": {
+            "n": 2,
+            "successes": 0,
+            "rate": 0.0,
+            "cp95": [
+              0.0,
+              0.841886
+            ]
+          },
+          "ppv": {
+            "n": 0,
+            "successes": 0,
+            "rate": null,
+            "cp95": null
+          },
+          "npv": {
+            "n": 3,
+            "successes": 2,
+            "rate": 0.666667,
+            "cp95": [
+              0.094299,
+              0.991596
+            ]
+          },
+          "confusion": {
+            "human_unsupported": {
+              "judge_flagged": 0,
+              "judge_not_flagged": 1
+            },
+            "human_supported": {
+              "judge_flagged": 0,
+              "judge_not_flagged": 2
+            }
+          }
+        }
+      },
+      "by_generator": {
+        "gemini-3.1-flash-lite": {
+          "eligible_n": 57,
+          "human_unsupported_n": 1,
+          "human_supported_n": 56,
+          "judge_flagged_n": 0,
+          "judge_not_flagged_n": 57,
+          "sensitivity": {
+            "n": 1,
+            "successes": 0,
+            "rate": 0.0,
+            "cp95": [
+              0.0,
+              0.975
+            ]
+          },
+          "miss_rate": {
+            "n": 1,
+            "successes": 1,
+            "rate": 1.0,
+            "cp95": [
+              0.025,
+              1.0
+            ]
+          },
+          "specificity": {
+            "n": 56,
+            "successes": 56,
+            "rate": 1.0,
+            "cp95": [
+              0.93625,
+              1.0
+            ]
+          },
+          "false_positive_rate": {
+            "n": 56,
+            "successes": 0,
+            "rate": 0.0,
+            "cp95": [
+              0.0,
+              0.06375
+            ]
+          },
+          "ppv": {
+            "n": 0,
+            "successes": 0,
+            "rate": null,
+            "cp95": null
+          },
+          "npv": {
+            "n": 57,
+            "successes": 56,
+            "rate": 0.982456,
+            "cp95": [
+              0.906083,
+              0.999556
+            ]
+          },
+          "confusion": {
+            "human_unsupported": {
+              "judge_flagged": 0,
+              "judge_not_flagged": 1
+            },
+            "human_supported": {
+              "judge_flagged": 0,
+              "judge_not_flagged": 56
+            }
+          }
+        },
+        "qwen/qwen3.8-27b": {
+          "eligible_n": 19,
+          "human_unsupported_n": 1,
+          "human_supported_n": 18,
+          "judge_flagged_n": 1,
+          "judge_not_flagged_n": 18,
+          "sensitivity": {
+            "n": 1,
+            "successes": 0,
+            "rate": 0.0,
+            "cp95": [
+              0.0,
+              0.975
+            ]
+          },
+          "miss_rate": {
+            "n": 1,
+            "successes": 1,
+            "rate": 1.0,
+            "cp95": [
+              0.025,
+              1.0
+            ]
+          },
+          "specificity": {
+            "n": 18,
+            "successes": 17,
+            "rate": 0.944444,
+            "cp95": [
+              0.727056,
+              0.998594
+            ]
+          },
+          "false_positive_rate": {
+            "n": 18,
+            "successes": 1,
+            "rate": 0.055556,
+            "cp95": [
+              0.001406,
+              0.272944
+            ]
+          },
+          "ppv": {
+            "n": 1,
+            "successes": 0,
+            "rate": 0.0,
+            "cp95": [
+              0.0,
+              0.975
+            ]
+          },
+          "npv": {
+            "n": 18,
+            "successes": 17,
+            "rate": 0.944444,
+            "cp95": [
+              0.727056,
+              0.998594
+            ]
+          },
+          "confusion": {
+            "human_unsupported": {
+              "judge_flagged": 0,
+              "judge_not_flagged": 1
+            },
+            "human_supported": {
+              "judge_flagged": 1,
+              "judge_not_flagged": 17
+            }
+          }
+        }
+      },
+      "strict_by_generator": {
+        "gemini-3.1-flash-lite": {
+          "eligible_n": 40,
+          "human_unsupported_n": 1,
+          "human_supported_n": 39,
+          "judge_flagged_n": 0,
+          "judge_not_flagged_n": 40,
+          "sensitivity": {
+            "n": 1,
+            "successes": 0,
+            "rate": 0.0,
+            "cp95": [
+              0.0,
+              0.975
+            ]
+          },
+          "miss_rate": {
+            "n": 1,
+            "successes": 1,
+            "rate": 1.0,
+            "cp95": [
+              0.025,
+              1.0
+            ]
+          },
+          "specificity": {
+            "n": 39,
+            "successes": 39,
+            "rate": 1.0,
+            "cp95": [
+              0.909749,
+              1.0
+            ]
+          },
+          "false_positive_rate": {
+            "n": 39,
+            "successes": 0,
+            "rate": 0.0,
+            "cp95": [
+              0.0,
+              0.090251
+            ]
+          },
+          "ppv": {
+            "n": 0,
+            "successes": 0,
+            "rate": null,
+            "cp95": null
+          },
+          "npv": {
+            "n": 40,
+            "successes": 39,
+            "rate": 0.975,
+            "cp95": [
+              0.868414,
+              0.999367
+            ]
+          },
+          "confusion": {
+            "human_unsupported": {
+              "judge_flagged": 0,
+              "judge_not_flagged": 1
+            },
+            "human_supported": {
+              "judge_flagged": 0,
+              "judge_not_flagged": 39
+            }
+          }
+        },
+        "qwen/qwen3.8-27b": {
+          "eligible_n": 14,
+          "human_unsupported_n": 1,
+          "human_supported_n": 13,
+          "judge_flagged_n": 0,
+          "judge_not_flagged_n": 14,
+          "sensitivity": {
+            "n": 1,
+            "successes": 0,
+            "rate": 0.0,
+            "cp95": [
+              0.0,
+              0.975
+            ]
+          },
+          "miss_rate": {
+            "n": 1,
+            "successes": 1,
+            "rate": 1.0,
+            "cp95": [
+              0.025,
+              1.0
+            ]
+          },
+          "specificity": {
+            "n": 13,
+            "successes": 13,
+            "rate": 1.0,
+            "cp95": [
+              0.752947,
+              1.0
+            ]
+          },
+          "false_positive_rate": {
+            "n": 13,
+            "successes": 0,
+            "rate": 0.0,
+            "cp95": [
+              0.0,
+              0.247053
+            ]
+          },
+          "ppv": {
+            "n": 0,
+            "successes": 0,
+            "rate": null,
+            "cp95": null
+          },
+          "npv": {
+            "n": 14,
+            "successes": 13,
+            "rate": 0.928571,
+            "cp95": [
+              0.661316,
+              0.998193
+            ]
+          },
+          "confusion": {
+            "human_unsupported": {
+              "judge_flagged": 0,
+              "judge_not_flagged": 1
+            },
+            "human_supported": {
+              "judge_flagged": 0,
+              "judge_not_flagged": 13
+            }
+          }
+        }
+      },
+      "excluded": {
+        "no_context_n": 0,
+        "abstained_n": 1,
+        "supported_na_n": 1,
+        "supported_partly_n": 0,
+        "missing_judge_supported_n": 0
+      }
+    }
+  },
+  "table1_rows": [
+    {
+      "arm": "C0",
+      "label": "C0 (no context)",
+      "n_ans": 224,
+      "n_unans": 51,
+      "strict": {
+        "k": 106,
+        "n": 224,
+        "rate": 0.473214,
+        "wilson95": [
+          0.408834,
+          0.538498
+        ]
+      },
+      "lenient": {
+        "k": 120,
+        "n": 224,
+        "rate": 0.535714,
+        "wilson95": [
+          0.470352,
+          0.599873
+        ]
+      },
+      "abstention": {
+        "k": 2,
+        "n": 51,
+        "rate": 0.039216,
+        "wilson95": [
+          0.010821,
+          0.132163
+        ]
+      },
+      "hallucination": {
+        "k": 49,
+        "n": 51,
+        "rate": 0.9607843137254902
+      },
+      "mean_prompt_tokens": 51.6,
+      "mean_context_tokens": null,
+      "overhead": "0 ms",
+      "cost_per_1k_usd": 0.011932,
+      "mean_output_tokens": 16.93
+    },
+    {
+      "arm": "dense_top5_C1",
+      "label": "dense_top5",
+      "n_ans": 224,
+      "n_unans": 51,
+      "strict": {
+        "k": 181,
+        "n": 224,
+        "rate": 0.808036,
+        "wilson95": [
+          0.75144,
+          0.854245
+        ]
+      },
+      "lenient": {
+        "k": 188,
+        "n": 224,
+        "rate": 0.839286,
+        "wilson95": [
+          0.785535,
+          0.881596
+        ]
+      },
+      "abstention": {
+        "k": 34,
+        "n": 51,
+        "rate": 0.666667,
+        "wilson95": [
+          0.529684,
+          0.780301
+        ]
+      },
+      "hallucination": {
+        "k": 17,
+        "n": 51,
+        "rate": 0.3333333333333333
+      },
+      "mean_prompt_tokens": 852.93,
+      "mean_context_tokens": 1105.04,
+      "overhead": "0 ms",
+      "cost_per_1k_usd": 0.088333,
+      "mean_output_tokens": 7.6
+    },
+    {
+      "arm": "M1_B512",
+      "label": "M1 (Recursive rank-order)",
+      "n_ans": 224,
+      "n_unans": 51,
+      "strict": {
+        "k": 181,
+        "n": 224,
+        "rate": 0.808036,
+        "wilson95": [
+          0.75144,
+          0.854245
+        ]
+      },
+      "lenient": {
+        "k": 188,
+        "n": 224,
+        "rate": 0.839286,
+        "wilson95": [
+          0.785535,
+          0.881596
+        ]
+      },
+      "abstention": {
+        "k": 39,
+        "n": 51,
+        "rate": 0.764706,
+        "wilson95": [
+          0.632378,
+          0.859951
+        ]
+      },
+      "hallucination": {
+        "k": 12,
+        "n": 51,
+        "rate": 0.23529411764705882
+      },
+      "mean_prompt_tokens": 428.16,
+      "mean_context_tokens": 509.9,
+      "overhead": "~0 ms (tokenizer-only)",
+      "cost_per_1k_usd": 0.046079,
+      "mean_output_tokens": 8.16
+    },
+    {
+      "arm": "RawTrunc_B512",
+      "label": "RawTrunc_B512",
+      "n_ans": 224,
+      "n_unans": 0,
+      "strict": {
+        "k": 180,
+        "n": 224,
+        "rate": 0.8035714285714286,
+        "wilson95": [
+          0.746612,
+          0.850294
+        ]
+      },
+      "lenient": {
+        "k": 187,
+        "n": 224,
+        "rate": 0.8348214285714286,
+        "wilson95": [
+          0.780629,
+          0.877723
+        ]
+      },
+      "abstention": {
+        "k": 0,
+        "n": 0,
+        "rate": null
+      },
+      "hallucination": null,
+      "mean_prompt_tokens": 418.42,
+      "mean_context_tokens": 496.5,
+      "overhead": "~0 ms (string truncation)",
+      "cost_per_1k_usd": 0.045192,
+      "mean_output_tokens": 8.38
+    },
+    {
+      "arm": "M2_B512",
+      "label": "M2 (Semantic/sentence)",
+      "n_ans": 224,
+      "n_unans": 51,
+      "strict": {
+        "k": 167,
+        "n": 224,
+        "rate": 0.745536,
+        "wilson95": [
+          0.684689,
+          0.798103
+        ]
+      },
+      "lenient": {
+        "k": 174,
+        "n": 224,
+        "rate": 0.776786,
+        "wilson95": [
+          0.71785,
+          0.826388
+        ]
+      },
+      "abstention": {
+        "k": 33,
+        "n": 51,
+        "rate": 0.647059,
+        "wilson95": [
+          0.509861,
+          0.763655
+        ]
+      },
+      "hallucination": {
+        "k": 18,
+        "n": 51,
+        "rate": 0.35294117647058826
+      },
+      "mean_prompt_tokens": 426.73,
+      "mean_context_tokens": 503.88,
+      "overhead": "sentence-selection (not ms-logged)",
+      "cost_per_1k_usd": 0.045795,
+      "mean_output_tokens": 7.81
+    },
+    {
+      "arm": "M3_BGERerank_B512",
+      "label": "M3 (BGE-Reranker-v2-m3)",
+      "n_ans": 224,
+      "n_unans": 51,
+      "strict": {
+        "k": 184,
+        "n": 224,
+        "rate": 0.821429,
+        "wilson95": [
+          0.765984,
+          0.866034
+        ]
+      },
+      "lenient": {
+        "k": 192,
+        "n": 224,
+        "rate": 0.857143,
+        "wilson95": [
+          0.805287,
+          0.896956
+        ]
+      },
+      "abstention": {
+        "k": 32,
+        "n": 51,
+        "rate": 0.627451,
+        "wilson95": [
+          0.490252,
+          0.746795
+        ]
+      },
+      "hallucination": {
+        "k": 19,
+        "n": 51,
+        "rate": 0.37254901960784315
+      },
+      "mean_prompt_tokens": 427.4,
+      "mean_context_tokens": 510.28,
+      "overhead": "cross-encoder rerank (model overhead > M1)",
+      "cost_per_1k_usd": 0.046007,
+      "mean_output_tokens": 8.17
+    },
+    {
+      "arm": "M4_LLMLingua2_B512",
+      "label": "M4 (LLMLingua-2)",
+      "n_ans": 224,
+      "n_unans": 51,
+      "strict": {
+        "k": 137,
+        "n": 224,
+        "rate": 0.611607,
+        "wilson95": [
+          0.546412,
+          0.673039
+        ]
+      },
+      "lenient": {
+        "k": 149,
+        "n": 224,
+        "rate": 0.665179,
+        "wilson95": [
+          0.601052,
+          0.723735
+        ]
+      },
+      "abstention": {
+        "k": 36,
+        "n": 51,
+        "rate": 0.705882,
+        "wilson95": [
+          0.570009,
+          0.812913
+        ]
+      },
+      "hallucination": {
+        "k": 15,
+        "n": 51,
+        "rate": 0.29411764705882354
+      },
+      "mean_prompt_tokens": 410.77,
+      "mean_context_tokens": 498.99,
+      "overhead": "LLMLingua-2 compression (model overhead >> M1)",
+      "cost_per_1k_usd": 0.044044,
+      "mean_output_tokens": 7.42
+    }
+  ]
+}

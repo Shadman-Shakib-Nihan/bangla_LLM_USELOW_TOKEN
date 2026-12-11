@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-09T19:45:20.357122+00:00",
-  "started_at_utc": "2026-12-09T19:45:02.734533+00:00",
+  "generated_at_utc": "2026-12-11T13:43:35.696620+00:00",
+  "started_at_utc": "2026-12-11T13:43:23.508643+00:00",
   "status": "running",
   "config": {
     "language": "Telugu (te)",
@@ -248,7 +248,7 @@
     "candidate_pool_size": 97,
     "unique_passages": 97,
     "query_count": 100,
-    "elapsed_seconds": 4.025,
+    "elapsed_seconds": 2.342,
     "device": "mps"
   },
   "fertility": {

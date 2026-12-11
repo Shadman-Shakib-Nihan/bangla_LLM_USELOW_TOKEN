@@ -149,7 +149,24 @@ def main() -> int:
             return 0
 
         now = utc_now()
-        target = now if args.once else next_reset(now)
+        forced = state.get("force_next_attempt_utc")
+        if forced:
+            try:
+                forced_dt = datetime.fromisoformat(forced)
+            except Exception:
+                forced_dt = None
+        else:
+            forced_dt = None
+        if args.once:
+            target = now
+        elif forced_dt is not None and forced_dt <= now:
+            state["force_next_attempt_utc"] = None
+            save_state(state)
+            target = now
+        elif forced_dt is not None:
+            target = forced_dt
+        else:
+            target = next_reset(now)
         if now < target:
             remaining = (target - now).total_seconds()
             state["next_attempt_utc"] = iso(target)
@@ -160,6 +177,11 @@ def main() -> int:
                 flush=True,
             )
             time.sleep(min(300.0, max(1.0, remaining)))
+            # After sleeping past target, run immediately instead of recomputing
+            # next_reset() to tomorrow.
+            if utc_now() >= target:
+                state["force_next_attempt_utc"] = iso(target)
+                save_state(state)
             continue
 
         state["attempts"] = int(state.get("attempts") or 0) + 1
@@ -192,7 +214,9 @@ def main() -> int:
             return 0
 
         if "Gemini API HTTP 429" in str(state.get("last_quota_stop") or ""):
-            state["next_attempt_utc"] = iso(next_reset(utc_now()))
+            target = next_reset(utc_now())
+            state["force_next_attempt_utc"] = None
+            state["next_attempt_utc"] = iso(target)
             save_state(state)
             print(
                 "[supervisor] quota still blocked; waiting for next reset "
@@ -202,6 +226,7 @@ def main() -> int:
             continue
 
         target = utc_now() + timedelta(minutes=TRANSIENT_RETRY_MINUTES)
+        state["force_next_attempt_utc"] = iso(target)
         state["next_attempt_utc"] = iso(target)
         save_state(state)
         print(f"[supervisor] retrying at {state['next_attempt_utc']}", flush=True)

@@ -1,12 +1,14 @@
 {
   "created_at_utc": "2026-12-09T16:37:18.927507+00:00",
-  "updated_at_utc": "2026-12-10T04:37:32.059103+00:00",
-  "attempts": 6,
-  "last_attempt_utc": "2026-12-10T04:37:32.059101+00:00",
+  "updated_at_utc": "2026-12-11T11:20:30.030662+00:00",
+  "attempts": 10,
+  "last_attempt_utc": "2026-12-11T11:20:04.233803+00:00",
   "last_attempt_result": "incomplete",
-  "last_quota_message": "Gemini API HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
-  "next_attempt_utc": "2026-12-10T04:37:31.997710+00:00",
-  "force_next_attempt_utc": null,
+  "last_quota_message": null,
+  "next_attempt_utc": "2026-12-11T11:50:30.030321+00:00",
+  "force_next_attempt_utc": "2026-12-11T11:50:30.030321+00:00",
   "frozen_prompt_sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607",
-  "complete": false
+  "complete": false,
+  "force_mode": null,
+  "pending_groq_reset_utc": "2026-12-12T00:05:00+00:00"
 }

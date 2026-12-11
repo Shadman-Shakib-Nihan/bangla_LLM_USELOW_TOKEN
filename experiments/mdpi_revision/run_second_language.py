@@ -1119,6 +1119,12 @@ def build_plan(
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--plan-only", action="store_true")
+    parser.add_argument(
+        "--confirm-run",
+        action="store_true",
+        help="Accepted for compatibility; APIs run unless --plan-only is set.",
+    )
+    parser.add_argument("--max-row-attempts", type=int, default=MAX_ROW_ATTEMPTS)
     parser.add_argument("--limit", type=int, default=0)
     parser.add_argument("--answerable", type=int, default=85)
     parser.add_argument("--unanswerable", type=int, default=15)
@@ -1266,6 +1272,7 @@ def main() -> int:
                         existing=generations,
                         path=GENERATION_PATH,
                         seed=generation_caller.seed,
+                        max_attempts=args.max_row_attempts,
                     )
                     last_call_at = time.monotonic()
                 if generation is None or generation.get("status") != "ok":
@@ -1291,6 +1298,7 @@ def main() -> int:
                     template_hash=judge_hash,
                     schema=schema,
                     seed=judge_caller.seed,
+                    max_attempts=args.max_row_attempts,
                 )
                 last_call_at = time.monotonic()
             if item_index % 10 == 0:

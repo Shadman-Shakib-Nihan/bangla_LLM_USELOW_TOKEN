@@ -1,0 +1,295 @@
+[
+  {
+    "arm": "C0",
+    "label": "C0 (no context)",
+    "n_ans": 224,
+    "n_unans": 51,
+    "strict": {
+      "k": 106,
+      "n": 224,
+      "rate": 0.473214,
+      "wilson95": [
+        0.408834,
+        0.538498
+      ]
+    },
+    "lenient": {
+      "k": 120,
+      "n": 224,
+      "rate": 0.535714,
+      "wilson95": [
+        0.470352,
+        0.599873
+      ]
+    },
+    "abstention": {
+      "k": 2,
+      "n": 51,
+      "rate": 0.039216,
+      "wilson95": [
+        0.010821,
+        0.132163
+      ]
+    },
+    "hallucination": {
+      "k": 49,
+      "n": 51,
+      "rate": 0.9607843137254902
+    },
+    "mean_prompt_tokens": 51.6,
+    "mean_context_tokens": null,
+    "overhead": "0 ms",
+    "cost_per_1k_usd": 0.011932,
+    "mean_output_tokens": 16.93
+  },
+  {
+    "arm": "dense_top5_C1",
+    "label": "dense_top5",
+    "n_ans": 224,
+    "n_unans": 51,
+    "strict": {
+      "k": 181,
+      "n": 224,
+      "rate": 0.808036,
+      "wilson95": [
+        0.75144,
+        0.854245
+      ]
+    },
+    "lenient": {
+      "k": 188,
+      "n": 224,
+      "rate": 0.839286,
+      "wilson95": [
+        0.785535,
+        0.881596
+      ]
+    },
+    "abstention": {
+      "k": 34,
+      "n": 51,
+      "rate": 0.666667,
+      "wilson95": [
+        0.529684,
+        0.780301
+      ]
+    },
+    "hallucination": {
+      "k": 17,
+      "n": 51,
+      "rate": 0.3333333333333333
+    },
+    "mean_prompt_tokens": 852.93,
+    "mean_context_tokens": 1105.04,
+    "overhead": "0 ms",
+    "cost_per_1k_usd": 0.088333,
+    "mean_output_tokens": 7.6
+  },
+  {
+    "arm": "M1_B512",
+    "label": "M1 (Recursive rank-order)",
+    "n_ans": 224,
+    "n_unans": 51,
+    "strict": {
+      "k": 181,
+      "n": 224,
+      "rate": 0.808036,
+      "wilson95": [
+        0.75144,
+        0.854245
+      ]
+    },
+    "lenient": {
+      "k": 188,
+      "n": 224,
+      "rate": 0.839286,
+      "wilson95": [
+        0.785535,
+        0.881596
+      ]
+    },
+    "abstention": {
+      "k": 39,
+      "n": 51,
+      "rate": 0.764706,
+      "wilson95": [
+        0.632378,
+        0.859951
+      ]
+    },
+    "hallucination": {
+      "k": 12,
+      "n": 51,
+      "rate": 0.23529411764705882
+    },
+    "mean_prompt_tokens": 428.16,
+    "mean_context_tokens": 509.9,
+    "overhead": "~0 ms (tokenizer-only)",
+    "cost_per_1k_usd": 0.046079,
+    "mean_output_tokens": 8.16
+  },
+  {
+    "arm": "RawTrunc_B512",
+    "label": "RawTrunc_B512",
+    "n_ans": 224,
+    "n_unans": 0,
+    "strict": {
+      "k": 180,
+      "n": 224,
+      "rate": 0.8035714285714286,
+      "wilson95": [
+        0.746612,
+        0.850294
+      ]
+    },
+    "lenient": {
+      "k": 187,
+      "n": 224,
+      "rate": 0.8348214285714286,
+      "wilson95": [
+        0.780629,
+        0.877723
+      ]
+    },
+    "abstention": {
+      "k": 0,
+      "n": 0,
+      "rate": null
+    },
+    "hallucination": null,
+    "mean_prompt_tokens": 418.42,
+    "mean_context_tokens": 496.5,
+    "overhead": "~0 ms (string truncation)",
+    "cost_per_1k_usd": 0.045192,
+    "mean_output_tokens": 8.38
+  },
+  {
+    "arm": "M2_B512",
+    "label": "M2 (Semantic/sentence)",
+    "n_ans": 224,
+    "n_unans": 51,
+    "strict": {
+      "k": 167,
+      "n": 224,
+      "rate": 0.745536,
+      "wilson95": [
+        0.684689,
+        0.798103
+      ]
+    },
+    "lenient": {
+      "k": 174,
+      "n": 224,
+      "rate": 0.776786,
+      "wilson95": [
+        0.71785,
+        0.826388
+      ]
+    },
+    "abstention": {
+      "k": 33,
+      "n": 51,
+      "rate": 0.647059,
+      "wilson95": [
+        0.509861,
+        0.763655
+      ]
+    },
+    "hallucination": {
+      "k": 18,
+      "n": 51,
+      "rate": 0.35294117647058826
+    },
+    "mean_prompt_tokens": 426.73,
+    "mean_context_tokens": 503.88,
+    "overhead": "sentence-selection (not ms-logged)",
+    "cost_per_1k_usd": 0.045795,
+    "mean_output_tokens": 7.81
+  },
+  {
+    "arm": "M3_BGERerank_B512",
+    "label": "M3 (BGE-Reranker-v2-m3)",
+    "n_ans": 224,
+    "n_unans": 51,
+    "strict": {
+      "k": 184,
+      "n": 224,
+      "rate": 0.821429,
+      "wilson95": [
+        0.765984,
+        0.866034
+      ]
+    },
+    "lenient": {
+      "k": 192,
+      "n": 224,
+      "rate": 0.857143,
+      "wilson95": [
+        0.805287,
+        0.896956
+      ]
+    },
+    "abstention": {
+      "k": 32,
+      "n": 51,
+      "rate": 0.627451,
+      "wilson95": [
+        0.490252,
+        0.746795
+      ]
+    },
+    "hallucination": {
+      "k": 19,
+      "n": 51,
+      "rate": 0.37254901960784315
+    },
+    "mean_prompt_tokens": 427.4,
+    "mean_context_tokens": 510.28,
+    "overhead": "cross-encoder rerank (model overhead > M1)",
+    "cost_per_1k_usd": 0.046007,
+    "mean_output_tokens": 8.17
+  },
+  {
+    "arm": "M4_LLMLingua2_B512",
+    "label": "M4 (LLMLingua-2)",
+    "n_ans": 224,
+    "n_unans": 51,
+    "strict": {
+      "k": 137,
+      "n": 224,
+      "rate": 0.611607,
+      "wilson95": [
+        0.546412,
+        0.673039
+      ]
+    },
+    "lenient": {
+      "k": 149,
+      "n": 224,
+      "rate": 0.665179,
+      "wilson95": [
+        0.601052,
+        0.723735
+      ]
+    },
+    "abstention": {
+      "k": 36,
+      "n": 51,
+      "rate": 0.705882,
+      "wilson95": [
+        0.570009,
+        0.812913
+      ]
+    },
+    "hallucination": {
+      "k": 15,
+      "n": 51,
+      "rate": 0.29411764705882354
+    },
+    "mean_prompt_tokens": 410.77,
+    "mean_context_tokens": 498.99,
+    "overhead": "LLMLingua-2 compression (model overhead >> M1)",
+    "cost_per_1k_usd": 0.044044,
+    "mean_output_tokens": 7.42
+  }
+]

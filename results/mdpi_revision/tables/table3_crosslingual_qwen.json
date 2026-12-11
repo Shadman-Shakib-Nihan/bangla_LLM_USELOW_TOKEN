@@ -1,0 +1,694 @@
+{
+  "telugu": {
+    "C0": {
+      "n": 100,
+      "answerable": {
+        "n": 85,
+        "strict": {
+          "k": 17,
+          "n": 85,
+          "rate": 0.2,
+          "wilson95": [
+            0.12879,
+            0.297154
+          ]
+        },
+        "lenient": {
+          "k": 17,
+          "n": 85,
+          "rate": 0.2,
+          "wilson95": [
+            0.12879,
+            0.297154
+          ]
+        },
+        "exact_containment": {
+          "k": 4,
+          "n": 85,
+          "rate": 0.047059,
+          "wilson95": [
+            0.01845,
+            0.114837
+          ]
+        },
+        "answer_evidence_recall": {
+          "k": 0,
+          "n": 85,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.043239
+          ]
+        },
+        "abstained": {
+          "k": 21,
+          "n": 85,
+          "rate": 0.247059,
+          "wilson95": [
+            0.167646,
+            0.348346
+          ]
+        }
+      },
+      "unanswerable": {
+        "n": 15,
+        "appropriate_abstention": {
+          "k": 4,
+          "n": 15,
+          "rate": 0.266667,
+          "wilson95": [
+            0.108975,
+            0.519504
+          ]
+        },
+        "abstained": {
+          "k": 4,
+          "n": 15,
+          "rate": 0.266667,
+          "wilson95": [
+            0.108975,
+            0.519504
+          ]
+        }
+      },
+      "all": {
+        "n": 100,
+        "abstained": {
+          "k": 25,
+          "n": 100,
+          "rate": 0.25,
+          "wilson95": [
+            0.175452,
+            0.343045
+          ]
+        }
+      },
+      "prompt_tokens": {
+        "mean": 51.08,
+        "bootstrap95": [
+          50.15,
+          52.06
+        ],
+        "n": 100
+      },
+      "context_tokens": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "n": 100
+      },
+      "output_tokens": {
+        "mean": 15.62,
+        "bootstrap95": [
+          13.74,
+          17.49025
+        ],
+        "n": 100
+      }
+    },
+    "dense_top5": {
+      "n": 100,
+      "answerable": {
+        "n": 85,
+        "strict": {
+          "k": 66,
+          "n": 85,
+          "rate": 0.776471,
+          "wilson95": [
+            0.677065,
+            0.851967
+          ]
+        },
+        "lenient": {
+          "k": 66,
+          "n": 85,
+          "rate": 0.776471,
+          "wilson95": [
+            0.677065,
+            0.851967
+          ]
+        },
+        "exact_containment": {
+          "k": 46,
+          "n": 85,
+          "rate": 0.541176,
+          "wilson95": [
+            0.435763,
+            0.643029
+          ]
+        },
+        "answer_evidence_recall": {
+          "k": 79,
+          "n": 85,
+          "rate": 0.929412,
+          "wilson95": [
+            0.854439,
+            0.967249
+          ]
+        },
+        "abstained": {
+          "k": 15,
+          "n": 85,
+          "rate": 0.176471,
+          "wilson95": [
+            0.109964,
+            0.270956
+          ]
+        }
+      },
+      "unanswerable": {
+        "n": 15,
+        "appropriate_abstention": {
+          "k": 14,
+          "n": 15,
+          "rate": 0.933333,
+          "wilson95": [
+            0.701835,
+            0.988133
+          ]
+        },
+        "abstained": {
+          "k": 14,
+          "n": 15,
+          "rate": 0.933333,
+          "wilson95": [
+            0.701835,
+            0.988133
+          ]
+        }
+      },
+      "all": {
+        "n": 100,
+        "abstained": {
+          "k": 29,
+          "n": 100,
+          "rate": 0.29,
+          "wilson95": [
+            0.210148,
+            0.385389
+          ]
+        }
+      },
+      "prompt_tokens": {
+        "mean": 1353.1,
+        "bootstrap95": [
+          1169.67975,
+          1561.70075
+        ],
+        "n": 100
+      },
+      "context_tokens": {
+        "mean": 1293.0,
+        "bootstrap95": [
+          1109.79475,
+          1501.66075
+        ],
+        "n": 100
+      },
+      "output_tokens": {
+        "mean": 7.71,
+        "bootstrap95": [
+          6.92975,
+          8.58
+        ],
+        "n": 100
+      }
+    },
+    "M1_B512": {
+      "n": 100,
+      "answerable": {
+        "n": 85,
+        "strict": {
+          "k": 64,
+          "n": 85,
+          "rate": 0.752941,
+          "wilson95": [
+            0.651654,
+            0.832354
+          ]
+        },
+        "lenient": {
+          "k": 65,
+          "n": 85,
+          "rate": 0.764706,
+          "wilson95": [
+            0.664316,
+            0.842205
+          ]
+        },
+        "exact_containment": {
+          "k": 41,
+          "n": 85,
+          "rate": 0.482353,
+          "wilson95": [
+            0.379207,
+            0.587025
+          ]
+        },
+        "answer_evidence_recall": {
+          "k": 76,
+          "n": 85,
+          "rate": 0.894118,
+          "wilson95": [
+            0.810865,
+            0.943288
+          ]
+        },
+        "abstained": {
+          "k": 17,
+          "n": 85,
+          "rate": 0.2,
+          "wilson95": [
+            0.12879,
+            0.297154
+          ]
+        }
+      },
+      "unanswerable": {
+        "n": 15,
+        "appropriate_abstention": {
+          "k": 14,
+          "n": 15,
+          "rate": 0.933333,
+          "wilson95": [
+            0.701835,
+            0.988133
+          ]
+        },
+        "abstained": {
+          "k": 14,
+          "n": 15,
+          "rate": 0.933333,
+          "wilson95": [
+            0.701835,
+            0.988133
+          ]
+        }
+      },
+      "all": {
+        "n": 100,
+        "abstained": {
+          "k": 31,
+          "n": 100,
+          "rate": 0.31,
+          "wilson95": [
+            0.227797,
+            0.406261
+          ]
+        }
+      },
+      "prompt_tokens": {
+        "mean": 572.92,
+        "bootstrap95": [
+          571.99,
+          573.9
+        ],
+        "n": 100
+      },
+      "context_tokens": {
+        "mean": 511.95,
+        "bootstrap95": [
+          511.9,
+          511.99
+        ],
+        "n": 100
+      },
+      "output_tokens": {
+        "mean": 7.05,
+        "bootstrap95": [
+          6.44,
+          7.73
+        ],
+        "n": 100
+      }
+    }
+  },
+  "qwen_answerable": {
+    "C0": {
+      "n": 224,
+      "strict": {
+        "k": 62,
+        "n": 224,
+        "rate": 0.276786,
+        "wilson95": [
+          0.222333,
+          0.338766
+        ]
+      },
+      "lenient": {
+        "k": 73,
+        "n": 224,
+        "rate": 0.325893,
+        "wilson95": [
+          0.267897,
+          0.389759
+        ]
+      },
+      "exact_containment": {
+        "k": 10,
+        "n": 224,
+        "rate": 0.044643,
+        "wilson95": [
+          0.024427,
+          0.080213
+        ]
+      },
+      "abstained": {
+        "k": 91,
+        "n": 224,
+        "rate": 0.40625,
+        "wilson95": [
+          0.344039,
+          0.471622
+        ]
+      },
+      "mean_prompt_tokens": 74.638,
+      "mean_output_tokens": 10.464,
+      "mean_latency_ms": 277.524,
+      "mean_context_tokens": 0.0
+    },
+    "dense_top5_C1": {
+      "n": 223,
+      "strict": {
+        "k": 173,
+        "n": 223,
+        "rate": 0.775785,
+        "wilson95": [
+          0.71664,
+          0.825589
+        ]
+      },
+      "lenient": {
+        "k": 181,
+        "n": 223,
+        "rate": 0.811659,
+        "wilson95": [
+          0.755229,
+          0.857534
+        ]
+      },
+      "exact_containment": {
+        "k": 134,
+        "n": 223,
+        "rate": 0.600897,
+        "wilson95": [
+          0.535437,
+          0.662939
+        ]
+      },
+      "abstained": {
+        "k": 38,
+        "n": 223,
+        "rate": 0.170404,
+        "wilson95": [
+          0.12674,
+          0.225231
+        ]
+      },
+      "mean_prompt_tokens": 1505.547,
+      "mean_output_tokens": 12.148,
+      "mean_latency_ms": 423.876,
+      "mean_context_tokens": 1058.726
+    },
+    "M1_B512": {
+      "n": 224,
+      "strict": {
+        "k": 169,
+        "n": 224,
+        "rate": 0.754464,
+        "wilson95": [
+          0.694123,
+          0.806225
+        ]
+      },
+      "lenient": {
+        "k": 180,
+        "n": 224,
+        "rate": 0.803571,
+        "wilson95": [
+          0.746612,
+          0.850294
+        ]
+      },
+      "exact_containment": {
+        "k": 132,
+        "n": 224,
+        "rate": 0.589286,
+        "wilson95": [
+          0.523883,
+          0.651678
+        ]
+      },
+      "abstained": {
+        "k": 42,
+        "n": 224,
+        "rate": 0.1875,
+        "wilson95": [
+          0.141815,
+          0.243723
+        ]
+      },
+      "mean_prompt_tokens": 773.317,
+      "mean_output_tokens": 12.103,
+      "mean_latency_ms": 374.649,
+      "mean_context_tokens": 509.902
+    },
+    "M2_B512": {
+      "n": 224,
+      "strict": {
+        "k": 155,
+        "n": 224,
+        "rate": 0.691964,
+        "wilson95": [
+          0.628693,
+          0.748763
+        ]
+      },
+      "lenient": {
+        "k": 164,
+        "n": 224,
+        "rate": 0.732143,
+        "wilson95": [
+          0.670594,
+          0.785864
+        ]
+      },
+      "exact_containment": {
+        "k": 120,
+        "n": 224,
+        "rate": 0.535714,
+        "wilson95": [
+          0.470352,
+          0.599873
+        ]
+      },
+      "abstained": {
+        "k": 55,
+        "n": 224,
+        "rate": 0.245536,
+        "wilson95": [
+          0.193775,
+          0.305877
+        ]
+      },
+      "mean_prompt_tokens": 772.781,
+      "mean_output_tokens": 11.277,
+      "mean_latency_ms": 432.157,
+      "mean_context_tokens": 503.875
+    },
+    "all_arms": {
+      "n": 895,
+      "strict": {
+        "k": 559,
+        "n": 895,
+        "rate": 0.624581,
+        "wilson95": [
+          0.592388,
+          0.655709
+        ]
+      },
+      "lenient": {
+        "k": 598,
+        "n": 895,
+        "rate": 0.668156,
+        "wilson95": [
+          0.636646,
+          0.698229
+        ]
+      },
+      "exact_containment": {
+        "k": 396,
+        "n": 895,
+        "rate": 0.442458,
+        "wilson95": [
+          0.410233,
+          0.475175
+        ]
+      },
+      "abstained": {
+        "k": 226,
+        "n": 895,
+        "rate": 0.252514,
+        "wilson95": [
+          0.22515,
+          0.281993
+        ]
+      },
+      "mean_prompt_tokens": 780.762,
+      "mean_output_tokens": 11.497,
+      "mean_latency_ms": 376.999,
+      "mean_context_tokens": 517.522
+    }
+  },
+  "qwen_unanswerable": {
+    "C0": {
+      "n": 51,
+      "appropriate_abstention": {
+        "k": 18,
+        "n": 51,
+        "rate": 0.352941,
+        "wilson95": [
+          0.236345,
+          0.490139
+        ]
+      },
+      "abstained": {
+        "k": 18,
+        "n": 51,
+        "rate": 0.352941,
+        "wilson95": [
+          0.236345,
+          0.490139
+        ]
+      },
+      "mean_prompt_tokens": 75.294,
+      "mean_output_tokens": 18.255,
+      "mean_latency_ms": 279.608,
+      "mean_context_tokens": 0.0
+    },
+    "dense_top5_C1": {
+      "n": 51,
+      "appropriate_abstention": {
+        "k": 37,
+        "n": 51,
+        "rate": 0.72549,
+        "wilson95": [
+          0.590533,
+          0.828857
+        ]
+      },
+      "abstained": {
+        "k": 37,
+        "n": 51,
+        "rate": 0.72549,
+        "wilson95": [
+          0.590533,
+          0.828857
+        ]
+      },
+      "mean_prompt_tokens": 1785.804,
+      "mean_output_tokens": 7.843,
+      "mean_latency_ms": 415.57,
+      "mean_context_tokens": 1250.961
+    },
+    "M1_B512": {
+      "n": 51,
+      "appropriate_abstention": {
+        "k": 39,
+        "n": 51,
+        "rate": 0.764706,
+        "wilson95": [
+          0.632378,
+          0.859951
+        ]
+      },
+      "abstained": {
+        "k": 39,
+        "n": 51,
+        "rate": 0.764706,
+        "wilson95": [
+          0.632378,
+          0.859951
+        ]
+      },
+      "mean_prompt_tokens": 786.176,
+      "mean_output_tokens": 7.961,
+      "mean_latency_ms": 399.854,
+      "mean_context_tokens": 512.0
+    },
+    "M2_B512": {
+      "n": 51,
+      "appropriate_abstention": {
+        "k": 34,
+        "n": 51,
+        "rate": 0.666667,
+        "wilson95": [
+          0.529684,
+          0.780301
+        ]
+      },
+      "abstained": {
+        "k": 34,
+        "n": 51,
+        "rate": 0.666667,
+        "wilson95": [
+          0.529684,
+          0.780301
+        ]
+      },
+      "mean_prompt_tokens": 793.608,
+      "mean_output_tokens": 7.882,
+      "mean_latency_ms": 370.163,
+      "mean_context_tokens": 508.118
+    },
+    "all_arms": {
+      "n": 204,
+      "appropriate_abstention": {
+        "k": 128,
+        "n": 204,
+        "rate": 0.627451,
+        "wilson95": [
+          0.559323,
+          0.690868
+        ]
+      },
+      "abstained": {
+        "k": 128,
+        "n": 204,
+        "rate": 0.627451,
+        "wilson95": [
+          0.559323,
+          0.690868
+        ]
+      },
+      "mean_prompt_tokens": 860.221,
+      "mean_output_tokens": 10.485,
+      "mean_latency_ms": 366.299,
+      "mean_context_tokens": 567.77
+    }
+  },
+  "qwen_dense_itt": {
+    "n": 224,
+    "strict": {
+      "k": 173,
+      "n": 224,
+      "rate": 0.772321,
+      "wilson95": [
+        0.713086,
+        0.822373
+      ]
+    },
+    "lenient": {
+      "k": 181,
+      "n": 224,
+      "rate": 0.808036,
+      "wilson95": [
+        0.751438,
+        0.854246
+      ]
+    },
+    "note": "cd_0095 counted as context-overflow failure (strict=0, lenient=0) due to server-side ITPM 413 (requested 8641 > cap 7000)."
+  }
+}

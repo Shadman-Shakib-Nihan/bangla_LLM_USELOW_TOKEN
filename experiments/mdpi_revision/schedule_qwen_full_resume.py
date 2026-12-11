@@ -203,14 +203,15 @@ def run_metrics() -> int:
     return run_command([str(PYTHON), str(METRICS)])
 
 
-def attempt_once() -> dict[str, Any]:
+def attempt_once(force_mode: str | None = None) -> dict[str, Any]:
     verify_frozen_prompt()
     before = progress()
-    mode = str(before.get("mode") or "generation-only")
+    mode = str(force_mode or before.get("mode") or "generation-only")
     return_code = run_runner(mode)
     after = progress()
     return {
         "mode": mode,
+        "forced": bool(force_mode),
         "before": before,
         "after": after,
         "runner_return_code": return_code,
@@ -322,9 +323,17 @@ def main() -> int:
                 target = forced
             else:
                 current_mode = str(progress().get("mode") or "generation-only")
+                pending_groq = parse_iso(state.get("pending_groq_reset_utc"))
                 if current_mode == "judge-only":
                     target = next_gemini_reset(now)
+                elif pending_groq is not None and now < pending_groq:
+                    # Groq quota exhausted earlier; wait for Groq reset to resume
+                    # generation, unless we explicitly forced an earlier judge pass.
+                    target = pending_groq
                 else:
+                    if pending_groq is not None and now >= pending_groq:
+                        state["pending_groq_reset_utc"] = None
+                        save_state(state)
                     last_attempt = parse_iso(state.get("last_attempt_utc"))
                     target = reset_for_attempt(now, last_attempt)
             if now < target:
@@ -351,15 +360,26 @@ def main() -> int:
             flush=True,
         )
 
-        result = attempt_once()
+        force_mode = state.get("force_mode")
+        result = attempt_once(str(force_mode) if force_mode else None)
         state["last_attempt_result"] = "complete" if result["complete"] else "incomplete"
         execution = (result.get("report") or {}).get("execution") or {}
         quota_stop = execution.get("quota_stop") or {}
         state["last_quota_message"] = quota_stop.get("message")
         state["complete"] = bool(result["complete"])
+        forced_judge_done = False
+        if state.get("force_mode") and not quota_stop:
+            after_counts = result.get("after") or {}
+            if int(after_counts.get("qwen_judgments") or 0) >= int(
+                after_counts.get("qwen_generations") or 0
+            ):
+                forced_judge_done = True
+            state["force_mode"] = None
+            save_state(state)
         print(
             "[supervisor] attempt result: "
             f"complete={result['complete']} "
+            f"mode={result['mode']} forced={result['forced']} "
             f"runner_rc={result['runner_return_code']} "
             f"quota={state['last_quota_message']} "
             f"progress={result['after']}",
@@ -376,10 +396,22 @@ def main() -> int:
         if args.once:
             return 0
 
-        # Generation finished without a quota stop; switch to judging once,
-        # but schedule it at the Gemini reset rather than hammering the API.
+        if forced_judge_done:
+            pending_groq = parse_iso(state.get("pending_groq_reset_utc"))
+            if pending_groq is not None and utc_now() < pending_groq:
+                state["force_next_attempt_utc"] = None
+                state["next_attempt_utc"] = iso(pending_groq)
+                save_state(state)
+                print(
+                    "[supervisor] cached Qwen generations are judged; waiting "
+                    f"for Groq reset to finish generations: {iso(pending_groq)}",
+                    flush=True,
+                )
+                continue
+
+        # Generation finished without a quota stop; switch to judging once.
         next_mode = str((result.get("after") or {}).get("mode") or "")
-        if quota_stop is None and next_mode == "judge-only":
+        if not quota_stop and next_mode == "judge-only":
             target = next_gemini_reset(utc_now())
             state["force_next_attempt_utc"] = None
             state["next_attempt_utc"] = iso(target)
@@ -394,6 +426,37 @@ def main() -> int:
         delay = retry_delay_seconds(result)
         if delay == -1:
             gemini_retries = 0
+            # If generations are complete but judgments remain, judge now/at
+            # Gemini reset instead of idling until Groq reset.
+            after = result.get("after") or {}
+            if str(after.get("mode") or "") == "judge-only":
+                target = next_gemini_reset(utc_now())
+                state["force_next_attempt_utc"] = None
+                state["next_attempt_utc"] = iso(target)
+                save_state(state)
+                print(
+                    "[supervisor] Groq TPD hit but generations complete; "
+                    f"waiting for Gemini reset before judging: {iso(target)}",
+                    flush=True,
+                )
+                continue
+            # Generations still missing but Groq is exhausted; judge what we
+            # can now (uses Gemini quota) before sleeping for Groq reset.
+            pending_judgments = (
+                (after.get("qwen_generations") or 0)
+                - (after.get("qwen_judgments") or 0)
+            )
+            if pending_judgments > 0:
+                state["force_next_attempt_utc"] = iso(utc_now())
+                state["next_attempt_utc"] = iso(utc_now())
+                state["pending_groq_reset_utc"] = iso(next_groq_reset(utc_now()))
+                save_state(state)
+                print(
+                    "[supervisor] Groq TPD exhausted; switching to judge-only "
+                    f"for {pending_judgments} cached generations before Groq reset",
+                    flush=True,
+                )
+                continue
             target = next_groq_reset(utc_now())
             state["force_next_attempt_utc"] = None
             state["next_attempt_utc"] = iso(target)

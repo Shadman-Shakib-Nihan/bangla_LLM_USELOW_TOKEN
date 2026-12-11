@@ -1,7 +1,7 @@
 {
   "experiment": "exp3_groq_full275",
-  "started_at_utc": "2026-12-10T01:06:32.606936+00:00",
-  "finished_at_utc": "2026-12-10T01:06:38.481891+00:00",
+  "started_at_utc": "2026-12-11T12:11:54.229244+00:00",
+  "finished_at_utc": "2026-12-11T12:11:57.325140+00:00",
   "scope": {
     "n_items": 275,
     "arms": [
@@ -16,17 +16,19 @@
     "prompt_path": "/Users/shadmanshakib/All work/bangla_LLM/results/judge_validation/model_judge_v1/judge_prompt_FROZEN.md",
     "prompt_sha256": "8b1457fc6f396e158274aa69716a3b28357e35706dd51158c3f58da45b2f2607",
     "model": "gemini-3.5-flash-lite",
+    "skipped": false,
     "seed": 20261112,
     "max_output_tokens": 256
   },
   "groq": {
     "model": "qwen/qwen3.8-27b",
-    "tpm_limit": 6500,
+    "skipped": false,
+    "tpm_limit": 8000,
     "tpd_limit": 185000,
     "rpm_limit": 30,
     "max_attempts": 6,
     "verification": {
-      "verified_at_utc": "2026-12-10T01:06:32.181118+00:00",
+      "verified_at_utc": "2026-12-11T12:11:53.770370+00:00",
       "configured_model": "qwen/qwen3.8-27b",
       "model_available": true,
       "active_model_ids": [
@@ -46,18 +48,18 @@
   },
   "plan": {
     "cells": 1100,
-    "reused_generations": 741,
-    "new_generations": 359,
-    "reused_judgments": 740,
-    "new_judgments": 360,
-    "api_cells": 360
+    "reused_generations": 1099,
+    "new_generations": 1,
+    "reused_judgments": 1099,
+    "new_judgments": 1,
+    "api_cells": 1
   },
   "execution": {
     "processed_api_cells": 1,
     "new_generations": {
-      "rows": 0,
+      "rows": 1,
       "ok": 0,
-      "failed": 0,
+      "failed": 1,
       "other": 0
     },
     "new_judgments": {
@@ -67,21 +69,18 @@
       "other": 0
     },
     "total_full275_generations": {
-      "rows": 341,
-      "ok": 341,
-      "failed": 0,
+      "rows": 703,
+      "ok": 699,
+      "failed": 4,
       "other": 0
     },
     "total_full275_judgments": {
-      "rows": 340,
-      "ok": 340,
+      "rows": 699,
+      "ok": 699,
       "failed": 0,
       "other": 0
     },
-    "quota_stop": {
-      "at_utc": "2026-12-10T01:06:36.626707+00:00",
-      "message": "Gemini API HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
-    },
+    "quota_stop": null,
     "secret_scan": {
       "ok": true,
       "scanned_root": "results/mdpi_revision"
