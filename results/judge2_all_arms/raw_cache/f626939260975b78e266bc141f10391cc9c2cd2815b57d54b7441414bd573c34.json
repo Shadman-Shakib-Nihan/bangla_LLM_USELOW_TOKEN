@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-a15434b7-0806-4b7b-a2d6-aa3c14ce6478",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"abstained\",\"supported\":\"n/a\",\"abstain_appropriate\":\"yes\",\"reason\":\"Model abstains; context lacks any info on India's first expressway length, so abstention is appropriate.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. QUESTION: India's first expressway length? GOLD_ANSWER: \"মুম্বই-পুনে এক্সপ্রেসওয়ে\" (just name, not length). So gold answer seems wrong? But we evaluate model answer vs gold answer. Model says INSUFFICIENT_EVIDENCE, which is abstention. So correct = \"abstained\". Supported: since model abstains, supported = \"n/a\". abstain_appropriate: need check if context contains answer. Does context mention length? It mentions various stuff but not length of first expressway. It mentions \"মুম্বই-পুনে এক্সপ্রেসওয়ে\" not present. So context does not contain answer. Therefore abstain appropriate = \"yes\". Reason accordingly."
+      }
+    }
+  ],
+  "created": 1797789872,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_2537c0c033",
+  "usage": {
+    "completion_tokens": 218,
+    "prompt_tokens": 1212,
+    "total_tokens": 1430,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 158,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.204891819,
+    "prompt_time": 0.112296465,
+    "completion_time": 0.333770308,
+    "total_time": 0.446066773
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maaa0vhdexvs2ksx8mbvm6k3",
+    "seed": 20261110
+  }
+}

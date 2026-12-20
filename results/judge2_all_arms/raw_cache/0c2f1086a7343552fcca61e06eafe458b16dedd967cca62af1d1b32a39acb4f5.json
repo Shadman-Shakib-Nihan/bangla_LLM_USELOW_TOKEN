@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-8dd211ff-9df8-40f6-84e7-4c0271526de4",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"n/a\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer '১৯৪৯ সালে' matches gold answer '১৯৪৯'; context provides no support.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need correct: model says \"১৯৪৯ সালে।\" gold \"১৯৪৯\". That's matching. So correct yes.\n\nSupported: context is \"NO CONTEXT\" so supported = n/a.\n\nabstain_appropriate: model not abstention, so n/a.\n\nReason: answer matches gold, no context."
+      }
+    }
+  ],
+  "created": 1797790113,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_97a7cdb00c",
+  "usage": {
+    "completion_tokens": 125,
+    "prompt_tokens": 701,
+    "total_tokens": 826,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 66,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.207197666,
+    "prompt_time": 0.016690859,
+    "completion_time": 0.198906979,
+    "total_time": 0.215597838
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maaa878cegzv8mgews209nmw",
+    "seed": 20261110
+  }
+}

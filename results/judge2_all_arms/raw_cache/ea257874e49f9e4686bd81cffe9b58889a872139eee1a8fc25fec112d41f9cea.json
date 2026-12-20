@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-0720f0d9-f569-4524-a5f7-bb6deb115454",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer matches gold answer 'ক্লাইমেনেস্ত্রা' and context states ক্লাইমেনেস্ত্রা cursed ওরেস্তেস\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. The question: \"মৃত্যুর আগে ওরেস্তেসকে কে অভিশাপ দিয়েছিলেন?\" (Who cursed Orestes before death?) Gold answer: \"ক্লাইমেনেস্ত্রা\". Model answer: \"ক্লাইমেনেস্ত্রা।\" Same, correct.\n\nSupported: Does context contain that? In context: \"... ওরেস্তেস বন্ধু পাইলাদেস রাজা স্ত্রোফিয়াস আনাক্সিবিয়ার পুত্র ক্লাইমেনেস্ত্রা আয়গিস্থোসকে হত্যা করে। ইলেক্ট্রাও সাহায্য করে.\" Also earlier: \"মৃত্যুর ক্লাইমেনেস্ত্রা ওরেস্তেসকে অভিশাপ দিয়ে।\" So yes supported. So supported = yes.\n\nAbstain not applicable, so \"n/a\".\n\nReason: Model answer matches gold and is supported by context line. Provide concise reason.\n\n"
+      }
+    }
+  ],
+  "created": 1797789694,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_0fc10cd6f0",
+  "usage": {
+    "completion_tokens": 270,
+    "prompt_tokens": 1210,
+    "total_tokens": 1480,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 200,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.181844635,
+    "prompt_time": 0.039801977,
+    "completion_time": 0.391268102,
+    "total_time": 0.431070079
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9vdy9eagteja13h72rm1f",
+    "seed": 20261110
+  }
+}

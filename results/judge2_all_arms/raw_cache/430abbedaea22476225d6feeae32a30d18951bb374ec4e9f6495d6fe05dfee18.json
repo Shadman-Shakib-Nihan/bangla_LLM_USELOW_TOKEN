@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-919ce4a7-80b0-4bd9-9bfc-6af23381f6c8",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"abstained\",\"supported\":\"n/a\",\"abstain_appropriate\":\"yes\",\"reason\":\"Context lacks any character name for Radhika Apte; model abstains, which is appropriate.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need evaluate. QUESTION asks: In 2018 film Last Stories, what was the character name played by Radhika Apte? GOLD_ANSWER: কালিন্দি (Kalindi). Context: does it mention? The context given does not include character name; only lists cast, no character names. So model answered INSUFFICIENT_EVIDENCE, which is an abstention.\n\ncorrect: Since model abstained, correct field should be \"abstained\". supported: since abstention, supported = \"n/a\". abstain_appropriate: need check if context contains answer. Context does not contain character name, so abstaining is appropriate => \"yes\". reason: summarize.\n\n"
+      }
+    }
+  ],
+  "created": 1797788973,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_3b3afe919f",
+  "usage": {
+    "completion_tokens": 199,
+    "prompt_tokens": 1214,
+    "total_tokens": 1413,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 140,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.275695241,
+    "prompt_time": 0.029858401,
+    "completion_time": 0.321050724,
+    "total_time": 0.350909125
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa95dwkehmr1d70sn8chwd1",
+    "seed": 20261110
+  }
+}

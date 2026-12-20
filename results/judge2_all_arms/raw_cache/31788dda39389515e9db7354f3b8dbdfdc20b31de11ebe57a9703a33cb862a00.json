@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-0a4e7ac9-ce4d-4ffc-8afb-f9d0b16dbb52",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer matches gold answer and is directly stated in context as Mare Bisset born in Port Elizabeth.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. Question: \"মারে বিসেট কোথায় জন্মগ্রহণ করেন?\" (Where was Mare Bisset born?) Gold answer: \"পোর্ট এলিজাবেথে\" (Port Elizabeth). Model answer: \"পোর্ট এলিজাবেথে।\" matches gold. So correct = yes.\n\nSupported: Does context contain that? In CONTEXT, first line: \"পোর্ট এলিজাবেথে জন্মগ্রহণকারী মারে বিসেট ...\" So yes supported fully. So supported = yes.\n\nAbstain not applicable, so \"n/a\".\n\nReason: Provide short reason."
+      }
+    }
+  ],
+  "created": 1797789333,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_f5a72866e5",
+  "usage": {
+    "completion_tokens": 183,
+    "prompt_tokens": 1201,
+    "total_tokens": 1384,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 126,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.26915479,
+    "prompt_time": 0.029238085,
+    "completion_time": 0.274982708,
+    "total_time": 0.304220793
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9gdfaedytpyvfdx4938a8",
+    "seed": 20261110
+  }
+}

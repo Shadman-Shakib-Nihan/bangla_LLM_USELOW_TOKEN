@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-a600fc74-e96d-4a46-afa4-4af9e075f7b6",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"abstained\",\"supported\":\"n/a\",\"abstain_appropriate\":\"yes\",\"reason\":\"Context lacks any figure on yearly scholarships at Madina Islamic University; model correctly abstains.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. QUESTION asks: \"মদীনা ইসলামী বিশ্ববিদ্যালয়ে প্রতি বছর ঠিক কতজন শিক্ষার্থীকে স্কলারশিপ প্রদান করা হয়?\" (How many students get scholarships each year at Madina Islamic University?)\n\nGOLD_ANSWER is empty. So unanswerable? But we have to see if context contains answer. Context is long Bengali text, doesn't mention that specific number. No. So answer is unknown. Model answered \"INSUFFICIENT_EVIDENCE\" which is an abstention.\n\nSince GOLD_ANSWER empty, any non-abstaining answer would be \"no\". Model abstained, so correct? For correct field: Since GOLD_ANSWER empty, the item is unanswerable; using \"abstained\" for an abstention is appropriate. So correct = \"abstained\".\n\nSupported: Since model abstained, supported = \"n/a\" per rule.\n\nabstain_appropriate: Since model abstained, check if context lacks answer. Context does not contain the number of scholarships at that university. So abstention appropriate = \"yes\".\n\nReason: Provide brief reason.\n\nLet's craft JSON."
+      }
+    }
+  ],
+  "created": 1797789873,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_2537c0c033",
+  "usage": {
+    "completion_tokens": 288,
+    "prompt_tokens": 1204,
+    "total_tokens": 1492,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 231,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.204215402,
+    "prompt_time": 0.039012106,
+    "completion_time": 0.457363374,
+    "total_time": 0.49637548
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maaa0wvne8esgmtgct94cqex",
+    "seed": 20261110
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-56f83717-72db-4244-a7f8-c24f59b40f49",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"n/a\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer matches gold answer exactly\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need correct: model says \"বাংলাদেশ পানি উন্নয়ন বোর্ড (BWDB)।\" Gold answer same. So correct yes.\n\nSupported: Context is \"NO CONTEXT\" so supported is n/a.\n\nabstain_appropriate: model not abstention, so n/a.\n\nReason: answer matches gold."
+      }
+    }
+  ],
+  "created": 1797790174,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_4c37d8f78b",
+  "usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 702,
+    "total_tokens": 810,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 64,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.279877136,
+    "prompt_time": 0.059679659,
+    "completion_time": 0.160499528,
+    "total_time": 0.220179187
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maaaa2s0e7dvjvgcj9g1e59h",
+    "seed": 20261110
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-f1a7a299-695c-4eab-8dc2-29a89e08833f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model gives ৪৩ দিন, matching gold and context stating ৪৩ দিন remaining.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. The question: \"বাংলা পঞ্জিকা অনুযায়ী ফাল্গুন মাসের ১৭ তারিখ বছর শেষ হতে কতগুলো দিন বাকি থাকে?\" Gold answer: \"৪৩ দিন\". Context says for Falgun 17 it's 43 days (44 in leap). Model answer: \"৪৩ দিন (অধিবর্ষে ৪৪ দিন)।\" That's correct and supported. So correct=yes. Supported=yes. abstain_appropriate=n/a. Reason: Model matches gold and context."
+      }
+    }
+  ],
+  "created": 1797789993,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_f5a72866e5",
+  "usage": {
+    "completion_tokens": 163,
+    "prompt_tokens": 976,
+    "total_tokens": 1139,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 108,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.268175199,
+    "prompt_time": 0.029933271,
+    "completion_time": 0.231791145,
+    "total_time": 0.261724416
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maaa4j22eh0s51s505n6c9we",
+    "seed": 20261110
+  }
+}

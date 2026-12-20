@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-22e2bc8b-5679-4ed9-81d2-4337846869e2",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer HTC matches gold; context states first commercial smartphone was HTC Dream, supporting HTC as answer.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need evaluate. Question: \"সর্বপ্রথম কোন মোবাইল প্রস্তুতকারক সংস্থা স্মার্টফোন বাজারে এনেছিল ?\" (Which mobile manufacturer first introduced a smartphone to market?) Gold answer: \"এইচটিসি\" (HTC). Model answer: \"এইচটিসি (HTC)।\" So correct yes.\n\nSupported: Does context contain that HTC was first smartphone? Context says: \"প্রথম বাণিজ্যিকভাবে ছাড়া স্মার্টফোনটি ছিল এইচটিসি ড্রিম যা ২০০৮ সালের ২২ অক্টোবর ছাড়া হয়।\" That says first commercially released smartphone was HTC Dream. Implies HTC introduced. So answer HTC is supported. Yes.\n\nAbstain not applicable.\n\nReason: Provide short reason.\n\n"
+      }
+    }
+  ],
+  "created": 1797789452,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_4e60736618",
+  "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 1212,
+    "total_tokens": 1432,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 163,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.307908162,
+    "prompt_time": 0.028322375,
+    "completion_time": 0.326620797,
+    "total_time": 0.354943172
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9m178ejd84zpw15nnnv3k",
+    "seed": 20261110
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-53c053d5-9331-4fc2-82af-37235b801936",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"abstained\",\"supported\":\"n/a\",\"abstain_appropriate\":\"no\",\"reason\":\"Context mentions HTC (first HTC Dream 2008), so answer is present; abstaining is not appropriate.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need evaluate. Question: \"সর্বপ্রথম কোন মোবাইল প্রস্তুতকারক সংস্থা স্মার্টফোন বাজারে এনেছিল ?\" (Which mobile manufacturer first introduced smartphones market?) Gold answer: \"এইচটিসি\" (HTC). Model answer: \"INSUFFICIENT_EVIDENCE\" i.e., abstain.\n\nCorrect: Since model abstains, correct = \"abstained\". Supported: since abstention, supported = \"n/a\". Abstain_appropriate: need check if context contains answer. Does context mention HTC as first? It mentions \"first HTC Dream 2008 22 October\". It says \"first HTC Dream 2008\". That indicates HTC made first Android phone, but question about first smartphone manufacturer. Context includes HTC mention, so answer exists. Therefore abstention not appropriate. So abstain_appropriate = \"no\". Reason: Context includes HTC reference, so abstention unnecessary."
+      }
+    }
+  ],
+  "created": 1797789814,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_863d7a757a",
+  "usage": {
+    "completion_tokens": 253,
+    "prompt_tokens": 1210,
+    "total_tokens": 1463,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 192,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.310578807,
+    "prompt_time": 0.040838781,
+    "completion_time": 0.38818552,
+    "total_time": 0.429024301
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9z34pewab3d1yah90kp2p",
+    "seed": 20261110
+  }
+}

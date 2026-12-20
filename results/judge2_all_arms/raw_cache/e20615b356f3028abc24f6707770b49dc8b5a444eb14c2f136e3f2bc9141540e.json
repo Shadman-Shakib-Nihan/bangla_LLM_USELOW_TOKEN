@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-956c6d14-9862-419f-8083-49e2bbbc0d9b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer 'বোনির' matches gold 'বোনি' and context states debut via film বোনির\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. Question: \"কৃতি খরবন্দা কোন তেলুগু সিনেমার মাধ্যমে অভিনয় জীবন শুরু করেন?\" Gold answer: \"বোনি\". Context says he debuted through film \"বোনির\". So correct answer is \"বোনি\". Model answer: \"বোনির।\" That's essentially same, includes suffix. It's correct. So correct = yes. Supported: does context support? Yes, context says \"তিনি তেলুগু চলচ্চিত্র বোনির মাধ্যমে আত্মপ্রকাশ করেন.\" So supported yes. Abstain not applicable, so abstain_appropriate = \"n/a\". Reason: Model answer matches gold and is supported by context."
+      }
+    }
+  ],
+  "created": 1797788913,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_fee8ec7290",
+  "usage": {
+    "completion_tokens": 200,
+    "prompt_tokens": 1201,
+    "total_tokens": 1401,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 140,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.22521928,
+    "prompt_time": 0.039455605,
+    "completion_time": 0.277045016,
+    "total_time": 0.316500621
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa93k9de73anmc87rz038zp",
+    "seed": 20261110
+  }
+}

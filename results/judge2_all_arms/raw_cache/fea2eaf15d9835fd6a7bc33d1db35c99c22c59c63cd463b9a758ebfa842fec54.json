@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-6d625d38-8b38-4ade-9b81-dba19b02cc91",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer matches gold answer and context states recognition occurred in ১৭৯৭ খ্রিষ্টাব্দে.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. MODEL_ANSWER \"১৭৯৭ খ্রিষ্টাব্দে।\" GOLD \"১৭৯৭ খ্রিষ্টাব্দে\". Correct yes. Supported: does context contain that? In context: \"... ১৭৯৭ খ্রিষ্টাব্দে ন্যিন-ছে-'ওদ-জের একজন অবতারী লামা হিসেবে স্বীকৃতি পেয়ে যান।\" So answer supported yes. Abstain not applicable. So abstain_appropriate \"n/a\". Reason concise."
+      }
+    }
+  ],
+  "created": 1797788971,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_b122d113d3",
+  "usage": {
+    "completion_tokens": 165,
+    "prompt_tokens": 1217,
+    "total_tokens": 1382,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 106,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.268506914,
+    "prompt_time": 0.028772546,
+    "completion_time": 0.252900847,
+    "total_time": 0.281673393
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa95cc5etxve071cgmtdn4h",
+    "seed": 20261110
+  }
+}

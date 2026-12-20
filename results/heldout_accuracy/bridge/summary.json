@@ -1,0 +1,98 @@
+{
+ "calls": 90,
+ "cost_usd": 0.032531,
+ "providers": {
+  "Google AI Studio": 90
+ },
+ "models_returned": {
+  "google/gemini-3.1-flash-lite": 30,
+  "google/gemini-3.5-flash-lite": 60
+ },
+ "gen": {
+  "exact_match": 30,
+  "match_after_nfc_whitespace": 30,
+  "exact_by_arm": {
+   "dense_top5_C1": 10,
+   "M1_B512": 10,
+   "M3_BGERerank_B512": 10
+  },
+  "parse_fail": 0,
+  "finish": {
+   "stop": 30
+  },
+  "reasoning_tokens": 0,
+  "prompt_tokens": 16832,
+  "completion_tokens": 290,
+  "cost_usd": 0.004643,
+  "differences": []
+ },
+ "judge_b_saved_answers": {
+  "strict_agree": 29,
+  "fourway_agree": 29,
+  "parse_fail": 0,
+  "strict_by_arm": {
+   "dense_top5_C1": 10,
+   "M1_B512": 10,
+   "M3_BGERerank_B512": 9
+  },
+  "reasoning_tokens": 0,
+  "cost_usd": 0.013944,
+  "disagreements": [
+   {
+    "arm": "M3_BGERerank_B512",
+    "item_id": "A:678335#4:6",
+    "saved": "yes",
+    "new": "partly"
+   }
+  ]
+ },
+ "judge_c_new_answers": {
+  "strict_agree": 29,
+  "fourway_agree": 29,
+  "parse_fail": 0,
+  "strict_by_arm": {
+   "dense_top5_C1": 10,
+   "M1_B512": 10,
+   "M3_BGERerank_B512": 9
+  },
+  "reasoning_tokens": 0,
+  "cost_usd": 0.013944,
+  "disagreements": [
+   {
+    "arm": "M3_BGERerank_B512",
+    "item_id": "A:678335#4:6",
+    "saved": "yes",
+    "new": "partly"
+   }
+  ]
+ },
+ "strict_yes": {
+  "saved": 23,
+  "b": 22,
+  "c": 22
+ },
+ "price_check": {
+  "a": {
+   "billed": 0.004643,
+   "listed_standard": 0.004643,
+   "ratio": 1.0
+  },
+  "b": {
+   "billed": 0.013944,
+   "listed_standard": 0.013944,
+   "ratio": 1.0
+  },
+  "c": {
+   "billed": 0.013944,
+   "listed_standard": 0.013944,
+   "ratio": 1.0
+  }
+ },
+ "pass": {
+  "b_strict>=28": true,
+  "c_strict>=28": true,
+  "no_parse_failures": true,
+  "gen_reasoning_tokens_zero": true,
+  "overall": true
+ }
+}

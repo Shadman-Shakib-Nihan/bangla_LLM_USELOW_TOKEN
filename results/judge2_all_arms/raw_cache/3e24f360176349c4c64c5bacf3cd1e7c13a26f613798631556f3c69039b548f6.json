@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-3ec8350e-345e-4317-a43f-71906ca6e4d9",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer gives ১৭৯৮, matching gold and context stating the book was published in ১৭৯৮.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. Model answer: \"১৭৯৮ সালে।\" Gold answer: \"১৭৯৮\". That's correct. Supported by context: context says ১৭৯৮ সালে তাঁর বিখ্যাত গ্রন্থ... So yes supported. Abstain not applicable. So abstain_appropriate \"n/a\". Reason concise."
+      }
+    }
+  ],
+  "created": 1797789391,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_a5e2698f4b",
+  "usage": {
+    "completion_tokens": 126,
+    "prompt_tokens": 1201,
+    "total_tokens": 1327,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 66,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.273523492,
+    "prompt_time": 0.031135831,
+    "completion_time": 0.208386985,
+    "total_time": 0.239522816
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9j6jpezxtyy9nfrn5sktj",
+    "seed": 20261110
+  }
+}

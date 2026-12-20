@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-d91dec61-c91d-42eb-999b-344a22deaaad",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer matches gold answer and is directly supported by context phrase\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to output JSON. Model answer: \"স্রোত এবং ঢেউয়ের কারণে।\" Gold answer: \"স্রোত এবং ঢেউয়ের\". That's matching. So correct = yes. Supported: Context says same phrase. So supported = yes. Abstain not applicable => \"n/a\". Reason: matches gold and context."
+      }
+    }
+  ],
+  "created": 1797789513,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_461d711d19",
+  "usage": {
+    "completion_tokens": 120,
+    "prompt_tokens": 1227,
+    "total_tokens": 1347,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 71,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.163463715,
+    "prompt_time": 0.079897016,
+    "completion_time": 0.208807973,
+    "total_time": 0.288704989
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9nxc1evttzd78kdedrvgr",
+    "seed": 20261110
+  }
+}

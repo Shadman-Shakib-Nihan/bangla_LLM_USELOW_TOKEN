@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-50b3fb17-75bf-4939-843d-9595f0a7ef31",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"partly\",\"supported\":\"n/a\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model says he is a notable Bengali fiction writer, aligning partially with gold's description as a writer but adds unsupported details.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need evaluate. GOLD: \"বাংলা জনপ্রিয় ধারার লেখক\" (Bengali popular genre writer). Model: says \"প্রখ্যাত বাঙালি কথাসাহিত্যিক... অ্যাডভেঞ্চার ও ভ্রমণকাহিনিমূলক উপন্যাসের জন্য বিখ্যাত\". That is similar: writer, but mentions adventure travel novels, not specifically \"popular genre\". It's still a writer, so partially correct? Probably partly. supported: no context, so \"n/a\". abstain_appropriate: not abstention, so \"n/a\". Reason accordingly."
+      }
+    }
+  ],
+  "created": 1797790172,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_8ac3539e6c",
+  "usage": {
+    "completion_tokens": 186,
+    "prompt_tokens": 740,
+    "total_tokens": 926,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 123,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.225299147,
+    "prompt_time": 0.054552789,
+    "completion_time": 0.309512423,
+    "total_time": 0.364065212
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maaaa117ewxsekyxkwg0pxpc",
+    "seed": 20261110
+  }
+}

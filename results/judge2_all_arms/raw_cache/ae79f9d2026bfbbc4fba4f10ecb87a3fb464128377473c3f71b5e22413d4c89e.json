@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-17489680-93d1-4f00-b592-7d0a1d785ab4",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"no\",\"supported\":\"n/a\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer আশ্বিন শুক্লপক্ষ differs from gold answer মাঘ কৃষ্ণপক্ষ\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. Gold answer: \"মাঘ কৃষ্ণপক্ষ\". Model answer: \"আশ্বিন শুক্লপক্ষ।\" That's incorrect. So correct = \"no\". Supported: Context is \"NO CONTEXT\" so supported = \"n/a\". Abstain_appropriate: model not abstention, so \"n/a\". Reason: Model answer does not match gold."
+      }
+    }
+  ],
+  "created": 1797790111,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_2537c0c033",
+  "usage": {
+    "completion_tokens": 137,
+    "prompt_tokens": 698,
+    "total_tokens": 835,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 80,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.209774429,
+    "prompt_time": 0.021895418,
+    "completion_time": 0.196701108,
+    "total_time": 0.218596526
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maaa85t6eaqv4yasm0sn38fc",
+    "seed": 20261110
+  }
+}

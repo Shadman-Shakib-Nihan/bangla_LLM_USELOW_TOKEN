@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-879a0999-11e4-47e6-9f8d-c5db4c37160c",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer 'দুইবিভক্ত' matches gold and context states the tail is two‑split.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need evaluate. Gold answer: \"দুইবিভক্ত\" (means bifurcated). Model answer: \"দুইবিভক্ত।\" same, correct yes.\n\nSupported by context: context mentions \"এর লেজ দুইবিভক্ত.\" multiple times. So supported yes.\n\nAbstain not applicable, so \"n/a\".\n\nReason: Model matches gold and context states tail is bifurcated."
+      }
+    }
+  ],
+  "created": 1797789693,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_f78e8edd60",
+  "usage": {
+    "completion_tokens": 144,
+    "prompt_tokens": 1174,
+    "total_tokens": 1318,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 86,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.011615987,
+    "prompt_time": 0.027826204,
+    "completion_time": 0.230664594,
+    "total_time": 0.258490798
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9vd28e84bbej93hdxy2at",
+    "seed": 20261110
+  }
+}

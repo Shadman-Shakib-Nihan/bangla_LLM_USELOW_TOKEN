@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-b650f28c-e1a6-474d-b330-1f6a01be40d7",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer matches gold answer and context states mother was মায়াদেবী\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. MODEL_ANSWER: \"মায়াদেবী।\" Gold answer: \"মায়াদেবী\". So correct yes. Supported by context: context mentions মায়াদেবী as mother. Yes fully supported. Abstain not applicable. So abstain_appropriate \"n/a\". Reason concise."
+      }
+    }
+  ],
+  "created": 1797789874,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_ab8e9db042",
+  "usage": {
+    "completion_tokens": 119,
+    "prompt_tokens": 1195,
+    "total_tokens": 1314,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 67,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.011723335,
+    "prompt_time": 0.054263281,
+    "completion_time": 0.174405562,
+    "total_time": 0.228668843
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maaa0xs1etwvsvtdqcmv7r0k",
+    "seed": 20261110
+  }
+}

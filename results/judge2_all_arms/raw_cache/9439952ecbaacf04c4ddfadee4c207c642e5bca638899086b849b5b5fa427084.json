@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-85adb6e9-94e0-4232-aac1-13f7f1bdf29b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer matches gold answer and context mentions Sumer as the other supra‑ancient civilization.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need evaluate. Question: \"কারাল সভ্যতা ছাড়া প্রাচীন পৃথিবীর আর কোন সভ্যতাকে সুপ্রাচীন বলে উল্লেখ করা হয়েছে?\" Means: besides Caral civilization, which other ancient civilization is mentioned as \"supra-ancient\"? Gold answer: \"সুমের\" (Sumer). Model answer: \"সুমের সভ্যতা।\" That's correct. So correct = yes.\n\nSupported: Does context contain that Sumer is the other? In context: It says \"কালের বিচারে এই সভ্যতার সর্বোত্তম বিকাশের সময়টি ছিল পুরনো পৃথিবীর সুমের সভ্যতার থেকে হাজার বছর পরে\" and later \"প্রাচীন পৃথিবীর সুপ্রাচীন দুই সভ্যতা (অন্যটি হল সুমের)\". So yes, supported. So supported = yes.\n\nAbstain: not abstain, so n/a.\n\nReason: Provide concise."
+      }
+    }
+  ],
+  "created": 1797789033,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_39014ac199",
+  "usage": {
+    "completion_tokens": 249,
+    "prompt_tokens": 2810,
+    "total_tokens": 3059,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 193,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.01009211,
+    "prompt_time": 0.064121437,
+    "completion_time": 0.40930806,
+    "total_time": 0.473429497
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa978fzenkb27qczcez4srr",
+    "seed": 20261110
+  }
+}

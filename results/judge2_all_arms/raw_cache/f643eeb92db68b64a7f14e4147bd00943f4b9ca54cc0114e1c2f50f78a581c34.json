@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-fec33e01-a6a6-456a-9588-9920d77b85b1",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer matches gold answer and context states ক্লাইমেনেস্ত্রা cursed ওরেস্তেস before death.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. Model answer: \"ক্লাইমেনেস্ত্রা।\" Gold answer: \"ক্লাইমেনেস্ত্রা\". They match. So correct = yes.\n\nSupported: Does context support? Context says: \"মৃত্যুর আগমুহূর্তে ক্লাইমেনেস্ত্রা ওরেস্তেসকে অভিশাপ দিয়ে যান।\" So yes supported fully. So supported = yes.\n\nAbstain not applicable. So abstain_appropriate = n/a.\n\nReason: correct and supported by context. Provide short reason."
+      }
+    }
+  ],
+  "created": 1797789331,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_ab8e9db042",
+  "usage": {
+    "completion_tokens": 183,
+    "prompt_tokens": 1210,
+    "total_tokens": 1393,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 121,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.011782915,
+    "prompt_time": 0.027500292,
+    "completion_time": 0.258572229,
+    "total_time": 0.286072521
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9gbz9erctk89902qc11fm",
+    "seed": 20261110
+  }
+}

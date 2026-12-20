@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-39868e53-332e-4502-925a-98a458cba8d7",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"abstained\",\"supported\":\"n/a\",\"abstain_appropriate\":\"no\",\"reason\":\"Context states মারে বিসেট জন্ম Port Elizabeth, but model answered INSUFFICIENT_EVIDENCE, abstention not appropriate.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. Question: \"মারে বিসেট কোথায় জন্মগ্রহণ করেন?\" (Where was Mare Biset born?) Gold answer: \"পোর্ট এলিজাবেথে\" (Port Elizabeth). Context: It has some Bengali text, first line: \"মুরে ম্যাসাচুসেটসের মিলফোর্ডে। পোর্ট এলিজাবেথে মারে বিসেট ...\" So context includes \"পোর্ট এলিজাবেথে মারে বিসেট ...\" indicating birthplace is Port Elizabeth. Model answer: \"INSUFFICIENT_EVIDENCE\" which is an abstention.\n\nCorrect: Since model abstains, correct field = \"abstained\". Supported: Since abstention, supported = \"n/a\". Abstain_appropriate: Need to see if abstention appropriate. Context does contain the answer (Port Elizabeth). So abstention not appropriate => \"no\". Reason: Context shows Port Elizabeth as birthplace, model abstained."
+      }
+    }
+  ],
+  "created": 1797789752,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_ebe84a590d",
+  "usage": {
+    "completion_tokens": 263,
+    "prompt_tokens": 1200,
+    "total_tokens": 1463,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 198,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.201676118,
+    "prompt_time": 0.029807222,
+    "completion_time": 0.412506698,
+    "total_time": 0.44231392
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9x69pe48r3e33xp5j4ts5",
+    "seed": 20261110
+  }
+}

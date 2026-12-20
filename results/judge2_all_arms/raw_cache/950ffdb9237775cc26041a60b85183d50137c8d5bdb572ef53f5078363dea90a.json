@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-f0b6cba6-6731-4880-81ff-fe039b5b3a74",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer matches gold answer and context mentions Sumer civilization as older than Caral.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. Question: \"কারাল সভ্যতা ছাড়া প্রাচীন পৃথিবীর আর কোন সভ্যতাকে সুপ্রাচীন বলে উল্লেখ করা হয়েছে?\" Means: besides Caral civilization, which other ancient civilization is mentioned as \"super ancient\"? Gold answer: \"সুমের\". Model answer: \"সুমের সভ্যতা।\" That's correct.\n\nSupported by context? In context: last sentence: \"কালের বিচারে এই সভ্যতার সর্বোত্তম বিকাশের সময়টি ছিল পুরনো পৃথিবীর সুমের সভ্যতার থেকে হাজার বছর\". It mentions Sumer civilization as older. So supports answer. Yes.\n\nAbstain not applicable.\n\nThus JSON: correct yes, supported yes, abstain_appropriate n/a, reason concise.\n\n"
+      }
+    }
+  ],
+  "created": 1797788851,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_8a71633dcf",
+  "usage": {
+    "completion_tokens": 214,
+    "prompt_tokens": 1210,
+    "total_tokens": 1424,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 160,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.012163377,
+    "prompt_time": 0.028544043,
+    "completion_time": 0.316301903,
+    "total_time": 0.344845946
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa91q8ae548m8nj17qdym9v",
+    "seed": 20261110
+  }
+}

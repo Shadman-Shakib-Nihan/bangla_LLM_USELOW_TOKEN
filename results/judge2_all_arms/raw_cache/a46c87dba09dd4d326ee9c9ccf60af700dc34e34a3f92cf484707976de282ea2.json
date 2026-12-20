@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-2adf6c6a-9e6f-4e56-9650-f366ff246b2c",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"abstained\",\"supported\":\"n/a\",\"abstain_appropriate\":\"no\",\"reason\":\"Context describes male calls \\\"চিরর্-চিরর্...\\\" indicating sound, so answer exists; abstention inappropriate.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need evaluate. QUESTION: \"কালো ডানা চিল প্রজাতির পাখিরা প্রজনন ঋতুতে কেমন শব্দ করে?\" (What sound do black-winged kite birds make in breeding season?) GOLD_ANSWER: \"ঔচ্চস্বরে\" (loudly). MODEL_ANSWER: \"INSUFFICIENT_EVIDENCE\" which is an abstention.\n\ncorrect: Since model abstains, label \"abstained\". supported: abstention => \"n/a\". abstain_appropriate: need check if context contains answer. Does context mention sound? It says male bird calls \"চিরর্-চিরর্-চিরর্...\" during breeding. That's a sound description, not exactly \"ঔচ্চস্বরে\" but indicates they call. So context does contain answer about sound. Therefore abstaining is not appropriate. So abstain_appropriate = \"no\". Reason accordingly."
+      }
+    }
+  ],
+  "created": 1797789211,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_ea5c5e4872",
+  "usage": {
+    "completion_tokens": 258,
+    "prompt_tokens": 1731,
+    "total_tokens": 1989,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 192,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.009645273,
+    "prompt_time": 0.040748757,
+    "completion_time": 0.362582346,
+    "total_time": 0.403331103
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9cpt1e5ssb0x2e4b3c8fc",
+    "seed": 20261110
+  }
+}

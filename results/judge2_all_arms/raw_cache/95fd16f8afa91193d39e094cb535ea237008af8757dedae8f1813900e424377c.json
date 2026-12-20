@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-81502554-fc58-4aab-ad74-743adf2c082c",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"abstained\",\"supported\":\"n/a\",\"abstain_appropriate\":\"yes\",\"reason\":\"Model abstains; context lacks the 19 December 2014 release date.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. Question: release date of film Badshahi Angti. Gold answer: 19 December 2014. Context: mentions many dates, including 1967 December, 1 Jan 1968, 12 Dec 1987, 22 May 2001. No 2014. So gold answer not in context. Model answer: INSUFFICIENT_EVIDENCE -> abstention. correct? Since model abstains, correct field should be \"abstained\". supported: since abstention, set \"n/a\". abstain_appropriate: is abstention appropriate? Context does not contain the answer (no 19 Dec 2014). So yes. reason accordingly."
+      }
+    }
+  ],
+  "created": 1797790053,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_3b3afe919f",
+  "usage": {
+    "completion_tokens": 200,
+    "prompt_tokens": 1205,
+    "total_tokens": 1405,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 145,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.273782212,
+    "prompt_time": 0.028035406,
+    "completion_time": 0.304005909,
+    "total_time": 0.332041315
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maaa6cn7etn8scy3wjb47jc6",
+    "seed": 20261110
+  }
+}

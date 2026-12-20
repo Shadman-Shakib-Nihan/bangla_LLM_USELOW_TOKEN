@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-6d426fc6-8e25-4660-b2f2-ed1df7ba865d",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer matches gold and is directly stated in context as Turkey's national sport.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to output JSON. Model answer matches gold: \"ইয়াগলি গুরেস বা অয়েলড রেসলিং\". Correct = yes. Supported: context contains that sentence: \"তুরস্কের জাতীয় খেলা হচ্ছে ঐতিহ্যবাহী ইয়াগলি গুরেস বা অয়েলড রেসলিং।\" So supported yes. Abstain not applicable => n/a. Reason short."
+      }
+    }
+  ],
+  "created": 1797789031,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_39014ac199",
+  "usage": {
+    "completion_tokens": 142,
+    "prompt_tokens": 1223,
+    "total_tokens": 1365,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 89,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.010365088,
+    "prompt_time": 0.02779778,
+    "completion_time": 0.212985348,
+    "total_time": 0.240783128
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9772be10a29ddwvwys8p6",
+    "seed": 20261110
+  }
+}

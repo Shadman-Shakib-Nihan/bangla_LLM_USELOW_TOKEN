@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-12110512-39af-4dde-8f25-4e28e4499290",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"abstained\",\"supported\":\"n/a\",\"abstain_appropriate\":\"yes\",\"reason\":\"Model abstains; context lacks length info for India's first expressway, making abstention appropriate.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need evaluate. Question: India's first expressway length? Gold answer: \"মুম্বই-পুনে এক্সপ্রেসওয়ে\" (just name, not length). Model answer: INSUFFICIENT_EVIDENCE (abstention). Correct? Since gold answer is not abstention, model abstains => correct = \"abstained\"? According to definition: if MODEL_ANSWER is an abstention such as INSUFFICIENT_EVIDENCE, then correct = \"abstained\". Yes.\n\nSupported: since model abstains, supported = \"n/a\". abstain_appropriate: need check if context contains answer. Context does not give length, just description, not the length. It doesn't contain answer to question (which asks length). So abstain appropriate = \"yes\". Reason accordingly.\n\nReturn JSON."
+      }
+    }
+  ],
+  "created": 1797789453,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_ea5c5e4872",
+  "usage": {
+    "completion_tokens": 227,
+    "prompt_tokens": 1212,
+    "total_tokens": 1439,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 169,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.011569901,
+    "prompt_time": 0.027480742,
+    "completion_time": 0.354574035,
+    "total_time": 0.382054777
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9m2nseyrrdkv9wxqy8mhe",
+    "seed": 20261110
+  }
+}

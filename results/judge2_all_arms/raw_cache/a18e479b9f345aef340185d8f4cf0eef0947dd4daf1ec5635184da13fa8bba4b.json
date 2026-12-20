@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-4f2312ef-f061-4ad2-9997-1972858f0380",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"abstained\",\"supported\":\"n/a\",\"abstain_appropriate\":\"yes\",\"reason\":\"Model abstains; context lacks clear statement of US and abroad participation locations.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. Question: locations Brad Pitt and Angelina Jolie participated in various social activities. Gold answer: \"যুক্তরাষ্ট্র ও যুক্তরাষ্ট্রের বাইরে\" meaning \"United States and outside the United States\". Model answer: \"INSUFFICIENT_EVIDENCE\" i.e. abstain.\n\nCorrect: Since model abstains, correct field should be \"abstained\". Supported: abstention => \"n/a\". Abstain_appropriate: need check if context contains answer. Context mentions they are American, mentions UN refugee agency, worldwide humanitarian work, but does it specify locations? It says \"তিনি আমেরিকা এবং ইউরোপের কতিপয় অকৃত্রিম শিষ\" incomplete. Not clear. Likely does not contain explicit \"United States and outside\". So abstention appropriate = yes. Reason accordingly."
+      }
+    }
+  ],
+  "created": 1797789994,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_81398fd456",
+  "usage": {
+    "completion_tokens": 221,
+    "prompt_tokens": 1222,
+    "total_tokens": 1443,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 167,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.268674226,
+    "prompt_time": 0.029880814,
+    "completion_time": 0.383017341,
+    "total_time": 0.412898155
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maaa4jzfefjtfjge5ka5ars3",
+    "seed": 20261110
+  }
+}

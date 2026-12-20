@@ -1,0 +1,307 @@
+{
+ "n_items": 100,
+ "answerable": 85,
+ "unanswerable": 15,
+ "agreement": {
+  "C0": {
+   "n": 100,
+   "fourway": {
+    "k": 97,
+    "n": 100,
+    "pct": 97.0,
+    "ci": [
+     91.5,
+     99.0
+    ]
+   },
+   "kappa_fourway": 0.948,
+   "strict": {
+    "k": 97,
+    "n": 100,
+    "pct": 97.0,
+    "ci": [
+     91.5,
+     99.0
+    ]
+   },
+   "kappa_strict": 0.891,
+   "frozen_yes_oss_not": 2,
+   "oss_yes_frozen_not": 1
+  },
+  "dense_top5": {
+   "n": 100,
+   "fourway": {
+    "k": 92,
+    "n": 100,
+    "pct": 92.0,
+    "ci": [
+     85.0,
+     95.9
+    ]
+   },
+   "kappa_fourway": 0.827,
+   "strict": {
+    "k": 96,
+    "n": 100,
+    "pct": 96.0,
+    "ci": [
+     90.2,
+     98.4
+    ]
+   },
+   "kappa_strict": 0.908,
+   "frozen_yes_oss_not": 1,
+   "oss_yes_frozen_not": 3
+  },
+  "M1_B512": {
+   "n": 100,
+   "fourway": {
+    "k": 93,
+    "n": 100,
+    "pct": 93.0,
+    "ci": [
+     86.3,
+     96.6
+    ]
+   },
+   "kappa_fourway": 0.854,
+   "strict": {
+    "k": 95,
+    "n": 100,
+    "pct": 95.0,
+    "ci": [
+     88.8,
+     97.8
+    ]
+   },
+   "kappa_strict": 0.889,
+   "frozen_yes_oss_not": 2,
+   "oss_yes_frozen_not": 3
+  },
+  "all": {
+   "n": 300,
+   "fourway": {
+    "k": 282,
+    "n": 300,
+    "pct": 94.0,
+    "ci": [
+     90.7,
+     96.2
+    ]
+   },
+   "kappa_fourway": 0.904,
+   "strict": {
+    "k": 288,
+    "n": 300,
+    "pct": 96.0,
+    "ci": [
+     93.1,
+     97.7
+    ]
+   },
+   "kappa_strict": 0.92,
+   "frozen_yes_oss_not": 5,
+   "oss_yes_frozen_not": 7
+  }
+ },
+ "accuracy_answerable": {
+  "C0": {
+   "frozen_strict": {
+    "k": 17,
+    "n": 85,
+    "pct": 20.0,
+    "ci": [
+     12.9,
+     29.7
+    ]
+   },
+   "gpt_oss_strict": {
+    "k": 16,
+    "n": 85,
+    "pct": 18.8,
+    "ci": [
+     11.9,
+     28.4
+    ]
+   },
+   "frozen_lenient": {
+    "k": 17,
+    "n": 85,
+    "pct": 20.0,
+    "ci": [
+     12.9,
+     29.7
+    ]
+   },
+   "gpt_oss_lenient": {
+    "k": 17,
+    "n": 85,
+    "pct": 20.0,
+    "ci": [
+     12.9,
+     29.7
+    ]
+   }
+  },
+  "dense_top5": {
+   "frozen_strict": {
+    "k": 66,
+    "n": 85,
+    "pct": 77.6,
+    "ci": [
+     67.7,
+     85.2
+    ]
+   },
+   "gpt_oss_strict": {
+    "k": 69,
+    "n": 85,
+    "pct": 81.2,
+    "ci": [
+     71.6,
+     88.1
+    ]
+   },
+   "frozen_lenient": {
+    "k": 66,
+    "n": 85,
+    "pct": 77.6,
+    "ci": [
+     67.7,
+     85.2
+    ]
+   },
+   "gpt_oss_lenient": {
+    "k": 69,
+    "n": 85,
+    "pct": 81.2,
+    "ci": [
+     71.6,
+     88.1
+    ]
+   }
+  },
+  "M1_B512": {
+   "frozen_strict": {
+    "k": 64,
+    "n": 85,
+    "pct": 75.3,
+    "ci": [
+     65.2,
+     83.2
+    ]
+   },
+   "gpt_oss_strict": {
+    "k": 66,
+    "n": 85,
+    "pct": 77.6,
+    "ci": [
+     67.7,
+     85.2
+    ]
+   },
+   "frozen_lenient": {
+    "k": 65,
+    "n": 85,
+    "pct": 76.5,
+    "ci": [
+     66.4,
+     84.2
+    ]
+   },
+   "gpt_oss_lenient": {
+    "k": 67,
+    "n": 85,
+    "pct": 78.8,
+    "ci": [
+     69.0,
+     86.2
+    ]
+   }
+  }
+ },
+ "abstention_unanswerable": {
+  "C0": {
+   "sentinel": {
+    "k": 3,
+    "n": 15,
+    "pct": 20.0,
+    "ci": [
+     7.0,
+     45.2
+    ]
+   },
+   "frozen_label_abstained": 4,
+   "gpt_oss_label_abstained": 4
+  },
+  "dense_top5": {
+   "sentinel": {
+    "k": 14,
+    "n": 15,
+    "pct": 93.3,
+    "ci": [
+     70.2,
+     98.8
+    ]
+   },
+   "frozen_label_abstained": 14,
+   "gpt_oss_label_abstained": 14
+  },
+  "M1_B512": {
+   "sentinel": {
+    "k": 14,
+    "n": 15,
+    "pct": 93.3,
+    "ci": [
+     70.2,
+     98.8
+    ]
+   },
+   "frozen_label_abstained": 14,
+   "gpt_oss_label_abstained": 14
+  }
+ },
+ "M1_minus_dense_answerable": {
+  "frozen": {
+   "n": 85,
+   "diff_pp": -2.4,
+   "ci_pp": [
+    -8.2,
+    3.5
+   ],
+   "M1_only": 2,
+   "dense_only": 4
+  },
+  "gpt_oss": {
+   "n": 85,
+   "diff_pp": -3.5,
+   "ci_pp": [
+    -8.2,
+    0.0
+   ],
+   "M1_only": 0,
+   "dense_only": 3
+  }
+ },
+ "run": {
+  "calls": 300,
+  "parse_failures": 0,
+  "cost_usd": 0.162131,
+  "retries": 0,
+  "providers": {
+   "Groq | openai/gpt-oss-120b": 300
+  },
+  "runs": [
+   {
+    "calls": 300,
+    "spend_total_usd": 0.162131,
+    "parse_fail": 0,
+    "retries": 0,
+    "stop_reason": null,
+    "wall_s": 45.4,
+    "balance_after": 1.2597,
+    "ended": "2026-12-20T22:29:54.558376+00:00"
+   }
+  ]
+ }
+}

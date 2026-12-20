@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-434ec922-7c15-4583-b5c7-a631bee3f639",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model repeats gold answer; context states his resignation caused Hasan to assume presidency.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. MODEL_ANSWER: \"সাবেক রাষ্ট্রপতি মোহাম্মদ নাশিদের পদত্যাগজনিত কারণে।\" Gold answer same. So correct yes. Supported by context: context contains that sentence. Yes fully supported. Abstain not applicable => \"n/a\". Reason concise."
+      }
+    }
+  ],
+  "created": 1797789992,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_3b3afe919f",
+  "usage": {
+    "completion_tokens": 118,
+    "prompt_tokens": 1241,
+    "total_tokens": 1359,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 66,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.273661355,
+    "prompt_time": 0.029302347,
+    "completion_time": 0.204844343,
+    "total_time": 0.23414669
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maaa4gnke0pvc4gyf6793yf8",
+    "seed": 20261110
+  }
+}

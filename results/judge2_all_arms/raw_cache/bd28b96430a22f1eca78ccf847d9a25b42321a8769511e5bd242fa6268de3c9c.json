@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-17fc2c2d-47eb-4835-ba73-2a32d3744563",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer matches gold answer and context states the same fact.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. Question asks: \"মহাসাংঘিকদের মতে উন্নত বোধিসত্ত্বেরা কিসের কঠিন বন্ধনে আবদ্ধ?\" Answer should be \"কর্মের\". Gold answer: \"কর্মের\". Model answer: \"কর্মের।\" Same meaning. So correct = yes.\n\nSupported: Does context contain that? Context says: \"মহাসাংঘিকের মতে, উন্নত বোধিসত্ত্বেরা কর্মের কঠিন বন্ধনে আবদ্ধ।\" So yes supported fully. supported = yes.\n\nabstain_appropriate: Model answer is not abstention, so \"n/a\".\n\nReason: Provide brief reason."
+      }
+    }
+  ],
+  "created": 1797789512,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_b122d113d3",
+  "usage": {
+    "completion_tokens": 189,
+    "prompt_tokens": 1204,
+    "total_tokens": 1393,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 140,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.374082138,
+    "prompt_time": 0.027835979,
+    "completion_time": 0.272605157,
+    "total_time": 0.300441136
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9nvy8e1k8vn241d8skbwc",
+    "seed": 20261110
+  }
+}

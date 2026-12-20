@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-19cbb86b-2e7b-49e7-9109-cea2aa0d4f30",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer matches gold answer and context states establishment in ফ্রান্সের কান শহরে\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. MODEL_ANSWER: \"ফ্রান্সের কান শহরে।\" Gold answer: \"কান\". That's correct. Supported by context: context says \"১৯৫৫ সালে এই সংস্থানটির প্রতিষ্ঠা করাহয় ফ্রান্সের কান শহরে।\" So yes supported. Not abstention. abstain_appropriate = n/a. Reason concise."
+      }
+    }
+  ],
+  "created": 1797789633,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_aefdabb252",
+  "usage": {
+    "completion_tokens": 135,
+    "prompt_tokens": 1208,
+    "total_tokens": 1343,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 80,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.269154313,
+    "prompt_time": 0.029991737,
+    "completion_time": 0.192564006,
+    "total_time": 0.222555743
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9sjf3eb39x2cyxssm955s",
+    "seed": 20261110
+  }
+}

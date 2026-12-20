@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-2b2b91c1-8412-4e3b-aa7d-aa43c85e6a0c",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"abstained\",\"supported\":\"n/a\",\"abstain_appropriate\":\"yes\",\"reason\":\"Context lacks any weight info; model abstains, which is appropriate.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need evaluate. Question: \"মালুরাস এলেগ্যান্সের ওজন কত?\" Gold answer: \"৮-১১ গ্রাম\". Context: does it contain weight? I see no weight info. So model answered \"INSUFFICIENT_EVIDENCE\" which is an abstention. correct? Since gold answer is provided, model abstained, so correct = \"abstained\"? According to definition: if MODEL_ANSWER is an abstention, correct = \"abstained\". Yes.\n\nsupported: since abstention, supported = \"n/a\".\n\nabstain_appropriate: Need check if context contains answer. Context does not mention weight. So abstaining is appropriate => \"yes\".\n\nReason: Provide brief.\n\n"
+      }
+    }
+  ],
+  "created": 1797789931,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_39014ac199",
+  "usage": {
+    "completion_tokens": 202,
+    "prompt_tokens": 1199,
+    "total_tokens": 1401,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 149,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.009361286,
+    "prompt_time": 0.027723393,
+    "completion_time": 0.304957488,
+    "total_time": 0.332680881
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maaa2p1qe41t9bbk7azv16b7",
+    "seed": 20261110
+  }
+}

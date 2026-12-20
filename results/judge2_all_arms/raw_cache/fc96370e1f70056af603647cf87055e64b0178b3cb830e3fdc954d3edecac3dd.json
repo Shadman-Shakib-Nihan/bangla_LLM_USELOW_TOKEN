@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-ab100d68-e120-492a-81f8-6403f8267e95",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model gives Cyprinidae, matching gold and context states the fish is in Cyprinidae family.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. Model answer: \"Cyprinidae পরিবারের।\" Gold answer: \"Cyprinidae\". That's correct. Supported by context: context says \"পাহাড়ি কালা বাটা (বৈজ্ঞানিক নাম: \"Crossocheilus latius\") ... হচ্ছে Cyprinidae পরিবারের \"Crossocheilus\" গণের একটি স্বাদুপানির মাছ।\" So yes supported. Not abstention. abstain_appropriate = n/a. Reason accordingly."
+      }
+    }
+  ],
+  "created": 1797789151,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_93a3f47329",
+  "usage": {
+    "completion_tokens": 155,
+    "prompt_tokens": 1267,
+    "total_tokens": 1422,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 98,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.208547715,
+    "prompt_time": 0.030751736,
+    "completion_time": 0.231324313,
+    "total_time": 0.262076049
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9aw63epq9fnb6gb1dz9dk",
+    "seed": 20261110
+  }
+}

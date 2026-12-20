@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-b55bfc4d-e2fd-4304-a10e-8a5fedae07a6",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model repeats the condition stated in context and gold answer about the new pir must be the predecessor's khalifa.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to output JSON. Model answer: \"নতুন পীর হিসেবে মনোনীত ব্যক্তিকে অবশ্যই পূর্ববর্তী মরহুম পীরের খলিফা হতে হবে।\"\n\nGold answer same meaning. So correct = yes.\n\nSupported: Does context contain that? Yes, context includes sentence: \"শর্ত থাকে যে, নতুন পীর হিসেবে যিনি মনোনীত হবেন তাকে অবশ্যই পূর্ববর্তী মরহুম পীরের খলিফা হতে হবে।\" So supported = yes.\n\nAbstain not applicable, so \"n/a\".\n\nReason: concise."
+      }
+    }
+  ],
+  "created": 1797789093,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_6334eaf895",
+  "usage": {
+    "completion_tokens": 177,
+    "prompt_tokens": 1718,
+    "total_tokens": 1895,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 118,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.225990986,
+    "prompt_time": 0.113410885,
+    "completion_time": 0.275049659,
+    "total_time": 0.388460544
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9932rebft8mgqx83m1fkv",
+    "seed": 20261110
+  }
+}

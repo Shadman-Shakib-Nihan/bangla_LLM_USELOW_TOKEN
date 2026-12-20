@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-1a87f153-688e-44a3-a890-a275073d7133",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"abstained\",\"supported\":\"n/a\",\"abstain_appropriate\":\"yes\",\"reason\":\"Context lacks any yearly scholarship count; model abstains appropriately.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. QUESTION asks: \"মদীনা ইসলামী বিশ্ববিদ্যালয়ে প্রতি বছর ঠিক কতজন শিক্ষার্থীকে স্কলারশিপ প্রদান করা হয়?\" (How many students get scholarships each year?)\n\nGOLD_ANSWER is empty. So unanswerable? Actually gold empty means no reference answer; we treat as unanswerable, so correct should be \"no\" for any non-abstaining answer, and \"abstained\" if model abstains.\n\nModel answer: INSUFFICIENT_EVIDENCE (abstention). So correct = \"abstained\" (since gold empty, abstention is appropriate). supported: since model abstains, supported = \"n/a\". abstain_appropriate: need check if context contains answer. Does context mention number of scholarships per year? It says \"যে কোন মুসলিম ব্যক্তি স্কলারশিপ প্রোগ্রামের মাধ্যমে এই বিশ্ববিদ্যালয়ে ভর্তি হতে পারবে।\" No number. So abstention appropriate = \"yes\". reason accordingly.\n\nReturn JSON."
+      }
+    }
+  ],
+  "created": 1797789454,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_6cbd6c1946",
+  "usage": {
+    "completion_tokens": 258,
+    "prompt_tokens": 1204,
+    "total_tokens": 1462,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 207,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.313667022,
+    "prompt_time": 0.029460124,
+    "completion_time": 0.39845576,
+    "total_time": 0.427915884
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9m3fyegrtnx90ke7v6ktq",
+    "seed": 20261110
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-923ebd4a-19b9-452e-9003-8aaf5a9bccad",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer matches gold answer and context states college established in ১৮৪১ সালে.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. MODEL_ANSWER: \"১৮৪১ সালে।\" Gold answer: \"১৮৪১ সালে\". Correct yes. Supported by context? Context contains sentence: \"সরকারি কলেজ: ১৮৪১ সালে প্রতিষ্ঠিত হয় ঢাকার প্রথম সরকারি কলেজ ঢাকা কলেজ।\" So yes supported. Abstain not applicable. So abstain_appropriate \"n/a\". Reason concise."
+      }
+    }
+  ],
+  "created": 1797789692,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_99ca07f5c3",
+  "usage": {
+    "completion_tokens": 135,
+    "prompt_tokens": 1184,
+    "total_tokens": 1319,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 81,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.268792149,
+    "prompt_time": 0.02824786,
+    "completion_time": 0.217074661,
+    "total_time": 0.245322521
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9vbmfenv992mnng1yz1dz",
+    "seed": 20261110
+  }
+}

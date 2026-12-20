@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-52c73b08-9689-41c2-91cb-451ae0d82ed7",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer 'ছবির ডিলার' matches gold and is stated in context as টেইলরের বাবা পেশায় ছিলেন একজন ছবির ডিলার\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need evaluate. Question: \"এলিজাবেথ টেইলরের বাবার পেশা কী ছিল?\" (What was Elizabeth Taylor's father's profession?) Gold answer: \"ছবির ডিলার\" (picture dealer). Context includes: \"টেইলরের বাবা ফ্রান্সিস লেন টেইলর ... টেইলরের বাবা পেশায় ছিলেন একজন ছবির ডিলার\". So answer is picture dealer. Model answer: \"ছবির ডিলার।\" matches gold. correct = yes. Supported: context contains that phrase, so yes. abstain_appropriate: model did not abstain, so n/a. Reason: matches gold and supported by context."
+      }
+    }
+  ],
+  "created": 1797789514,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_39014ac199",
+  "usage": {
+    "completion_tokens": 216,
+    "prompt_tokens": 1202,
+    "total_tokens": 1418,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 146,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.163165467,
+    "prompt_time": 0.028439072,
+    "completion_time": 0.30933834,
+    "total_time": 0.337777412
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9ny5xekq9x2m4wxzxfv4j",
+    "seed": 20261110
+  }
+}

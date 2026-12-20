@@ -1,0 +1,43 @@
+{
+ "answerable|C0": {
+  "gemini": 47.321400000000004,
+  "qwen": 14.285700000000002,
+  "qwen_published": 27.678599999999996
+ },
+ "answerable|dense_top5_C1": {
+  "gemini": 80.8036,
+  "qwen": 76.6816,
+  "qwen_published": 77.57849999999999
+ },
+ "dense_itt": 76.33928571428571,
+ "answerable|M1_B512": {
+  "gemini": 80.8036,
+  "qwen": 75.0,
+  "qwen_published": 75.4464
+ },
+ "answerable|M2_B512": {
+  "gemini": 74.5536,
+  "qwen": 67.4107,
+  "qwen_published": 69.1964
+ },
+ "unanswerable|C0": {
+  "gemini": 3.9216,
+  "qwen": 58.823499999999996,
+  "qwen_published": 35.2941
+ },
+ "unanswerable|dense_top5_C1": {
+  "gemini": 66.6667,
+  "qwen": 74.5098,
+  "qwen_published": 72.54899999999999
+ },
+ "unanswerable|M1_B512": {
+  "gemini": 76.4706,
+  "qwen": 78.4314,
+  "qwen_published": 76.4706
+ },
+ "unanswerable|M2_B512": {
+  "gemini": 64.7059,
+  "qwen": 68.6275,
+  "qwen_published": 66.6667
+ }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-437002ef-3268-4c2a-aa12-5ffdb82228aa",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"no\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Gold answer expects location, model gave date (incorrect); date 29 August 570 appears in context, so supported.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need evaluate. Question: when was Abu al-Kasim Muhammad... born? Gold answer: \"মক্কা নগরীতে\" which is location, not date. That's odd. Gold answer gives location, not date. Model answer gives date \"29 August 570 AD\". Correctness: compare to gold answer – gold expects location, model gives date, so not matching. So correct = no. Supported: does context support model answer? Context includes \"তিনি মক্কায় ৫৬৩ খ্রী: ... জন্মগ্রহণ করেন.\" Also earlier says \"মুহাম্মাদ (২৯ আগস্ট ৫৭০ - ...\". So date 29 August 570 is in context. So model answer is supported by context (date present). So supported = yes. Abstain appropriate: model answer is not abstention, so \"n/a\". Reason: Gold answer expects location, model gave date, so incorrect; date is in context, so supported."
+      }
+    }
+  ],
+  "created": 1797789272,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_aa6c5e9d8f",
+  "usage": {
+    "completion_tokens": 258,
+    "prompt_tokens": 1783,
+    "total_tokens": 2041,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 197,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.211941782,
+    "prompt_time": 0.057756791,
+    "completion_time": 0.434007528,
+    "total_time": 0.491764319
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9ehcce2rs6n0c78n3z3r4",
+    "seed": 20261110
+  }
+}

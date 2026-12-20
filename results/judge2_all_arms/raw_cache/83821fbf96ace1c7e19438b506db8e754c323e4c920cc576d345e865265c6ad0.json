@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-35e2c379-e309-42cb-95bb-922392b9bb6d",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer 'দুইবিভক্ত' matches gold and context states 'এর লেজ দুইবিভক্ত'\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. QUESTION: \"দেশি মলা মাছের লেজ কেমন?\" (What is the tail of the local mola fish like?) GOLD_ANSWER: \"দুইবিভক্ত\" (bifurcated). MODEL_ANSWER: \"দুইবিভক্ত।\" Same. So correct yes.\n\nSupported: Does context contain that? In CONTEXT: multiple lines say \"এর লেজ দুইবিভক্ত।\" So yes fully supported.\n\nAbstain not applicable, so \"n/a\".\n\nReason: Model answer matches gold and is supported by context stating tail is bifurcated.\n\nReturn JSON."
+      }
+    }
+  ],
+  "created": 1797789274,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_c98eb13ce4",
+  "usage": {
+    "completion_tokens": 190,
+    "prompt_tokens": 1194,
+    "total_tokens": 1384,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 130,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.26904477,
+    "prompt_time": 0.029455596,
+    "completion_time": 0.286559213,
+    "total_time": 0.316014809
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9ekfae6bs01e41m547btr",
+    "seed": 20261110
+  }
+}

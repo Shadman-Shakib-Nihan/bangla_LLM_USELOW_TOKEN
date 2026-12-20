@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-b4892475-442f-421c-8991-42de9b36a8b0",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer 'কারেং ঘর' matches gold answer and is stated in context as the 16 km tunnel connection.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. Question asks: \"তলাতল ঘরের সাথে যুক্ত দীর্ঘতম গোপন সুড়ঙ্গটি কোন স্থাপনার সাথে সংযুক্ত ছিল?\" The gold answer: \"কারেং ঘর\". Context says: there were two tunnels, one 3 km to Dikhai river, another 16 km long which was connected to কারেং ঘর. So answer is কারেং ঘর. Model answer: \"কারেং ঘর।\" matches. So correct yes. Supported: context contains that fact, so yes. Abstain not applicable, so \"n/a\". Reason: matches gold and supported by context."
+      }
+    }
+  ],
+  "created": 1797789213,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_0ab0882f27",
+  "usage": {
+    "completion_tokens": 197,
+    "prompt_tokens": 2833,
+    "total_tokens": 3030,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 135,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.275485744,
+    "prompt_time": 0.067180895,
+    "completion_time": 0.349517669,
+    "total_time": 0.416698564
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9cr93ea2sy4k5x6gnymn4",
+    "seed": 20261110
+  }
+}

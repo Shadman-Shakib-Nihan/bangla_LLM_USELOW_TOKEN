@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-ceea1d5b-1d43-4b0c-85be-f65ef68630ab",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer matches gold (৩০ টি) and is directly stated in context as the verse count.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need evaluate. MODEL_ANSWER \"৩০ টি।\" Gold \"৩০ টি\". Correct yes. Supported: Context includes first line stating \"এই সূরাটি মক্কায় অবতীর্ণ হয়েছে এবং এর আয়াত সংখ্যা ৩০ টি।\" So supported yes. Abstain not applicable => \"n/a\". Reason concise."
+      }
+    }
+  ],
+  "created": 1797789812,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_4a17ee388c",
+  "usage": {
+    "completion_tokens": 125,
+    "prompt_tokens": 1116,
+    "total_tokens": 1241,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 69,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.20780935,
+    "prompt_time": 0.027418583,
+    "completion_time": 0.211404712,
+    "total_time": 0.238823295
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9z0tweqc8v880vfarwpb1",
+    "seed": 20261110
+  }
+}

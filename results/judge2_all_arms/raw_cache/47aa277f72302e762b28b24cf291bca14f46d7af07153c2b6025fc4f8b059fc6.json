@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-b5a3e6e0-4693-4e68-899c-e8f71baf5bf9",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer matches gold answer and context states he enrolled at ঢাকা বিশ্ববিদ্যালয়.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need to judge. MODEL_ANSWER: \"ঢাকা বিশ্ববিদ্যালয়।\" Gold answer same. So correct yes. Supported? Context contains \"১৯৫৯ সালে তিনি সুনামের সাথে বি.এ পাস করে ঢাকা বিশ্ববিদ্যালয়ে ভর্তি হন।\" So supported yes. Abstain not applicable => \"n/a\". Reason short."
+      }
+    }
+  ],
+  "created": 1797789571,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_0be54467ae",
+  "usage": {
+    "completion_tokens": 120,
+    "prompt_tokens": 1198,
+    "total_tokens": 1318,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 68,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.059308414,
+    "prompt_time": 0.089572808,
+    "completion_time": 0.171702905,
+    "total_time": 0.261275713
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9qpepepqt4p3xyvbf9wg2",
+    "seed": 20261110
+  }
+}

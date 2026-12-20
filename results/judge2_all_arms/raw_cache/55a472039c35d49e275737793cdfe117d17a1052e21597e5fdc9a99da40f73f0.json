@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-3266459c-cb59-4a9c-8ee2-a042b0f1bf10",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model gives ১৮৭৯, matching gold and context stating he umpired in ১৮৭৯.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need evaluate. Model answer: \"১৮৭৯ সালে।\" Gold answer: \"১৮৭৯\". Correct yes. Supported? Context says \"১৮৭৯ সালে আন্তঃরাজ্যীয় রুলস খেলার প্রথমটিতে আম্পায়ার হিসেবে খেলা পরিচালনা করেছিলেন তিনি.\" So supported yes. Abstain not applicable. So abstain_appropriate \"n/a\". Reason concise."
+      }
+    }
+  ],
+  "created": 1797789753,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_0120743396",
+  "usage": {
+    "completion_tokens": 139,
+    "prompt_tokens": 1198,
+    "total_tokens": 1337,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 81,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.268708598,
+    "prompt_time": 0.02969664,
+    "completion_time": 0.230511055,
+    "total_time": 0.260207695
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9x7nwe159h2m6y1376gap",
+    "seed": 20261110
+  }
+}

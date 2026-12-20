@@ -1,0 +1,56 @@
+[
+ {
+  "id": "gen-1797791081-zylCibq4BKYq2gFTEpIU",
+  "object": "chat.completion",
+  "created": 1797791081,
+  "model": "openai/gpt-oss-120b",
+  "provider": "Groq",
+  "system_fingerprint": "fp_fa8e5365bb",
+  "service_tier": "on_demand",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer matches gold answer; context references Sumer civilization as ancient, supporting the answer.\"}",
+     "refusal": null,
+     "reasoning": "We need to judge. Question: \"কারাল সভ্যতা ছাড়া প্রাচীন পৃথিবীর আর কোন সভ্যতাকে সুপ্রাচীন বলে উল্লেখ করা হয়েছে?\" Means: besides Caral civilization, which other ancient civilization is mentioned as \"super ancient\"? Gold answer: \"সুমের\". Model answer: \"সুমের সভ্যতা।\" That's correct.\n\nSupported by context? In context: last sentence: \"কালের বিচারে এই সভ্যতার সর্বোত্তম বিকাশের সময়টি ছিল পুরনো পৃথিবীর সুমের সভ্যতার থেকে হাজার বছর\". It says Caral's peak was thousands of years before Sumer? Actually says Caral's best period was thousands of years from Sumer. Implies Sumer is mentioned as ancient. So answer \"সুমের সভ্যতা\" is supported. Yes.\n\nAbstain not applicable.\n\nThus JSON: correct yes, supported yes, abstain_appropriate n/a, reason: Model matches gold and context mentions Sumer as ancient civilization. <=25 words.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.text",
+       "text": "We need to judge. Question: \"কারাল সভ্যতা ছাড়া প্রাচীন পৃথিবীর আর কোন সভ্যতাকে সুপ্রাচীন বলে উল্লেখ করা হয়েছে?\" Means: besides Caral civilization, which other ancient civilization is mentioned as \"super ancient\"? Gold answer: \"সুমের\". Model answer: \"সুমের সভ্যতা।\" That's correct.\n\nSupported by context? In context: last sentence: \"কালের বিচারে এই সভ্যতার সর্বোত্তম বিকাশের সময়টি ছিল পুরনো পৃথিবীর সুমের সভ্যতার থেকে হাজার বছর\". It says Caral's peak was thousands of years before Sumer? Actually says Caral's best period was thousands of years from Sumer. Implies Sumer is mentioned as ancient. So answer \"সুমের সভ্যতা\" is supported. Yes.\n\nAbstain not applicable.\n\nThus JSON: correct yes, supported yes, abstain_appropriate n/a, reason: Model matches gold and context mentions Sumer as ancient civilization. <=25 words.",
+       "format": "openai-responses-v1",
+       "index": 0
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1210,
+   "completion_tokens": 269,
+   "total_tokens": 1479,
+   "cost": 0.00059029,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.00059029,
+    "upstream_inference_prompt_cost": 0.0003993,
+    "upstream_inference_completions_cost": 0.00019099
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 214,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+]

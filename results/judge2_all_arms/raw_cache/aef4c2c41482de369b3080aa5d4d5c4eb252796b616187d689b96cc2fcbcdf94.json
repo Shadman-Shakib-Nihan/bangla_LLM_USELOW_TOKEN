@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-9c2c7d46-03f8-4d90-9c28-22418d8c32da",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"abstained\",\"supported\":\"n/a\",\"abstain_appropriate\":\"no\",\"reason\":\"Model abstained despite context containing population answer (সাত কোটি ১৫ লাখ).\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need evaluate. QUESTION asks current (2019) population of Turkey. GOLD_ANSWER: \"প্রায় সাত কোটি ১৫ লাখ\" (~81.5 million). CONTEXT includes \"তুরস্কের জনসংখ্যা সাত কোটি ১৫ লাখ।\" So answer is in context.\n\nMODEL_ANSWER: \"INSUFFICIENT_EVIDENCE\" which is an abstention.\n\ncorrect: Since model abstained, correct field should be \"abstained\"? Actually correct evaluates against GOLD_ANSWER: if model abstains, it's \"abstained\". So correct = \"abstained\".\n\nsupported: Since model abstained, supported = \"n/a\" per rule.\n\nabstain_appropriate: Need check if abstention appropriate. Context does contain the answer (\"সাত কোটি ১৫ লাখ\"). So abstention not appropriate => \"no\".\n\nreason: Provide brief reason.\n\nThus JSON."
+      }
+    }
+  ],
+  "created": 1797789813,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_fee8ec7290",
+  "usage": {
+    "completion_tokens": 237,
+    "prompt_tokens": 1204,
+    "total_tokens": 1441,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 182,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.227266172,
+    "prompt_time": 0.106220441,
+    "completion_time": 0.358178481,
+    "total_time": 0.464398922
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9z28ge1gr7k6q3y6m9ytv",
+    "seed": 20261110
+  }
+}

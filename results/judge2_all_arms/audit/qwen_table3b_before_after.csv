@@ -1,0 +1,5 @@
+arm,n,strict_published,strict_correct,lenient_published,lenient_correct,abstain_published,abstain_correct,n_unanswerable
+C0,224,62,32,73,41,18,30,51
+dense_top5_C1,223,173,171,181,179,37,38,51
+M1_B512,224,169,168,180,177,39,40,51
+M2_B512,224,155,151,164,158,34,35,51

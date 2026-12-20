@@ -1,0 +1,21 @@
+{
+ "definition": "o200k_base tokens before the first normalized match of the gold string in the dense top-5 context (passages joined by a blank line); items without a match are excluded",
+ "heldout": {
+  "items": 1390,
+  "gold_found": 1212,
+  "median": 91.5,
+  "q1": 26.0,
+  "q3": 256.75,
+  "starting_at_or_after_512": 148
+ },
+ "test": {
+  "items": 224,
+  "gold_found": 198,
+  "median": 41.0,
+  "q1": 17.0,
+  "q3": 88.75,
+  "starting_at_or_after_512": 5
+ },
+ "heldout_contexts_matching_stored_token_count": 1390,
+ "superseded_by": "results/position_test/phase_b/dense_top5_offsets.json (manuscript Fig. 9a rule: tokens of normalized prefix; test median 40.5, held-out 89.5)"
+}

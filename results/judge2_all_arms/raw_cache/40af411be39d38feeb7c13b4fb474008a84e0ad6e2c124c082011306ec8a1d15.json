@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-598e4296-44a0-4792-a64e-a547b1329453",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"partly\",\"supported\":\"n/a\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model gives 200k‑250k, includes gold 220k but not exact; partial correctness, no context provided.\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need evaluate. Gold answer 220,000. Model says approx 200,000 to 250,000. That's not exact but includes 220k within range, but not precise. Probably partly correct. So correct = partly.\n\nSupported: Context is NO CONTEXT, so supported = n/a.\n\nabstain_appropriate: model not abstention, so n/a.\n\nReason: Model gives range 200k-250k, includes gold 220k, partially correct; no context support."
+      }
+    }
+  ],
+  "created": 1797790114,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_39014ac199",
+  "usage": {
+    "completion_tokens": 167,
+    "prompt_tokens": 718,
+    "total_tokens": 885,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 103,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.011666024,
+    "prompt_time": 0.016749984,
+    "completion_time": 0.246155432,
+    "total_time": 0.262905416
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maaa885yebbbf4k8xvtnhs52",
+    "seed": 20261110
+  }
+}

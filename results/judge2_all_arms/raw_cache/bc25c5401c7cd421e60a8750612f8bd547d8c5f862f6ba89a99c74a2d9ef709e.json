@@ -1,0 +1,49 @@
+{
+  "id": "chatcmpl-b9b0c691-0690-41d3-a495-b61b1d9c4532",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"correct\":\"yes\",\"supported\":\"yes\",\"abstain_appropriate\":\"n/a\",\"reason\":\"Model answer matches 350 days stated in context line for Boishakh 15\"}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning": "We need evaluate. Question: days remaining from 15th Boishakh. Gold answer 350 days. Model answer \"৩৫০ দিন (অধিবর্ষে ৩৫১ দিন)।\" That's correct. So correct = yes.\n\nSupported: Context includes line: \"বৈশাখ ১৫ বাংলা পঞ্জিকা অনুসারে বছরের ১৫তম দিন। বছর শেষ হতে ৩৫০ দিন (অধিবর্ষে ৩৫১ দিন) অবশিষ্ট রয়েছে।\" So model answer matches. Supported yes.\n\nAbstain not applicable => n/a.\n\nReason: Provide concise."
+      }
+    }
+  ],
+  "created": 1797789152,
+  "model": "openai/gpt-oss-120b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": "on_demand",
+  "system_fingerprint": "fp_461d711d19",
+  "usage": {
+    "completion_tokens": 175,
+    "prompt_tokens": 916,
+    "total_tokens": 1091,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 122,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.011827949,
+    "prompt_time": 0.021437181,
+    "completion_time": 0.258157155,
+    "total_time": 0.279594336
+  },
+  "usage_breakdown": null,
+  "x_groq": {
+    "id": "req_01maa9awt6ewdv67fkc1z3bnyk",
+    "seed": 20261110
+  }
+}
