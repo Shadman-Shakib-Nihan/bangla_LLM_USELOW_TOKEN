@@ -32,7 +32,7 @@ ADD after the first paragraph: "On all 1,874 Gemini answers, the two judges gave
 ## Section 5.1
 REPLACE "On this benchmark, truncation was enough at 512 tokens."
 WITH "On the test split, truncation was enough at 512 tokens."
-ADD at the end of the first paragraph: "The result depends on where answers occur. On the held-out questions, where they lie deeper in the ranked list, the same cut kept the gold string 10.6 pp less often than full context, and reranking recovered most of that loss. Truncation is therefore the control a compressor must beat, not a guarantee that full context can be dropped without loss."
+ADD at the end of the first paragraph: "The result depends on where answers occur. On the held-out questions, where they lie deeper in the ranked list, the same cut kept the gold string 10.6 pp less often than full context, while reranking (M3) kept it 1.6 pp less often than full context (85.6% vs. 87.2%). Truncation is therefore the control a compressor must beat, not a guarantee that full context can be dropped without loss."
 
 ## Section 5.3
 REPLACE "and with an independent judge in 190 of 200" WITH "and with an independent judge in 1,488 of 1,568 cases on the full set of answerable items"

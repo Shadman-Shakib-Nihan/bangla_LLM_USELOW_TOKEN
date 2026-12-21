@@ -1,0 +1,12 @@
+% Source: results/position_test/phase_b/items.csv
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figD_position_dist.pdf}
+\caption{Where answers occur in the dense ranked list, test split (n = 224) vs.\ held-out questions (n = 1,390).
+(a)~Share of items by the rank of the first gold-bearing passage.
+(b)~Share of items by the number of o200k tokens before the first gold string when the top-10 passages are concatenated in rank order.
+Numbers on the bars are item counts. The dotted line marks the 512-token budget; it is drawn at the 500-token bin edge, so the 500+ bin also holds
+2 test and 5 held-out items whose gold string starts at tokens 500--511, inside the budget.
+``Not in top 10'': no gold string in the ten passages.}
+\label{fig:position_dist}
+\end{figure}

@@ -1,0 +1,15 @@
+% Source: results/heldout_accuracy/analysis_late.json (R500.accuracy_frozen, R500.accuracy_gpt_oss)
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{Frozen judge} & \multicolumn{2}{c}{gpt-oss-120b judge} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Arm & Strict & Lenient & Strict & Lenient \\
+\midrule
+C0 (no context) & 62.6 [58.3, 66.7] & 67.2 [63.0, 71.2] & 57.0 [52.6, 61.3] & 62.8 [58.5, 66.9] \\
+Dense top-5 & 64.8 [60.5, 68.9] & 71.6 [67.5, 75.4] & 65.0 [60.7, 69.1] & 70.2 [66.0, 74.0] \\
+M1 (truncation, $B=512$) & 60.6 [56.3, 64.8] & 66.0 [61.7, 70.0] & 60.2 [55.8, 64.4] & 65.0 [60.7, 69.1] \\
+M3 (rerank, $B=512$) & 67.6 [63.4, 71.6] & 71.8 [67.7, 75.6] & 67.6 [63.4, 71.6] & 71.8 [67.7, 75.6] \\
+\bottomrule
+\end{tabular}
+% Accuracy (%) on 500 random held-out questions, a separate external set never pooled with the 224 test items. 95% Wilson intervals in brackets.
+% Strict = judged correct; lenient = correct or partly correct. Abstentions count as wrong (every held-out question is answerable).

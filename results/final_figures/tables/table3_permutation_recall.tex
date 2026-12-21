@@ -1,0 +1,34 @@
+% Source: results/position_test/phase_c/phase_c_recall.csv (aggregate rows: group=rank and group=robustness)
+\begin{tabular}{ccccc}
+\toprule
+\multicolumn{5}{l}{\textit{(a) All items, n = 205}} \\
+Target rank & M1 & RawTrunc & M2 & M3 \\
+\midrule
+1 & 100.0 [100.0, 100.0] & 100.0 [100.0, 100.0] & 87.8 [82.9, 92.2] & 95.1 [92.2, 98.0] \\
+2 & 90.2 [85.9, 94.1] & 90.2 [86.3, 94.1] & 87.8 [83.4, 92.2] & 95.1 [92.2, 98.0] \\
+3 & 59.0 [52.2, 65.9] & 59.0 [52.2, 65.9] & 87.8 [82.9, 92.2] & 95.1 [92.2, 98.0] \\
+5 & 15.6 [10.7, 20.5] & 15.6 [10.7, 21.0] & 87.8 [82.9, 92.2] & 95.1 [91.7, 98.0] \\
+7 & 5.9 [2.9, 9.3] & --- & 87.8 [83.4, 92.2] & 95.1 [92.2, 98.0] \\
+10 & 2.0 [0.5, 3.9] & --- & 87.8 [82.9, 92.2] & 95.1 [92.2, 98.0] \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.6em}
+\begin{tabular}{ccccccc}
+\toprule
+\multicolumn{7}{l}{\textit{(b) Clean items (n = 153) vs.\ replaced items (n = 52)}} \\
+ & \multicolumn{3}{c}{Clean} & \multicolumn{3}{c}{Replaced} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Target rank & M1 & M2 & M3 & M1 & M2 & M3 \\
+\midrule
+1 & 100.0 [100.0, 100.0] & 88.2 [83.0, 92.8] & 94.8 [90.8, 98.0] & 100.0 [100.0, 100.0] & 86.5 [76.9, 94.2] & 96.2 [90.4, 100.0] \\
+2 & 92.2 [87.6, 96.1] & 88.2 [83.0, 92.8] & 94.8 [90.8, 98.0] & 84.6 [75.0, 94.2] & 86.5 [76.9, 94.2] & 96.2 [90.4, 100.0] \\
+3 & 59.5 [51.6, 67.3] & 88.2 [83.0, 92.8] & 94.8 [90.8, 98.0] & 57.7 [44.2, 71.2] & 86.5 [76.9, 94.2] & 96.2 [90.4, 100.0] \\
+5 & 16.3 [10.5, 22.2] & 88.2 [83.0, 92.8] & 94.8 [90.8, 98.0] & 13.5 [5.8, 23.1] & 86.5 [76.9, 94.2] & 96.2 [90.4, 100.0] \\
+7 & 6.5 [2.6, 10.5] & 88.2 [83.0, 92.8] & 94.8 [90.8, 98.0] & 3.8 [0.0, 9.6] & 86.5 [76.9, 94.2] & 96.2 [90.4, 100.0] \\
+10 & 2.6 [0.7, 5.2] & 88.2 [83.0, 92.8] & 94.8 [90.8, 98.0] & 0.0 [0.0, 0.0] & 86.5 [76.9, 96.2] & 96.2 [90.4, 100.0] \\
+\bottomrule
+\end{tabular}
+% Evidence recall (%) at B = 512 when the gold passage is placed at the target rank; 95% item-bootstrap intervals.
+% ---: RawTrunc reads only the top 5. Dense top-5 (ranks 1-5) and full top-10 contain the gold passage by construction (100%).
+% Clean: one natural gold-bearing passage; replaced: extra gold-bearing passages were replaced. M2/M3 natural-order contexts were verified against saved artifacts, not by a fresh rebuild.

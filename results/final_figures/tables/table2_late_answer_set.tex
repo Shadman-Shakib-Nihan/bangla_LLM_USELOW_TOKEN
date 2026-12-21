@@ -1,0 +1,23 @@
+% Source: results/heldout_accuracy/analysis_late.json (LATE223.accuracy_frozen, LATE223.accuracy_gpt_oss, LATE223.contrasts)
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{Frozen judge} & \multicolumn{2}{c}{gpt-oss-120b judge} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+ & Strict & Lenient & Strict & Lenient \\
+\midrule
+\multicolumn{5}{l}{\textit{Accuracy (\%), 95\% Wilson interval}} \\
+C0 (no context) & 56.1 [49.5, 62.4] & 60.1 [53.5, 66.3] & 50.7 [44.2, 57.2] & 55.6 [49.0, 62.0] \\
+Dense top-5 & 44.8 [38.5, 51.4] & 51.1 [44.6, 57.6] & 43.9 [37.6, 50.5] & 49.8 [43.3, 56.3] \\
+M1 (truncation, $B=512$) & 15.2 [11.1, 20.5] & 23.3 [18.2, 29.3] & 15.7 [11.5, 21.0] & 21.5 [16.6, 27.4] \\
+M3 (rerank, $B=512$) & 52.0 [45.5, 58.5] & 58.7 [52.2, 65.0] & 50.7 [44.2, 57.2] & 56.5 [49.9, 62.8] \\
+\midrule
+\multicolumn{5}{l}{\textit{Paired difference (percentage points), 95\% item-bootstrap interval}} \\
+M1 $-$ Dense top-5 & $-$29.6 [$-$36.3, $-$23.3] & $-$27.8 [$-$34.1, $-$21.5] & $-$28.3 [$-$34.5, $-$22.0] & $-$28.3 [$-$34.5, $-$22.4] \\
+M3 $-$ M1 & +36.8 [+30.0, +43.5] & +35.4 [+28.7, +42.2] & +35.0 [+28.3, +41.7] & +35.0 [+28.3, +41.7] \\
+M1 $-$ C0 & $-$40.8 [$-$47.5, $-$34.1] & $-$36.8 [$-$43.9, $-$29.6] & $-$35.0 [$-$41.7, $-$28.3] & $-$34.1 [$-$41.7, $-$26.9] \\
+Dense top-5 $-$ C0 & $-$11.2 [$-$18.4, $-$4.0] & $-$9.0 [$-$16.1, $-$1.8] & $-$6.7 [$-$13.9, +0.4] & $-$5.8 [$-$13.0, +0.9] \\
+\bottomrule
+\end{tabular}
+% Exploratory late-answer set: all 223 held-out questions whose gold string starts at token 500 or later in the dense top-10 list
+% (selected on answer position; never pooled with the 500 random questions). Abstentions count as wrong. Bootstrap: 10,000 resamples, seed 20261110; no p-values.
+% C0 is judge-dependent: report both judges.

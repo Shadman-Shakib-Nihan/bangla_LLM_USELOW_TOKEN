@@ -24,14 +24,14 @@ def arrow(ax, a, b, txt=None):
     ax.annotate("", xy=b, xytext=a, arrowprops=dict(arrowstyle="-|>", color=SUB, lw=1.3))
     if txt: ax.text((a[0]+b[0])/2, (a[1]+b[1])/2 + 0.12, txt, ha="center", fontsize=8, color=SUB)
 # 1 workflow
-fig, ax = plt.subplots(figsize=(9.6, 3.0)); ax.set_xlim(0, 12); ax.set_ylim(0.6, 4.0); ax.axis("off")
-steps = [("1. Audit", "Recompute every\npaper number from\nraw records"), ("2. Second\njudge", "gpt-oss-120b on\nall 1,874 answers"), ("3. Corrected\nnumbers", "Fixed contrasts,\nQwen table, figures"),
-         ("4. Held-out\nrecall", "Evidence recall on\n1,390 held-out\nquestions"), ("5. Position\nanalysis", "Where the answer\nsits; natural\nposition done"), ("6. Manuscript\nchanges", "OLD/NEW text for\nmanuscripts 15")]
-for i, (t, s) in enumerate(steps):
-    x = 0.1 + i*2.0; box(ax, x, 2.2, 1.6, 1.0, t, fc="#f2f2f2", bold=True, fs=8.8); ax.text(x + 0.8, 1.95, s, ha="center", va="top", fontsize=8.2, color=INK)
-    if i < 5: arrow(ax, (x + 1.66, 2.7), (x + 2.06, 2.7))
-ax.text(6, 3.65, "Revision workflow (left to right)", ha="center", fontsize=11, fontweight="bold", color=INK)
-ax.text(6, 0.75, "Planned, not run: permutation test; accuracy run on held-out questions", ha="center", fontsize=8.2, color=SUB, style="italic")
+fig, ax = plt.subplots(figsize=(10.4, 3.1)); ax.set_xlim(0, 12); ax.set_ylim(1.15, 4.0); ax.axis("off")
+steps = [("1. Audit", "Recompute every\npaper number\nfrom raw records"), ("2. Second\njudge", "gpt-oss-120b on\nall 1,874\nanswers"), ("3. Corrected\nnumbers", "Fixed contrasts,\nQwen table,\nfigures"),
+         ("4. Held-out\nrecall", "Evidence recall\non 1,390\nquestions"), ("5. Position\nanalysis", "Where the\nanswer sits"), ("6. Permu-\ntation test", "Gold passage\nmoved to fixed\nranks (recall)"),
+         ("7. Held-out\naccuracy", "500 random +\n223 late items,\ntwo judges"), ("8. Manuscript\nchanges", "OLD/NEW text\nfor\nmanuscripts 15")]
+for i, (t, s_) in enumerate(steps):
+    x = 0.05 + i*1.5; box(ax, x, 2.3, 1.3, 1.0, t, fc="#f2f2f2", bold=True, fs=7.9); ax.text(x + 0.65, 2.1, s_, ha="center", va="top", fontsize=7.4, color=INK)
+    if i < len(steps) - 1: arrow(ax, (x + 1.33, 2.8), (x + 1.52, 2.8))
+ax.text(6, 3.7, "Revision workflow (left to right)", ha="center", fontsize=11, fontweight="bold", color=INK)
 save(fig, "fig1_workflow.png")
 # 2 judging design
 fig, ax = plt.subplots(figsize=(9.6, 4.6)); ax.set_xlim(0, 12); ax.set_ylim(0, 6); ax.axis("off")
@@ -139,4 +139,59 @@ for ax, s, title in ((axs[0], "test", "a  Test (224 answerable)"), (axs[1], "hel
     ax.set_xlabel("Tokens before the first gold string (top-10 list)")
 axs[0].set_ylabel("Evidence recall at B = 512 (%)"); axs[0].set_ylim(-3, 105); axs[1].legend(frameon=False, fontsize=8.5, loc="lower left")
 save(fig, "fig9_recall_by_offset.png")
+# ---- held-out accuracy (results/heldout_accuracy), permutation test (results/position_test/phase_c) ----
+ROOT = FC.parents[2]; HA = ROOT / "results/heldout_accuracy"
+S1 = json.load(open(HA / "stage1/analysis.json")); LA = json.load(open(HA / "analysis_late.json"))
+HARMS = ["C0", "dense_top5_C1", "M1_B512", "M3_BGERerank_B512"]
+# 10 held-out accuracy: (a) per arm, both judges; (b) by position bin, frozen judge
+fig, (a1, a2) = plt.subplots(1, 2, figsize=(10.0, 3.9), gridspec_kw={"width_ratios": [1, 1.35]})
+for i, a in enumerate(HARMS):
+    lab, c, m, h = ST[a]; y = len(HARMS) - 1 - i
+    for key, face, off in (("strict", c, 0.14), ("gpt_oss_strict", "white", -0.14)):
+        r = S1["accuracy"][a][key]
+        a1.errorbar(r["pct"], y + off, xerr=[[r["pct"] - r["ci"][0]], [r["ci"][1] - r["pct"]]], fmt=m, ms=7, mfc=face, mec=c, ecolor=c, capsize=3, mew=1.5)
+        a1.text(r["ci"][1] + 0.6, y + off, f'{r["pct"]:.1f}', va="center", fontsize=7.6)
+a1.set_yticks(range(len(HARMS))); a1.set_yticklabels([ST[a][0] for a in HARMS][::-1]); a1.set_xlim(50, 80); a1.grid(axis="x")
+a1.set_xlabel("Strict accuracy, 500 random items (%)"); a1.set_title("a  Both judges", loc="left", fontsize=10)
+a1.legend(handles=[Line2D([], [], marker="o", ls="", mfc=INK, mec=INK, label="Frozen judge"), Line2D([], [], marker="o", ls="", mfc="white", mec=INK, label="Second judge")], loc="lower left", frameon=False, fontsize=7.8)
+bins = ["0-499", "500+", "not in top 10"]; w = 0.2
+for j, a in enumerate(HARMS):
+    lab, c, m, h = ST[a]
+    for i, b in enumerate(bins):
+        r = S1["by_position_bin"][b][a]["strict"]; x = i + (j - 1.5)*w
+        a2.bar(x, r["pct"], w*0.92, color="white", edgecolor=c, hatch=h, lw=1.4, label=lab if i == 0 else None)
+        a2.errorbar(x, r["pct"], yerr=[[r["pct"] - r["ci"][0]], [r["ci"][1] - r["pct"]]], color=INK, capsize=2, lw=0.9)
+a2.set_xticks(range(3)); a2.set_xticklabels([f'{b.replace("-", "–")}\n(n={S1["by_position_bin"][b]["n_items"]})' for b in bins]); a2.set_ylim(0, 100); a2.grid(axis="y")
+a2.set_xlabel("Tokens before the first gold string (top-10 list)"); a2.set_ylabel("Strict accuracy, frozen judge (%)"); a2.set_title("b  By answer position", loc="left", fontsize=10)
+a2.legend(frameon=False, fontsize=7.6, ncol=2, loc="upper right")
+save(fig, "fig10_heldout_accuracy.png")
+# 11 outcome breakdown: 500 random and 223 late
+OC = [("yes", "Yes", "#3a3a3a", ""), ("partly", "Partly", "#8c8c8c", ""), ("no", "No", "#d6d6d6", "///"), ("abstained", "Abstained (sentinel)", "white", "xx"), ("judge-abstained", "Abstained (judge only)", "white", "..")]
+fig, axs = plt.subplots(1, 2, figsize=(10.0, 3.0), sharey=True)
+for ax, key, title in ((axs[0], "R500", "a  500 random items"), (axs[1], "LATE223", "b  223 late items (exploratory)")):
+    for i, a in enumerate(HARMS):
+        y = len(HARMS) - 1 - i; left = 0; o = LA[key]["outcomes_all"][a]
+        for k, lab, fc, h in OC:
+            v = o[k]["pct"]; ax.barh(y, v, left=left, color=fc, edgecolor="#444444", hatch=h, lw=0.7, height=0.62, label=lab if i == 0 else None)
+            if v >= 7: ax.text(left + v/2, y, f'{o[k]["k"]}', ha="center", va="center", fontsize=7.4, color="white" if k in ("yes", "partly") else INK,
+                               bbox=None if k in ("yes", "partly") else dict(boxstyle="round,pad=0.15", fc="white", ec="none"))
+            left += v
+    ax.set_xlim(0, 100); ax.set_xlabel("Share of answers (%), labels: counts"); ax.set_title(title, loc="left", fontsize=10)
+axs[0].set_yticks(range(len(HARMS))); axs[0].set_yticklabels([ST[a][0] for a in HARMS][::-1])
+axs[0].legend(frameon=False, fontsize=7.6, ncol=5, loc="upper left", bbox_to_anchor=(0.0, -0.28))
+save(fig, "fig11_outcomes.png")
+# 12 permutation test: recall by target rank
+PC = [r for r in csv.DictReader(open(ROOT / "results/position_test/phase_c/phase_c_recall.csv")) if r["row_type"] == "aggregate"]
+RK = ["1", "2", "3", "5", "7", "10"]
+PST = {"M1": ST["M1_B512"], "RawTrunc": ST["RawTrunc_B512"], "DenseTop5": ST["dense_top5_C1"], "M2": ST["M2_B512"], "M3": ST["M3_BGERerank_B512"], "FullTop10": ("Full top-10 (reference)", "#191919", "*", "")}
+fig, ax = plt.subplots(figsize=(7.6, 3.9))
+for arm, (lab, c, m, h) in PST.items():
+    pts = [(int(r["group_value"]), float(r["recall_pct"]), float(r["ci_low"]), float(r["ci_high"])) for r in PC if r["group"] == "rank" and r["arm"] == arm and r["recall_pct"] != ""]
+    x = [p[0] for p in pts]; yv = [p[1] for p in pts]; lw = 2.4 if arm in ("M1", "M3") else 1.3
+    ax.errorbar(x, yv, yerr=[[p[1] - p[2] for p in pts], [p[3] - p[1] for p in pts]], marker=m, color=c, lw=lw, ms=7, capsize=2.5, label=lab, ls="-" if arm in ("M1", "M3") else "--")
+sh = next(r for r in PC if r["group"] == "shuffle_pooled")
+ax.axhline(float(sh["recall_pct"]), color=SUB, lw=1.0, ls=":"); ax.text(10.2, float(sh["recall_pct"]) + 2, f'M1, shuffled order (pooled): {sh["recall_pct"]}%', ha="right", fontsize=7.6, color=SUB)
+ax.set_xticks([int(k) for k in RK]); ax.set_xlabel("Rank at which the gold passage was placed (205 test items)"); ax.set_ylabel("Evidence recall at B = 512 (%)")
+ax.set_ylim(-3, 105); ax.grid(axis="y"); ax.legend(frameon=False, fontsize=7.8, loc="center left", bbox_to_anchor=(1.0, 0.5))
+save(fig, "fig12_permutation.png")
 print(sorted(p.name for p in OUT.iterdir()))
